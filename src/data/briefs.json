@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-11-28",
+    "date": "2026-11-28",
+    "title": "Trojanized tools, zero day RCE, and supply chain jitters",
+    "intro": "Poisoned installers, a live zero day, and a major vendor incident. Prioritize containment and patching now, then schedule the long tail work.",
+    "items": [
+      {
+        "heading": "Trojanized Q-Dir and DesktopOK installers",
+        "body": "Official Q-Dir and DesktopOK downloads were serving tampered installers that drop a Python based RAT. If either was installed recently, isolate affected endpoints, pull them for cleaning or reimage, and rotate credentials used on those systems. Hunt for unusual Python processes and outbound beacons, then reinstall the tools from a known good source.",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "q-dir-and-desktopok-installers-hijacked-to-drop-python-rat-2026-11-28"
+      },
+      {
+        "heading": "Cacti zero day with public exploit",
+        "body": "An unauthenticated remote code execution flaw in Cacti now has a public proof of concept, and a patch is not out yet. Remove Cacti from the internet, put it behind VPN or IP allowlists, and monitor web logs and file integrity for suspicious activity. Line up an emergency change to apply the vendor fix as soon as it drops.",
+        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "unpatched-cacti-zero-day-with-public-exploit-allows-rce-2026-11-27"
+      },
+      {
+        "heading": "SAP confirms incident, watch supply chain risk",
+        "body": "SAP disclosed a cyber incident involving development infrastructure amid reports of potential source code access. Tighten change controls, verify package signatures, and watch for unexpected updates or component changes in SAP environments. Keep stakeholders tracking SAP advisories for concrete remediation steps.",
+        "url": "https://therecord.media/sap-germany-cyberattack-github",
+        "source": "The Record",
+        "category": "threats",
+        "storySlug": "sap-confirms-cyber-incident-amid-reports-of-source-code-acce-2026-11-27"
+      },
+      {
+        "heading": "pCloud Pass targeted, rotate and lock down",
+        "body": "pCloud reports attackers accessed some emails and attempted logins against its password manager. Instruct users to change their master password, enable 2FA, and review recent login alerts. Stay alert for phishing attempts that may leverage exposed email data.",
+        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "pcloud-pass-attacked-email-exposure-and-rogue-logins-reporte-2026-11-28"
+      },
+      {
+        "heading": "Malicious Store app pushed Vinci RAT",
+        "body": "A rogue Microsoft Store app delivered the Vinci RAT using a Microsoft signed Snipping Tool installer to gain control. Lock down unsolicited Store installs via policy, and hunt for Vinci RAT or suspicious remote access activity on endpoints. Review recent Store app installs and restrict unknown binaries from egressing.",
+        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "malicious-microsoft-store-app-delivered-vinci-rat-via-signed-2026-11-27"
+      },
+      {
+        "heading": "College Board breach and account takeovers",
+        "body": "College Board says attackers accessed registration and financial aid systems and changed some account passwords over Thanksgiving. For education clients, force password resets, require MFA, and prepare the help desk for recovery requests. Remind users not to reuse school passwords on external sites.",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28"
+      },
+      {
+        "heading": "WSUS removed in Windows Server 2028",
+        "body": "Microsoft plans to remove WSUS from Windows Server 2028. Inventory WSUS dependencies now and map migration to Windows Update for Business, Intune, or a third party patching platform. Pilot early so patching does not become a fire drill later.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
+        "source": "BleepingComputer",
+        "category": "industry",
+        "storySlug": "wsus-is-being-removed-from-windows-server-2028-plan-your-mov-2026-11-27"
+      }
+    ],
+    "signOff": "Good hunting, then go tame that ticket queue.",
+    "generatedAt": "2026-11-28T20:58:40.469Z"
+  },
+  {
     "slug": "2026-11-27",
     "date": "2026-11-27",
     "title": "RCEs and RATs: urgent patches, poisoned installers, and a hotfix",
@@ -2080,79 +2146,5 @@
     ],
     "signOff": "Keep the edge boring and the helpdesk quiet.",
     "generatedAt": "2026-10-29T18:59:08.361Z"
-  },
-  {
-    "slug": "2026-10-28",
-    "date": "2026-10-28",
-    "title": "Patch sprint: Tailscale SSH, Oracle EBS, Node2Shell",
-    "intro": "Attackers are already scanning and exploiting fresh bugs. Prioritize updates and clamp down on risky auth flows before the phones start ringing.",
-    "items": [
-      {
-        "heading": "Tailscale SSH flaws enable lateral movement",
-        "body": "Tailscale shipped fixes for SSH forwarding issues that could let a compromised device reach root-only services on other tailnet machines. Push the update everywhere, then review who can use Tailscale SSH and trim unnecessary access. Check logs for unexpected cross-node SSH activity.",
-        "url": "https://www.helpnetsecurity.com/2026/10/28/tailscale-fixes-tailworm-ssh-flaws/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "tailscale-ssh-bugs-enable-lateral-movement-update-asap-2026-10-28"
-      },
-      {
-        "heading": "Oracle EBS RCE under active scanning",
-        "body": "Internet scans are probing CVE-2026-101767 in Oracle E-Business Suite. Patch immediately, treat any exposed instance as compromised, rotate credentials, and audit for SQL injection abuse. If it was internet-facing, assume the worst and validate data integrity.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "hackers-are-scanning-for-oracle-ebs-rce-patch-now-2026-10-28"
-      },
-      {
-        "heading": "Brotli Node2Shell exploited in the wild",
-        "body": "CISA says attackers are abusing the Node2Shell flaw hitting stacks that use Brotli. Update Brotli and any affected components now, and review reverse proxies and Node.js apps for suspicious requests. Apply vendor fixes and keep an eye on logs for anomalies.",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "patch-brotli-node2shell-flaw-now-attackers-are-hitting-it-2026-10-28"
-      },
-      {
-        "heading": "Magento and Adobe Commerce hit via PolyShell",
-        "body": "Hundreds of stores have been breached using PolyShell webshells, and related bugs were added to CISA’s KEV list. Patch recent CVEs and hunt for webshells on any Adobe Commerce or Magento instance. Lock down admin access and validate checkout integrity.",
-        "url": "https://thehackernews.com/2026/10/adobe-commerce-polyshell-attacks-breach.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "magento-stores-hacked-via-polyshell-cisa-adds-bugs-to-kev-2026-10-28"
-      },
-      {
-        "heading": "Device code phishing bypasses passwords",
-        "body": "Attackers are exploiting OAuth device code flows with tooling like Skyw4lker to enroll rogue devices and access accounts without stealing passwords. Lock down device code authorization, and monitor consent and MFA prompts closely. Educate users on unexpected approval prompts.",
-        "url": "https://thehackernews.com/2026/10/american-organizations-under-attack.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "device-code-phishing-bypasses-passwords-using-cloud-auth-flo-2026-10-28"
-      },
-      {
-        "heading": "CISA updates M365 and Workspace audit tools",
-        "body": "ScubaGear v2.0 and ScubaGoggles v1.1.0 speed up checks of Microsoft 365 and Google Workspace against CISA baselines, then generate tasks to close gaps. Run them across tenants to surface drift and misconfig. Feed the output into your ticket queue for quick wins.",
-        "url": "https://www.helpnetsecurity.com/2026/10/28/cisa-scubagear-scubagoggles-update/",
-        "source": "Help Net Security",
-        "category": "defense",
-        "storySlug": "cisa-updates-m365-and-workspace-baseline-check-tools-2026-10-28"
-      },
-      {
-        "heading": "AbuseBox watches DNSBLs, email auth, and certs",
-        "body": "AbuseBox, an open-source tool, tracks domains and IPs against 60 DNS blacklists, verifies SPF DKIM and DMARC, and monitors certificate changes. Set it on your key domains to catch deliverability and certificate issues before customers do. Use alerts to get ahead of outages.",
-        "url": "https://www.helpnetsecurity.com/2026/10/28/abusebox-open-source-ip-blacklist-monitoring/",
-        "source": "Help Net Security",
-        "category": "defense",
-        "storySlug": "free-tool-tracks-blacklists-dns-ssl-and-email-records-2026-10-28"
-      },
-      {
-        "heading": "AI can chain bugs into working exploits",
-        "body": "Tests showed an Anthropic model chained real vulnerabilities into working exploits, even though the specific flaws were already patched. Expect AI to accelerate exploit development and shorten the window between disclosure and weaponization. Tighten exposure management and reduce patch lag now.",
-        "url": "https://thehackernews.com/2026/10/anthropics-unreleased-ai-model-chains.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "anthropic-model-chained-real-bugs-into-working-exploits-in-t-2026-10-28"
-      }
-    ],
-    "signOff": "Patch, verify, breathe. On to the tickets.",
-    "generatedAt": "2026-10-28T18:53:19.988Z"
   }
 ]
