@@ -1,5 +1,47 @@
 [
   {
+    "slug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28",
+    "title": "College Board breach triggers account takeovers and password resets",
+    "originalTitle": "College Board confirms data breach after unauthorized password changes",
+    "summary": "Tell affected students to reset passwords and enable MFA, College Board confirmed attackers accessed registration and financial aid systems and changed some account passwords during Thanksgiving.",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-11-28T17:45:59.000Z",
+    "fetchedAt": "2026-11-28T19:57:33.733Z"
+  },
+  {
+    "slug": "q-dir-and-desktopok-installers-hijacked-to-drop-python-rat-2026-11-28",
+    "title": "Q-Dir and DesktopOK installers hijacked to drop Python RAT",
+    "originalTitle": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+    "summary": "Pull and reimage any recent Q-Dir or DesktopOK installs, official sites served trojanized packages that drop a Python-based RAT, so hunt for suspicious processes and outbound beacons.",
+    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-11-28T15:32:49.000Z",
+    "fetchedAt": "2026-11-28T19:57:33.733Z"
+  },
+  {
+    "slug": "pcloud-pass-attacked-email-exposure-and-rogue-logins-reporte-2026-11-28",
+    "title": "pCloud Pass attacked, email exposure and rogue logins reported",
+    "originalTitle": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+    "summary": "Warn users and monitor for alerts, pCloud says attackers accessed some emails and attempted logins on its password manager, so rotate master passwords and enforce 2FA immediately.",
+    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-11-28T08:08:11.000Z",
+    "fetchedAt": "2026-11-28T19:57:33.733Z"
+  },
+  {
     "slug": "unpatched-cacti-zero-day-with-public-exploit-allows-rce-2026-11-27",
     "title": "Unpatched Cacti zero-day with public exploit allows RCE",
     "originalTitle": "Unpatched Cacti zero-day with public PoC gives remote code execution",
@@ -2426,47 +2468,5 @@
     "category": "ai-security",
     "publishedAt": "2026-11-15T08:22:04.000Z",
     "fetchedAt": "2026-11-15T18:47:51.500Z"
-  },
-  {
-    "slug": "cursor-breach-let-attackers-push-malicious-claude-code-exten-2026-11-14",
-    "title": "Cursor breach let attackers push malicious Claude Code extension",
-    "originalTitle": "Cursor confirms security breach led to malicious Claude Code extension",
-    "summary": "If your teams use Cursor, remove the Claude Code extension, audit developer endpoints and API keys, and monitor for suspicious activity, attackers pushed a malicious build via a marketplace breach.",
-    "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-14T17:27:25.000Z",
-    "fetchedAt": "2026-11-14T22:19:02.240Z"
-  },
-  {
-    "slug": "actively-exploited-unrealircd-bug-enables-server-command-inj-2026-11-14",
-    "title": "Actively exploited UnrealIRCd bug enables server command injection",
-    "originalTitle": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-    "summary": "CISA says attackers are exploiting CVE-2026-114713 in UnrealIRCd, update servers immediately and hunt for signs of post-exploitation.",
-    "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-14T12:38:35.000Z",
-    "fetchedAt": "2026-11-14T13:28:57.278Z"
-  },
-  {
-    "slug": "apple-details-secure-exclaves-shielding-iphone-camera-and-mi-2026-11-14",
-    "title": "Apple details Secure Exclaves shielding iPhone camera and mic data",
-    "originalTitle": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
-    "summary": "Apple outlined hardware isolation for ambient sensor data on new iPhones and HomeView, MSPs should review privacy policies and app access requests.",
-    "url": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-14T11:00:00.000Z",
-    "fetchedAt": "2026-11-14T13:28:57.278Z"
   }
 ]
