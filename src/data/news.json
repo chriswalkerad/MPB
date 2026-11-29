@@ -1,5 +1,61 @@
 [
   {
+    "slug": "new-balance-japan-breach-exposes-3-7-million-customer-record-2026-11-29",
+    "title": "New Balance Japan breach exposes 3.7 million customer records",
+    "originalTitle": "New Balance Japan suffers breach exposing 3.7 million customer records",
+    "summary": "Alert users with New Balance Japan accounts to reset passwords and enable MFA, expect phishing and credential stuffing after customer records were exposed via a third party.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-11-29T15:16:42.000Z",
+    "fetchedAt": "2026-11-29T20:27:18.233Z"
+  },
+  {
+    "slug": "sans-holiday-hack-2026-is-live-free-hands-on-blue-team-train-2026-11-29",
+    "title": "SANS Holiday Hack 2026 is live, free hands-on blue team training",
+    "originalTitle": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+    "summary": "Sign your team up for the free SANS Holiday Hack Challenge to practice incident response, cloud and network skills, a solid December training option for junior analysts.",
+    "url": "https://isc.sans.edu/diary/rss/33544",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-11-29T09:24:12.000Z",
+    "fetchedAt": "2026-11-29T20:27:18.233Z"
+  },
+  {
+    "slug": "yara-x-updated-1-24-and-1-25-deliver-fixes-and-improvements-2026-11-29",
+    "title": "YARA-X updated, 1.24 and 1.25 deliver fixes and improvements",
+    "originalTitle": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+    "summary": "Upgrade YARA-X in your detection pipelines, the latest releases bring eight improvements and fifteen bug fixes to enhance rule performance and stability for malware scanning.",
+    "url": "https://isc.sans.edu/diary/rss/33542",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-11-29T09:23:32.000Z",
+    "fetchedAt": "2026-11-29T20:27:18.233Z"
+  },
+  {
+    "slug": "update-wireshark-now-39-security-fixes-in-4-6-10-2026-11-29",
+    "title": "Update Wireshark now: 39 security fixes in 4.6.10",
+    "originalTitle": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+    "summary": "Update all Wireshark installs to 4.6.10 immediately, it fixes 39 security issues and 14 bugs that could impact stability and safety during packet analysis.",
+    "url": "https://isc.sans.edu/diary/rss/33540",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-11-29T09:21:14.000Z",
+    "fetchedAt": "2026-11-29T20:27:18.233Z"
+  },
+  {
     "slug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28",
     "title": "College Board breach triggers account takeovers and password resets",
     "originalTitle": "College Board confirms data breach after unauthorized password changes",
@@ -2421,52 +2477,5 @@
     "category": "ai-security",
     "publishedAt": "2026-11-16T05:00:22.000Z",
     "fetchedAt": "2026-11-16T06:20:35.330Z"
-  },
-  {
-    "slug": "fbi-artex-ai-used-in-attacks-linked-to-connectwise-breach-2026-11-15",
-    "title": "FBI: ARTEX AI used in attacks, linked to ConnectWise breach",
-    "originalTitle": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-    "summary": "FBI says attackers are using the ARTEX AI pentesting framework and tied it to a ConnectWise supply chain hit, audit M365 tenants, restrict OAuth apps, and rotate API keys now.",
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-15T18:29:53.000Z",
-    "fetchedAt": "2026-11-15T18:47:51.500Z"
-  },
-  {
-    "slug": "yara-x-1-23-0-brings-fixes-update-your-detection-stack-2026-11-15",
-    "title": "YARA-X 1.23.0 brings fixes, update your detection stack",
-    "originalTitle": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
-    "summary": "YARA-X 1.23.0 fixes 16 bugs and adds 4 improvements, update your detection pipelines and test rules for compatibility to avoid surprises in production.",
-    "url": "https://isc.sans.edu/diary/rss/33496",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-15T18:17:27.000Z",
-    "fetchedAt": "2026-11-15T18:47:51.500Z"
-  },
-  {
-    "slug": "cursor-blames-stolen-fireworks-ai-key-for-trojanized-claude-2026-11-15",
-    "title": "Cursor blames stolen Fireworks AI key for trojanized Claude Code",
-    "originalTitle": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-    "summary": "Cursor says a leaked Fireworks AI key let attackers publish a trojanized Claude Code extension, remove it, verify publisher signatures, rotate shared keys, and lock down marketplace permissions.",
-    "url": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/15/week-in-review-secret-stealer-hits-github-repos-claude-code-turned-into-remote-controlled-implant/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-15T08:22:04.000Z",
-    "fetchedAt": "2026-11-15T18:47:51.500Z"
   }
 ]
