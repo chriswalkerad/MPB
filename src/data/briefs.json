@@ -1,5 +1,63 @@
 [
   {
+    "slug": "2026-11-29",
+    "date": "2026-11-29",
+    "title": "Trojanized tools, urgent updates, and two big breaches",
+    "intro": "Poisoned installers are making the rounds, and a major analyzer needs patching. Retail and education accounts got popped, so expect phishing and password reuse fallout.",
+    "items": [
+      {
+        "heading": "Q-Dir and DesktopOK installers hijacked",
+        "body": "Official downloads for Q-Dir and DesktopOK were serving trojanized packages that drop a Python-based RAT. If these tools were installed recently, isolate the hosts, pull and reimage, then hunt for odd processes and outbound beacons. Blocklist the known installers in your software catalogs until you verify clean builds.",
+        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "q-dir-and-desktopok-installers-hijacked-to-drop-python-rat-2026-11-28"
+      },
+      {
+        "heading": "Wireshark 4.6.10 fixes 39 security issues",
+        "body": "The latest Wireshark release includes 39 security fixes and 14 additional bug fixes, so analyst workstations should be updated now. Older builds can expose you while inspecting captures, especially with untrusted pcaps. Push 4.6.10 via your software management and remove legacy versions.",
+        "url": "https://isc.sans.edu/diary/rss/33540",
+        "source": "SANS ISC",
+        "category": "vulnerabilities",
+        "storySlug": "update-wireshark-now-39-security-fixes-in-4-6-10-2026-11-29"
+      },
+      {
+        "heading": "New Balance Japan breach hits 3.7M records",
+        "body": "Customer data from New Balance Japan was exposed via a third party, putting 3.7 million records in play. Expect phishing and credential stuffing against any reused passwords. Tell affected users to reset credentials and enable MFA, and watch for login anomalies tied to those addresses.",
+        "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "new-balance-japan-breach-exposes-3-7-million-customer-record-2026-11-29"
+      },
+      {
+        "heading": "College Board confirms account takeovers",
+        "body": "Attackers accessed College Board registration and financial aid systems and changed some account passwords over Thanksgiving. Students and families should reset passwords and turn on MFA to stop further takeovers. For education clients, check for reused credentials on school systems and prep staff for related phishing.",
+        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28"
+      },
+      {
+        "heading": "YARA-X 1.24 and 1.25 ship stability and rule boosts",
+        "body": "Two new YARA-X releases deliver eight improvements and fifteen bug fixes aimed at better rule performance and stability. Update your scanners and CI pipelines so detections are consistent and scans do not flake under load. Review custom rules for any performance wins after the upgrade.",
+        "url": "https://isc.sans.edu/diary/rss/33542",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "yara-x-updated-1-24-and-1-25-deliver-fixes-and-improvements-2026-11-29"
+      },
+      {
+        "heading": "SANS Holiday Hack is live and free",
+        "body": "Free hands-on blue team training is available again via the SANS Holiday Hack Challenge. It is a solid way to build incident response, cloud, and network skills, especially for junior analysts. Register the team and block some December time before year end chaos hits.",
+        "url": "https://isc.sans.edu/diary/rss/33544",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "sans-holiday-hack-2026-is-live-free-hands-on-blue-team-train-2026-11-29"
+      }
+    ],
+    "signOff": "Patch the tools, reset the creds, then grab that coffee.",
+    "generatedAt": "2026-11-29T21:20:16.800Z"
+  },
+  {
     "slug": "2026-11-28",
     "date": "2026-11-28",
     "title": "Trojanized tools, zero day RCE, and supply chain jitters",
@@ -2072,79 +2130,5 @@
     ],
     "signOff": "Stay sharp, ship patches, and keep the help desk skeptical.",
     "generatedAt": "2026-10-30T18:39:00.511Z"
-  },
-  {
-    "slug": "2026-10-29",
-    "date": "2026-10-29",
-    "title": "Perimeter pressure: VPNs, GitLab, PAN-OS actively targeted",
-    "intro": "Busy morning on the edge: active exploitation is hitting VPNs, GitLab, and management planes. Patch, reduce exposure, and watch your logs.",
-    "items": [
-      {
-        "heading": "Cisco ASA and FTD SSL VPN zero day crashing devices",
-        "body": "Attackers are triggering crashes on Cisco ASA and FTD appliances via CVE-2026-76418 in the SSL VPN. Move to the fixed releases, limit remote access to trusted sources, and watch for unexpected reloads.",
-        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "patch-now-cisco-asa-and-ftd-ssl-vpn-zero-day-crashes-firewal-2026-10-29"
-      },
-      {
-        "heading": "GitLab CVSS 10 flaw under active probing",
-        "body": "After GitLab fixed CVE-2026-97229, attackers began targeting real instances including Alpine Linux’s GitLab. Upgrade to the patched versions, audit CI configurations, and review logs for suspicious jobs.",
-        "url": "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "attackers-probing-gitlab-cvss-10-flaw-patch-immediately-2026-10-29"
-      },
-      {
-        "heading": "PAN-OS PHP2Shell bugs exploited on exposed UIs",
-        "body": "Internet exposed Palo Alto Networks management interfaces are getting hit via PHP2Shell vulnerabilities. Patch now, put the UI behind a VPN or ACLs, and check logs for signs of compromise.",
-        "url": "https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "active-exploitation-of-pan-os-php2shell-flaws-on-internet-ex-2026-10-29"
-      },
-      {
-        "heading": "VMware ESX logging bypass added to CISA KEV",
-        "body": "A China linked actor abused CVE-2026-41709 to reduce ESX audit visibility, and it is now on CISA’s KEV list. Update to fixed builds, review out of band logs, and tighten admin access to hosts.",
-        "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "cisa-adds-vmware-esx-logging-bypass-to-kev-patch-and-audit-n-2026-10-29"
-      },
-      {
-        "heading": "Cisco SD-WAN attacks stole IPSec keys",
-        "body": "Cisco Talos reports attackers abused a now patched SD-WAN flaw to plant KeyDrift malware and copy encryption keys, enabling decryption of site to site traffic. Patch, rotate keys, and hunt for related indicators.",
-        "url": "https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "cisco-sd-wan-attacks-stole-ipsec-keys-to-decrypt-site-to-sit-2026-10-29"
-      },
-      {
-        "heading": "Telegram for Android call bug allowed code execution",
-        "body": "A fixed flaw let attackers run code when a user answered a call. Push version 12.10.4 to Android devices and limit exposure to untrusted callers while you roll it out.",
-        "url": "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "update-telegram-for-android-voice-call-bug-allowed-remote-co-2026-10-29"
-      },
-      {
-        "heading": "26k valid cloud and AI keys exposed on Gitee",
-        "body": "Secret sprawl is alive and well with tens of thousands of working keys found in public repos. Scan for leaked credentials, rotate anything exposed, and enforce pre commit secret detection in developer workflows.",
-        "url": "https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "26k-valid-cloud-and-ai-keys-found-exposed-in-public-gitee-re-2026-10-29"
-      },
-      {
-        "heading": "GitHub previews npm package firewall",
-        "body": "GitHub’s new package firewall, now in public preview, can block suspicious npm packages at install time. Consider enabling it to cut supply chain risk in your developer environments.",
-        "url": "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
-        "source": "The Hacker News",
-        "category": "defense",
-        "storySlug": "github-debuts-npm-package-firewall-to-block-malicious-instal-2026-10-29"
-      }
-    ],
-    "signOff": "Keep the edge boring and the helpdesk quiet.",
-    "generatedAt": "2026-10-29T18:59:08.361Z"
   }
 ]
