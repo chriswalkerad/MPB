@@ -1,5 +1,47 @@
 [
   {
+    "slug": "critical-erlang-otp-tls-bug-lets-attackers-impersonate-serve-2026-11-30",
+    "title": "Critical Erlang/OTP TLS bug lets attackers impersonate servers",
+    "originalTitle": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "summary": "Patch Erlang/OTP now, CVE-2026-124286 lets attackers impersonate servers and intercept TLS traffic in Erlang/Elixir TLS clients, update to the latest OTP releases or your distro’s fixes.",
+    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-11-30T05:46:07.000Z",
+    "fetchedAt": "2026-11-30T08:08:31.263Z"
+  },
+  {
+    "slug": "new-open-source-tools-to-test-firewalls-and-boost-defense-2026-11-30",
+    "title": "New open-source tools to test firewalls and boost defense",
+    "originalTitle": "Hottest cybersecurity open-source tools of the month: November 2026",
+    "summary": "Leverage November’s standout open-source tools, including fireperf to stress test firewalls and routers, to strengthen network testing, detection workflows, and automation without new licenses.",
+    "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-11-30T05:00:04.000Z",
+    "fetchedAt": "2026-11-30T08:08:31.263Z"
+  },
+  {
+    "slug": "backdoored-php-obfuscator-injects-a-backdoor-into-your-code-2026-11-29",
+    "title": "Backdoored PHP obfuscator injects a backdoor into your code",
+    "originalTitle": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+    "summary": "Avoid obfuscator.tools entirely, SANS ISC reports it adds a backdoor to obfuscated PHP code, audit and replace any affected files, rotate credentials, and monitor web servers for indicators.",
+    "url": "https://isc.sans.edu/diary/rss/33556",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-11-29T21:02:10.000Z",
+    "fetchedAt": "2026-11-30T08:08:31.263Z"
+  },
+  {
     "slug": "new-balance-japan-breach-exposes-3-7-million-customer-record-2026-11-29",
     "title": "New Balance Japan breach exposes 3.7 million customer records",
     "originalTitle": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -2449,33 +2491,5 @@
     "category": "threats",
     "publishedAt": "2026-11-16T08:15:12.000Z",
     "fetchedAt": "2026-11-16T21:58:10.323Z"
-  },
-  {
-    "slug": "ory-hydra-an-open-source-oauth2-oidc-server-for-your-stack-2026-11-16",
-    "title": "Ory Hydra, an open-source OAuth2/OIDC server for your stack",
-    "originalTitle": "Ory Hydra: Open-source OAuth 2.0 server and OpenID Connect provider",
-    "summary": "Use Hydra to issue and validate tokens with OAuth2 and OpenID Connect, integrating with your existing identity instead of building a server from scratch.",
-    "url": "https://www.helpnetsecurity.com/2026/11/16/ory-hydra-oauth-server-open-source/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-16T06:00:29.000Z",
-    "fetchedAt": "2026-11-16T06:20:35.330Z"
-  },
-  {
-    "slug": "ai-flags-99-flaws-in-legacy-tcp-ip-stacks-replace-or-isolate-2026-11-16",
-    "title": "AI flags 99 flaws in legacy TCP/IP stacks, replace or isolate",
-    "originalTitle": "AI uncovers flaws in discontinued devices with no vendor left to patch them",
-    "summary": "Audit and segment or replace end-of-life gear, researchers used AI to uncover 99 vulnerabilities across 10 TCP/IP stacks in discontinued devices.",
-    "url": "https://www.helpnetsecurity.com/2026/11/16/forescout-ai-models-vulnerability-research/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-16T05:00:22.000Z",
-    "fetchedAt": "2026-11-16T06:20:35.330Z"
   }
 ]
