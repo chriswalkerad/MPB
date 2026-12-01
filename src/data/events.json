@@ -22587,5 +22587,195 @@
     "url": "https://cybersecuritysummit.com/summits/",
     "source": "Cybersecurity Summit",
     "description": "Full day summit bringing CISOs and practitioners together for sessions, panels and solution briefings, with CPEs available. A compact way to reset your security roadmap before fall."
+  },
+  {
+    "name": "The Future of Cybersecurity & Operating Enterprise AI at Scale",
+    "slug": "the-future-of-cybersecurity-operating-enterprise-ai-at-scale-2027",
+    "date": "2027-01-19T17:30:00",
+    "type": "meetup",
+    "format": "in-person",
+    "city": "Los Angeles",
+    "state": "CA",
+    "region": "west-coast",
+    "cost": "",
+    "tags": [
+      "AI & Machine Learning",
+      "Community & General"
+    ],
+    "url": "https://www.meetup.com/issa-la/events/317619315/",
+    "source": "ISSA LA (Meetup)",
+    "description": "ISSA Los Angeles hosts a practical session on running enterprise AI safely, with a focus on what actually works in production. Expect real world lessons for defenders and program owners."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Jacksonville 2026",
+    "slug": "the-official-cybersecurity-summit-jacksonville-2026",
+    "date": "2026-12-02T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Jacksonville",
+    "state": "FL",
+    "region": "southeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "MSP & Channel"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Executive level conference with practitioner talks, panels, and vendor briefings tailored to the Jacksonville community. Solid one day format for fresh intel and peer connections."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Financial Security 2027",
+    "slug": "the-official-cybersecurity-summit-financial-security-2027",
+    "date": "2027-04-14T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Compliance & GRC",
+      "Community & General"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Virtual summit focused on defending financial services, risk management, and regulatory realities. Good fit if you live in audits and incident playbooks."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: OT Critical Infrastructure Security 2027",
+    "slug": "the-official-cybersecurity-summit-ot-critical-infrastructure-2027",
+    "date": "2027-04-28T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Threat Intelligence",
+      "Incident Response"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "OT and critical infrastructure security, from asset visibility to resilient operations. If you secure plants or pipelines, this one is worth your calendar."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Network Security 2027",
+    "slug": "the-official-cybersecurity-summit-network-security-2027",
+    "date": "2027-05-05T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Threat Intelligence",
+      "Community & General"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A fast moving look at modern network defense, segmentation, and monitoring. Come for pragmatic tactics you can actually deploy."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: AI for the Next-Generation SOC 2027",
+    "slug": "the-official-cybersecurity-summit-ai-for-the-next-generation-2027",
+    "date": "2027-05-26T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AI & Machine Learning",
+      "Incident Response"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "How AI is changing SOC workflows, detections, and response. Learn where AI helps, where it hurts, and how to keep humans in the loop."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Data Security 2027",
+    "slug": "the-official-cybersecurity-summit-data-security-2027",
+    "date": "2027-06-09T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Cloud Security",
+      "Compliance & GRC"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Data classification, access, and protection across cloud and on prem. Useful for teams wrestling with sprawl and compliance pressure."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: State of Vulnerability Management 2027",
+    "slug": "the-official-cybersecurity-summit-state-of-vulnerability-man-2027",
+    "date": "2027-06-23T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AppSec & DevSecOps",
+      "Community & General"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Coverage on scanning, prioritization, and patch pipelines that scale. Expect practical tips to shrink backlog without breaking production."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: AI Expsoure 2027",
+    "slug": "the-official-cybersecurity-summit-ai-expsoure-2027",
+    "date": "2027-07-28T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AI & Machine Learning",
+      "Compliance & GRC"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Explores AI risks and attack surface, with guidance on governance and controls. A good checkpoint for teams piloting AI in the enterprise."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Identity 2027",
+    "slug": "the-official-cybersecurity-summit-identity-2027-2",
+    "date": "2027-08-18T11:00:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Identity & Access",
+      "Community & General"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Identity and access topics from MFA to PAM and non human identities. Strong content for teams maturing zero trust."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Jacksonville 2027",
+    "slug": "the-official-cybersecurity-summit-jacksonville-2027",
+    "date": "2027-12-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Jacksonville",
+    "state": "FL",
+    "region": "southeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "MSP & Channel"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One day executive event for the Jacksonville security community, with keynotes, panels, and a curated expo. Good mix of strategy and practitioner insight."
   }
 ]
