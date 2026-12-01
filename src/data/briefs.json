@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-01",
+    "date": "2026-12-01",
+    "title": "Live Exploits, Token Theft, and 2FA Trouble",
+    "intro": "Active exploits are hitting web apps, WordPress, and monitoring tools, while a critical broker bug and a crafty M365 phish kit target access tokens. Also, pause Google Authenticator updates on iOS 27 and keep AI agents on a short leash.",
+    "items": [
+      {
+        "heading": "Next.js React2Shell mass credential theft",
+        "body": "Attackers are exploiting React2Shell in Next.js to steal credentials at scale. That puts cloud accounts, CI/CD, and AI service integrations at risk of takeover. Patch affected apps, revoke and rotate those credentials, and hunt across logs and endpoints for automated exploitation.",
+        "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+        "source": "Dark Reading",
+        "category": "threats",
+        "storySlug": "next-js-react2shell-exploited-mass-credential-theft-2026-11-30"
+      },
+      {
+        "heading": "WP Rocket flaw actively exploited",
+        "body": "A flaw in the WP Rocket caching plugin is being actively exploited to run arbitrary PHP on WordPress sites. Compromise here means admin takeovers and webshells. Update to the fixed release, remove any unauthorized admin users or shells, and audit logs for arbitrary PHP execution.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "wordpress-wp-rocket-flaw-actively-exploited-patch-now-2026-11-30"
+      },
+      {
+        "heading": "Cacti 4HTTP2SHELL exploited",
+        "body": "The 4HTTP2SHELL issue in Cacti is being used to run commands on monitoring servers. These boxes often carry high trust, so a foothold here can open doors across the network. Apply the latest update, disable public access to Cacti, and check for miners, cron jobs, or suspicious admin accounts.",
+        "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "cacti-4http2shell-exploited-to-run-commands-patch-now-2026-11-30"
+      },
+      {
+        "heading": "RabbitMQ OAuth2 bug grants admin",
+        "body": "A critical OAuth2 flaw in RabbitMQ’s management plugin can grant admin access. If you use that path, a broker takeover is on the table. Upgrade to 4.4.1 or 4.3.8, restrict the management port, and rotate tokens created since disclosure.",
+        "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "critical-rabbitmq-oauth2-bug-allows-admin-access-update-asap-2026-11-30"
+      },
+      {
+        "heading": "M365 phishing via device code flow",
+        "body": "A new phishing kit steals Microsoft 365 access by abusing the device code flow. This can hijack passwordless auth and leave attackers holding tokens. Block or harden device code auth with Conditional Access, monitor token issuance, and enforce MFA and sign-in risk policies.",
+        "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+        "source": "Help Net Security",
+        "category": "threats",
+        "storySlug": "new-m365-phishing-kit-steals-access-via-device-code-flow-2026-11-30"
+      },
+      {
+        "heading": "easyDNS breach exposed AWS keys",
+        "body": "easyDNS disclosed a breach that exposed customer AWS keys stored with the service. Anyone affected faces potential cloud misuse. Revoke and rotate those keys immediately, audit cloud activity for anomalies, and reset easyMail passwords with MFA enforced.",
+        "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "easydns-breach-exposed-customer-aws-keys-rotate-immediately-2026-11-30"
+      },
+      {
+        "heading": "Authenticator update breaks iOS 27",
+        "body": "The latest Google Authenticator update is breaking iOS 27, which can strand users without 2FA. That means support pain and locked accounts. Pause Authenticator updates on iOS 27, make sure users have backup 2FA methods and recovery codes, and prep workflows to recover accounts.",
+        "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+        "source": "BleepingComputer",
+        "category": "industry",
+        "storySlug": "google-authenticator-update-breaks-ios-27-don-t-update-yet-2026-11-30"
+      },
+      {
+        "heading": "CISA warns on offensive AI frameworks",
+        "body": "CISA is calling out offensive AI frameworks like ARTEX, Cairn, PentAGI, and HexStrike and offering countermeasures. Treat agents like interns with sharp tools, only give them what they need. Limit permissions and tool access, log and review agent activity, and deploy detections for these frameworks.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+        "source": "CISA Advisories",
+        "category": "ai-security",
+        "storySlug": "cisa-warns-on-ai-offensive-frameworks-offers-countermeasures-2026-11-30"
+      }
+    ],
+    "signOff": "Backups tested, patches applied, coffee acquired. Carry on.",
+    "generatedAt": "2026-12-01T03:54:40.993Z"
+  },
+  {
     "slug": "2026-11-29",
     "date": "2026-11-29",
     "title": "Trojanized tools, urgent updates, and two big breaches",
@@ -2056,79 +2130,5 @@
     ],
     "signOff": "Ship the patches, then go fix that printer.",
     "generatedAt": "2026-10-31T17:47:48.224Z"
-  },
-  {
-    "slug": "2026-10-30",
-    "date": "2026-10-30",
-    "title": "\"Exploits are live, remote tools in the crosshairs\"",
-    "intro": "Active exploits are hitting widely used platforms, and remote support tools need attention. Patch fast, tighten permissions, and give social engineers nothing to work with.",
-    "items": [
-      {
-        "heading": "WordPress RCE under active attack",
-        "body": "Attackers are abusing a new unauthenticated race condition to land remote code execution on WordPress sites. Patch or temporarily disable the vulnerable component and add WAF rules to slow bursty requests and block obvious payloads. Back up, scan for unexpected files or users, and keep exposed admin panels off the public internet where possible.",
-        "url": "https://www.securityweek.com/fresh-wordpress-vulnerability-in-attackers-crosshairs/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "new-wordpress-rce-under-attack-unauthenticated-attempts-spot-2026-10-30"
-      },
-      {
-        "heading": "GitLab RCE and Cisco firewall bug land in KEV",
-        "body": "CISA added a GitLab CE or EE remote code execution, CVE-2026-97229, and a Cisco firewall denial of service to the Known Exploited Vulnerabilities list after confirmed attacks. Treat both as urgent, patch now, and limit exposure of management interfaces until you can. If you follow KEV timelines, your clock is ticking.",
-        "url": "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "cisa-gitlab-rce-and-cisco-firewall-bug-under-active-attack-2026-10-30"
-      },
-      {
-        "heading": "TeamViewer bug lets hosts hijack tech machines",
-        "body": "CVE-2026-111585 could allow a malicious host to execute code on the support technician side. Update TeamViewer to the latest release and review session permission templates, especially file transfer and clipboard. Run remote assistance from least privilege accounts and restrict tech-side actions when connecting to untrusted hosts.",
-        "url": "https://www.securityweek.com/teamviewer-flaw-could-let-malicious-hosts-take-over-support-technicians-machines/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "teamviewer-bug-could-let-hosts-hijack-support-techs-update-n-2026-10-30"
-      },
-      {
-        "heading": "Drupal Commerce auth bypass exploited",
-        "body": "A highly critical authorization bypass in Commerce Core is being used to view and modify store orders. Patch immediately, then audit recent orders and cancel or refund anything suspicious. Review admin access, API keys, and webhooks tied to the store, and rotate credentials if you see tampering.",
-        "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "drupal-commerce-flaw-exploited-patch-and-audit-orders-now-2026-10-30"
-      },
-      {
-        "heading": "Polymarket drained by compromised web tool",
-        "body": "Malicious third-party code hijacked logged-in sessions and siphoned over two million dollars, a classic Magecart-style supply chain hit. If you run sites that rely on third-party scripts, invalidate sessions, rotate tokens, and review dependencies. Tighten with Content Security Policy and Subresource Integrity, and monitor for unexpected script changes.",
-        "url": "https://www.securityweek.com/2-million-drained-from-polymarket-traders-in-new-supply-chain-attack/",
-        "source": "SecurityWeek",
-        "category": "threats",
-        "storySlug": "polymarket-drained-via-compromised-web-tool-hijacking-logged-2026-10-30"
-      },
-      {
-        "heading": "Impostor help desks are winning with low info",
-        "body": "Attackers are prying open remote access with only names and emails, no deep recon needed. Train staff to verify callers, enforce callback to a known number, and require tickets plus manager approval for remote sessions. Lock remote tools behind SSO and MFA, and use least privilege policies for ad hoc access.",
-        "url": "https://www.helpnetsecurity.com/2026/10/30/cisco-talos-it-help-desk-vishing/",
-        "source": "Help Net Security",
-        "category": "threats",
-        "storySlug": "impostor-it-help-desks-are-getting-remote-access-with-just-n-2026-10-30"
-      },
-      {
-        "heading": "Trojanized Claude Code update backdoors SSH",
-        "body": "Update 2.1.313 of the Claude Code extension from Cursor planted a persistent SSH backdoor. If you installed it, remove the extension, rotate SSH keys anywhere it touched, and reinstall from a trusted store. Audit developer machines for changes in ~/.ssh config and authorized_keys.",
-        "url": "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "trojanized-claude-code-update-planted-persistent-ssh-backdoo-2026-10-30"
-      },
-      {
-        "heading": "Windows 11 fix for Always On VPN failures",
-        "body": "Microsoft has finally resolved the Always On VPN connection problems introduced by the September 2026 patches. Push the latest Windows 11 updates, then retest tunnels and access policies. Stage the rollout for remote users and keep a rollback plan ready just in case.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-finally-fixes-vpn-issues-caused-by-september-updates/",
-        "source": "BleepingComputer",
-        "category": "defense",
-        "storySlug": "microsoft-fixes-windows-11-always-on-vpn-breakage-from-septe-2026-10-30"
-      }
-    ],
-    "signOff": "Stay sharp, ship patches, and keep the help desk skeptical.",
-    "generatedAt": "2026-10-30T18:39:00.511Z"
   }
 ]
