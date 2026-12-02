@@ -1,5 +1,140 @@
 [
   {
+    "slug": "backdoored-2fa-and-ai-apps-found-in-microsoft-store-2026-12-01",
+    "title": "Backdoored 2FA and AI apps found in Microsoft Store",
+    "originalTitle": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+    "summary": "If users installed 2FA or AI image tools from Microsoft Store recently, remove them, rotate credentials, and tighten Store and endpoint allowlists, investigators found hidden backdoors.",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-01T20:35:25.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "cisa-warns-ai-agent-attack-kits-hitting-us-agencies-2026-12-01",
+    "title": "CISA warns AI agent attack kits hitting US agencies",
+    "originalTitle": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+    "summary": "Review CISA guidance and tune detections for ARTEX, Cairn and similar frameworks, the agency is handling numerous AI-assisted intrusions against federal and state networks.",
+    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-01T16:59:00.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "update-iphones-now-drive-by-exploit-hits-older-ios-via-websi-2026-12-01",
+    "title": "Update iPhones now, drive-by exploit hits older iOS via websites",
+    "originalTitle": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+    "summary": "Update iOS to the latest version and enforce minimum OS levels, a web-based exploit can compromise older iPhones on visit and access apps like WhatsApp.",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-01T16:50:26.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "rethink-help-desk-identity-checks-for-ai-voice-deepfakes-2026-12-01",
+    "title": "Rethink help desk identity checks for AI voice deepfakes",
+    "originalTitle": "Why the Service Desk Must Rethink Identity Verification",
+    "summary": "Adopt mandatory identity verification and stronger account recovery controls, AI voice cloning and deepfakes undermine knowledge-based checks and elevate impersonation risks for service desks.",
+    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-01T15:01:11.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "easydns-breach-exposes-customer-data-and-aws-keys-2026-12-01",
+    "title": "easyDNS breach exposes customer data and AWS keys",
+    "originalTitle": "easyDNS Data Breach Impacts Customer Information",
+    "summary": "If you use easyDNS, rotate API keys and passwords, enable MFA, and watch for suspicious logins, exposed data includes AWS keys, contact details, billing, and password hashes.",
+    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-01T13:37:38.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "microsoft-entra-adds-mfa-checks-to-block-telephony-based-fra-2026-12-01",
+    "title": "Microsoft Entra adds MFA checks to block telephony-based fraud",
+    "originalTitle": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "summary": "Enable the new protections and reduce reliance on SMS and voice MFA, Microsoft is rolling out Entra ID checks to detect and block automated MFA fraud campaigns.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-01T11:56:28.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "wp-rocket-flaw-under-active-attack-patch-wordpress-sites-now-2026-12-01",
+    "title": "WP Rocket flaw under active attack, patch WordPress sites now",
+    "originalTitle": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+    "summary": "Update WP Rocket to 3.24.2 or later and hunt for webshells, attackers exploit insufficient validation to force malicious downloads and gain unauthenticated code execution.",
+    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-01T10:59:57.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
+    "slug": "cisa-flags-hfs-and-typo3-bugs-under-attack-patch-or-isolate-2026-12-01",
+    "title": "CISA flags HFS and TYPO3 bugs under attack, patch or isolate",
+    "originalTitle": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "summary": "Find and remediate Rejetto HFS and TYPO3 installs fast, both were added to CISA KEV after active exploitation, signaling real compromise risk and urgent patching needs.",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-01T05:10:24.000Z",
+    "fetchedAt": "2026-12-02T02:11:47.120Z"
+  },
+  {
     "slug": "google-authenticator-update-breaks-ios-27-don-t-update-yet-2026-11-30",
     "title": "Google Authenticator update breaks iOS 27, don’t update yet",
     "originalTitle": "New Google Authenticator update locks iOS 27 users out of accounts",
@@ -2215,253 +2350,5 @@
     "category": "threats",
     "publishedAt": "2026-11-18T02:52:04.000Z",
     "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "secrets-in-docker-images-are-stolen-within-seconds-of-upload-2026-11-17",
-    "title": "Secrets in Docker images are stolen within seconds of upload",
-    "originalTitle": "Cloud keys leaked in Docker Hub images are stolen within seconds",
-    "summary": "Never bake secrets into container images, attackers harvest exposed cloud keys from public Docker Hub within seconds, so scan before publishing, rotate credentials, and lock tokens to minimal scopes.",
-    "url": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-17T21:27:17.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "themailer-uses-ai-to-supercharge-phishing-at-scale-2026-11-17",
-    "title": "TheMailer uses AI to supercharge phishing at scale",
-    "originalTitle": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
-    "summary": "Expect more convincing and evasive email lures, the TheMailer kit lets criminals plug in AI models to personalize phish at scale, so tighten email security, MFA and user training.",
-    "url": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-17T20:58:13.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "google-ai-agents-are-automating-live-intrusions-2026-11-17",
-    "title": "Google: AI agents are automating live intrusions",
-    "originalTitle": "Chinese state group developing automated attack tool for cyber espionage, Google says",
-    "summary": "Assume attackers will chain autonomous AI tools into your kill chain, restrict agent permissions, monitor automation, and patch quickly as weaponization speed increases.",
-    "url": "https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/ai-framework-autonomously-weaponized-flaws-in-real-attacks-google-says/"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/17/ai-powered-cyberattacks-gtig-report/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-17T18:50:00.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "fireworks-breach-ripples-cursor-and-uber-data-exposed-2026-11-17",
-    "title": "Fireworks breach ripples: Cursor and Uber data exposed",
-    "originalTitle": "Cursor Traces Malicious Claude Code Extension to Third-Party Breach",
-    "summary": "Review third party AI integrations, rotate credentials and audit access, a compromised Fireworks key let attackers pull Cursor data and exposed nearly 150,000 Uber driver records.",
-    "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-17T18:38:37.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "oracle-ships-java-fixes-critical-openjdk-rce-reported-2026-11-17",
-    "title": "Oracle ships Java fixes, critical OpenJDK RCE reported",
-    "originalTitle": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-    "summary": "Apply today's Java SE updates across endpoints and servers, and track reports of CVE-2026-114938 in OpenJDK for potential RCE risk in downstream stacks.",
-    "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-17T15:17:36.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "phishing-kits-now-replay-microsoft-365-sessions-2026-11-17",
-    "title": "Phishing kits now replay Microsoft 365 sessions",
-    "originalTitle": "Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions",
-    "summary": "Harden M365 against token theft, Huntress shows kits like EvilTokens replaying captured session cookies and provides detection and containment guidance defenders can apply now.",
-    "url": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-17T15:01:11.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "screenconnect-servers-hit-in-month-long-exploit-campaign-2026-11-17",
-    "title": "ScreenConnect servers hit in month-long exploit campaign",
-    "originalTitle": "MSP ScreenConnect Servers Targeted in Month-Long Campaign",
-    "summary": "If you run ScreenConnect, patch CVE-2026-84869 and audit guest-pushed files, over 688,000 exploit requests hit 40 plus servers in active attacks.",
-    "url": "https://www.securityweek.com/msp-screenconnect-servers-targeted-in-month-long-campaign/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-17T13:24:43.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "n-able-patches-17-n-central-zero-days-kills-legacy-apis-2026-11-17",
-    "title": "N-able patches 17 N-central zero-days, kills legacy APIs",
-    "originalTitle": "N-able Kills Legacy APIs, Patches 17 N-central Zero-Days",
-    "summary": "Patch N-central immediately and remove deprecated API dependencies, these zero-days are being exploited and legacy interfaces increase blast radius for MSP environments.",
-    "url": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-17T12:28:45.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "patch-java4shell-now-rce-risk-for-jira-jenkins-keycloak-2026-11-17",
-    "title": "Patch Java4Shell now: RCE risk for Jira, Jenkins, Keycloak",
-    "originalTitle": "Critical Java Vulnerability Requires Immediate Patching",
-    "summary": "Prioritize patching OpenJDK CVE-2026-114938 across servers and apps, pre-auth RCE via the HotSpot Base64 decoder exposes widely used tools like Jira, Jenkins, Keycloak and Confluence.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-17T12:00:00.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "apple-adds-tighter-macos-app-permissions-for-ai-agents-2026-11-17",
-    "title": "Apple adds tighter macOS app permissions for AI agents",
-    "originalTitle": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-    "summary": "Plan for macOS 27.3 changes, Device Control and Full Disk Access are split with more transparency so admins can limit AI agent data access by design.",
-    "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/17/apple-macos-app-permission-changes/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-17T11:07:31.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "optimizely-flaw-used-to-plant-malware-on-major-sites-2026-11-17",
-    "title": "Optimizely flaw used to plant malware on major sites",
-    "originalTitle": "Optimizely Vulnerability Exploited to Serve Malware on Major Websites",
-    "summary": "If your site uses Optimizely Web, rotate keys, update scripts and review recent web traffic for injected JavaScript that served malware to visitors.",
-    "url": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/17/optimizely-vulnerability-malicious-javascript/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-17T10:22:20.000Z",
-    "fetchedAt": "2026-11-17T20:51:49.612Z"
-  },
-  {
-    "slug": "screenconnect-attacks-continue-patch-to-26-6-5-now-2026-11-17",
-    "title": "ScreenConnect attacks continue, patch to 26.6.5 now",
-    "originalTitle": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-    "summary": "ConnectWise reports ongoing on-prem ScreenConnect intrusions, so update technician clients to 26.6.5 or later, disable risky extensions, hunt for SCKit persistence, and rotate credentials.",
-    "url": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-17T06:29:27.000Z",
-    "fetchedAt": "2026-11-17T07:50:30.751Z"
-  },
-  {
-    "slug": "intune-gets-one-policy-to-manage-windows-and-net-updates-2026-11-17",
-    "title": "Intune gets one policy to manage Windows and .NET updates",
-    "originalTitle": "Microsoft gives admins one policy to manage Windows patches and fixes for PCs that won’t boot",
-    "summary": "Use the new Windows Autopatch quality update policy in Intune to unify Windows and .NET patch controls and quickly recover unbootable PCs, simplifying MSP patch management.",
-    "url": "https://www.helpnetsecurity.com/2026/11/17/microsoft-windows-autopatch-controls/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-17T06:00:48.000Z",
-    "fetchedAt": "2026-11-17T07:50:30.751Z"
-  },
-  {
-    "slug": "n-able-n-central-hotfix-3-fixes-17-critical-flaws-patch-now-2026-11-17",
-    "title": "N-able N-central hotfix 3 fixes 17 critical flaws, patch now",
-    "originalTitle": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
-    "summary": "Patch N-central to 2026.4 Hotfix 3 immediately, attackers are exploiting earlier bugs to drop crypto miners, so update and audit exposed appliances and logs for compromise.",
-    "url": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-17T05:00:34.000Z",
-    "fetchedAt": "2026-11-17T07:50:30.751Z"
-  },
-  {
-    "slug": "optimizely-script-hack-skims-cards-hits-major-sites-2026-11-17",
-    "title": "Optimizely script hack skims cards, hits major sites",
-    "originalTitle": "Optimizely hack infected CNN, Fox News, BBC, Salesforce sites with malware",
-    "summary": "If you use Optimizely, audit and disable impacted scripts, rotate keys, and scan for skimmers after a supply chain attack pushed malicious JavaScript to site visitors.",
-    "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-17T02:12:17.000Z",
-    "fetchedAt": "2026-11-17T07:50:30.751Z"
   }
 ]
