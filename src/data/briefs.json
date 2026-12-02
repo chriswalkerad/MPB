@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "Backdoored apps, leaked keys, and active exploits",
+    "intro": "Supply chain and social engineering are both busy. Clean up risky installs, rotate what got exposed, and patch the internet-facing stuff before breakfast.",
+    "items": [
+      {
+        "heading": "Backdoored 2FA and AI apps in Microsoft Store",
+        "body": "Investigators found hidden backdoors in some 2FA and AI image tools from the Microsoft Store. If users grabbed these recently, rip them out, rotate any credentials they touched, and tighten Store and endpoint allowlists to approved publishers. Treat this like a supply chain hit and hunt for odd outbound connections from those endpoints.",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "backdoored-2fa-and-ai-apps-found-in-microsoft-store-2026-12-01"
+      },
+      {
+        "heading": "easyDNS breach exposes customer data and AWS keys",
+        "body": "easyDNS disclosed that customer data and AWS keys were exposed, along with contact details, billing info, and password hashes. If you use easyDNS, immediately rotate API and AWS keys, reset passwords, enable MFA everywhere, and monitor for suspicious logins. Assume keys could be abused and lock down access until you have fresh credentials deployed.",
+        "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "easydns-breach-exposes-customer-data-and-aws-keys-2026-12-01"
+      },
+      {
+        "heading": "CISA: AI agent attack kits hitting US agencies",
+        "body": "CISA is handling numerous AI-assisted intrusions and is calling out frameworks like ARTEX and Cairn. Review the guidance, update detections and hunts to recognize these toolkits, and brief your SOC on AI-driven operator behavior. Even if you do not support government tenants, tune coverage now so the first sighting is not in your own logs.",
+        "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+        "source": "The Record",
+        "category": "threats",
+        "storySlug": "cisa-warns-ai-agent-attack-kits-hitting-us-agencies-2026-12-01"
+      },
+      {
+        "heading": "Update iPhones: drive-by exploit on older iOS",
+        "body": "A web-based exploit is compromising older iPhones just by visiting a site and can access apps like WhatsApp. Push users to the latest iOS and enforce minimum OS levels in your MDM. Block outdated devices from corporate resources until they are compliant.",
+        "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "update-iphones-now-drive-by-exploit-hits-older-ios-via-websi-2026-12-01"
+      },
+      {
+        "heading": "WP Rocket RCE under active attack, patch now",
+        "body": "Attackers are abusing an input validation flaw in WP Rocket to force malicious downloads and gain unauthenticated code execution. Update to 3.24.2 or later immediately and hunt for webshells or unexpected files. If you manage client WordPress sites, confirm every instance is patched and restrict write permissions where possible.",
+        "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "wp-rocket-flaw-under-active-attack-patch-wordpress-sites-now-2026-12-01"
+      },
+      {
+        "heading": "CISA adds HFS and TYPO3 bugs to KEV, act fast",
+        "body": "Rejetto HFS and TYPO3 vulnerabilities are under active exploitation and now sit in CISA’s Known Exploited Vulnerabilities catalog. Inventory your environment for these services, patch quickly, or isolate and restrict exposure if you cannot patch today. Treat any exposed instance as potentially compromised and check logs for exploitation artifacts.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-flags-hfs-and-typo3-bugs-under-attack-patch-or-isolate-2026-12-01"
+      },
+      {
+        "heading": "Entra adds checks to block telephony MFA fraud",
+        "body": "Microsoft is rolling out Entra ID protections that detect and block automated SMS and voice MFA fraud campaigns. Turn on the new checks and shift users off telephony factors toward stronger methods. Review risky MFA prompts and tighten policies for high-value accounts.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "microsoft-entra-adds-mfa-checks-to-block-telephony-based-fra-2026-12-01"
+      },
+      {
+        "heading": "Rethink help desk ID checks amid voice deepfakes",
+        "body": "AI voice cloning makes knowledge-based help desk checks easy to defeat. Move to mandatory identity verification and stronger account recovery controls, and stop relying on shared secrets or caller familiarity. Build a clear escalation path that requires secure channels before any sensitive changes.",
+        "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "rethink-help-desk-identity-checks-for-ai-voice-deepfakes-2026-12-01"
+      }
+    ],
+    "signOff": "Alright, back to the queue.",
+    "generatedAt": "2026-12-02T11:50:46.272Z"
+  },
+  {
     "slug": "2026-12-01",
     "date": "2026-12-01",
     "title": "Live Exploits, Token Theft, and 2FA Trouble",
@@ -2056,79 +2130,5 @@
     ],
     "signOff": "See you on the other side of the patch window.",
     "generatedAt": "2026-11-01T18:27:16.125Z"
-  },
-  {
-    "slug": "2026-10-31",
-    "date": "2026-10-31",
-    "title": "Patch now: remote roots and backdoored extensions",
-    "intro": "Remote root bugs and supply chain surprises are lining up this morning. Patch fast, audit dev tools, and tighten sharing settings before the first call.",
-    "items": [
-      {
-        "heading": "Ivanti Connect Secure: unauthenticated root chain",
-        "body": "Attackers are chaining multiple flaws to pop Ivanti Connect Secure as root without logging in. CISA added the bugs to the KEV list, so assume exploitation is active. Patch immediately and kick off a compromise hunt on all gateways.",
-        "url": "https://thehackernews.com/2026/10/attackers-chain-three-ivanti-connect.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "ivanti-connect-secure-chain-grants-unauthenticated-root-patc-2026-10-31"
-      },
-      {
-        "heading": "Linux MPTCP bug yields remote root",
-        "body": "A critical flaw in MPTCP allows unauthenticated remote root via crafted network traffic. If any servers have MPTCP listeners, you are exposed. Patch affected kernels right away or disable MPTCP until you can, and inventory where MPTCP is enabled.",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "critical-linux-mptcp-bug-enables-remote-root-on-servers-2026-10-30"
-      },
-      {
-        "heading": "TeamViewer: controlled hosts could hit the controller",
-        "body": "A fixed flaw let a compromised remote machine crash or execute code on the viewer side. That flips your threat model if you manage lots of untrusted hosts. Update TeamViewer everywhere and treat remote endpoints as hostile until verified patched.",
-        "url": "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "teamviewer-bug-lets-controlled-pcs-attack-the-controller-2026-10-30"
-      },
-      {
-        "heading": "Chainalysis breach exposes customer identity data",
-        "body": "An external actor accessed Chainalysis customer identity data. Investigation content, authentication credentials, and session tokens were not accessed, but identity data will drive phishing. Alert affected users, warn support desks, and tune detections for lookalike emails.",
-        "url": "https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "chainalysis-breach-exposed-customer-identity-data-2026-10-31"
-      },
-      {
-        "heading": "Trojanized Claude Code extension backdoored Cursor users",
-        "body": "A trojanized Claude Code extension on the Cursor marketplace briefly backdoored up to 5,000 developers. If you or your clients used it, remove the package, rotate SSH keys, and audit ~/.ssh and startup scripts. If you find persistence, rebuild affected machines.",
-        "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "trojanized-claude-code-extension-backdoored-cursor-users-2026-10-30"
-      },
-      {
-        "heading": "Anthropic Cursor extension compromised for 12 hours",
-        "body": "A compromised Anthropic extension on the Cursor marketplace was live for about 12 hours. That is long enough for tokens and endpoints to get nicked. Audit developer endpoints, remove the package, rotate API keys, and monitor for suspicious activity.",
-        "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-        "source": "Ars Technica",
-        "category": "ai-security",
-        "storySlug": "anthropic-cursor-extension-backdoored-for-12-hours-2026-10-30"
-      },
-      {
-        "heading": "Malicious ChatGPT share links could read your chats",
-        "body": "A now fixed bug allowed attackers to run code in ChatGPT sessions and read private conversations via shared links. Social engineering carries the payload here. Train staff to avoid unknown ChatGPT share links and review sharing settings across org accounts.",
-        "url": "https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "malicious-chatgpt-share-links-could-read-your-chats-2026-10-31"
-      },
-      {
-        "heading": "Wireshark 5.0 RC: test before rollout",
-        "body": "The 5.0 release candidate is out, with changes coming to dissectors, plugins, capture workflows, and training. This will affect lab guides and field procedures. Put it through lab testing and prep updated training material before it lands in production.",
-        "url": "https://isc.sans.edu/diary/rss/33476",
-        "source": "SANS ISC",
-        "category": "defense",
-        "storySlug": "wireshark-5-0-release-candidate-lands-2026-10-31"
-      }
-    ],
-    "signOff": "Ship the patches, then go fix that printer.",
-    "generatedAt": "2026-10-31T17:47:48.224Z"
   }
 ]
