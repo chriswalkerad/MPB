@@ -1,5 +1,126 @@
 [
   {
+    "slug": "ai-pentest-tool-breached-isp-in-minutes-watch-for-fast-pivot-2026-12-02",
+    "title": "AI pentest tool breached ISP in minutes, watch for fast pivots",
+    "originalTitle": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "summary": "Attackers used CyberStrikeAI to plant PHP shells and query subscriber records within seven minutes, monitor for rapid multi-host pivots and lock down exposed Linux services.",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-02T19:30:57.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "pcloud-pass-vaults-accessed-rotate-passwords-and-secrets-2026-12-02",
+    "title": "pCloud Pass vaults accessed, rotate passwords and secrets",
+    "originalTitle": "pCloud confirms hackers accessed encrypted password vaults",
+    "summary": "Advise users to change their pCloud Pass master password, enable 2FA, and rotate any credentials or API keys stored, encrypted vault copies were exfiltrated.",
+    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-02T16:06:23.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "android-update-fixes-silent-rces-in-media-and-ims-2026-12-02",
+    "title": "Android update fixes silent RCEs in media and IMS",
+    "originalTitle": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+    "summary": "Deploy the December Android security update, three flaws allow remote code execution without user interaction via video decoding and telecom components.",
+    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-02T15:30:43.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "chrome-158-fixes-229-bugs-14-critical-roll-it-out-now-2026-12-02",
+    "title": "Chrome 158 fixes 229 bugs, 14 critical, roll it out now",
+    "originalTitle": "Chrome 158 Update Patches 229 Vulnerabilities",
+    "summary": "Push Chrome 158 through your management tools, it patches 229 vulnerabilities including 14 critical use-after-free issues commonly abused for browser exploits.",
+    "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-02T13:59:24.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "whatsapp-boots-older-iphones-update-ios-to-stay-protected-2026-12-02",
+    "title": "WhatsApp boots older iPhones, update iOS to stay protected",
+    "originalTitle": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "summary": "If users are logged out on iOS, update devices to supported versions immediately, a drive‑by iPhone malware threat forces WhatsApp to block vulnerable builds.",
+    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-02T13:05:42.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "hpe-cop-flaws-include-hardcoded-creds-patch-immediately-2026-12-02",
+    "title": "HPE COP flaws include hardcoded creds, patch immediately",
+    "originalTitle": "HPE warns of hardcoded credentials in Networking COP platform",
+    "summary": "Update HPE Networking Central On-Premises now, two CVSS 10 hardcoded credential bugs plus 19 others could enable full appliance takeover and data access.",
+    "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-02T11:31:04.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
+    "slug": "cisa-and-fbi-warn-of-ai-assisted-attacks-read-the-guidance-2026-12-02",
+    "title": "CISA and FBI warn of AI‑assisted attacks, read the guidance",
+    "originalTitle": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+    "summary": "Review and implement new CISA and FBI guidance on AI-enabled threats, adversaries are using AI to speed intrusions and scale operations beyond normal rules of engagement.",
+    "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-02T10:55:11.000Z",
+    "fetchedAt": "2026-12-03T07:04:54.619Z"
+  },
+  {
     "slug": "backdoored-2fa-and-ai-apps-found-in-microsoft-store-2026-12-01",
     "title": "Backdoored 2FA and AI apps found in Microsoft Store",
     "originalTitle": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
@@ -2057,298 +2178,5 @@
     "category": "ai-security",
     "publishedAt": "2026-11-19T08:00:00.000Z",
     "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "shadow-iot-is-sneaking-into-ot-even-game-consoles-on-prod-ne-2026-11-19",
-    "title": "Shadow IoT is sneaking into OT, even game consoles on prod nets",
-    "originalTitle": "Game consoles and Teslas are slipping past OT network segmentation",
-    "summary": "Claroty found consumer gadgets on hospital and factory networks, audit segments, enforce NAC and guest VLANs, block unknown MACs and remove nonbusiness devices from production networks.",
-    "url": "https://www.helpnetsecurity.com/2026/11/19/slipping-past-ot-network-segmentation/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-19T05:30:09.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "your-ai-automations-carry-employee-access-you-are-not-auditi-2026-11-19",
-    "title": "Your AI automations carry employee access you are not auditing",
-    "originalTitle": "AI agents inherit employee access, and nobody’s watching how they use it",
-    "summary": "Inventory and monitor AI agents in CRMs, project tools and automation platforms that run on creator credentials, restrict scopes, rotate tokens, log actions and gate sensitive data access.",
-    "url": "https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-19T05:00:37.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "emergency-php-security-fixes-land-nov-19-update-fast-2026-11-19",
-    "title": "Emergency PHP security fixes land Nov 19, update fast",
-    "originalTitle": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
-    "summary": "Plan immediate updates for all supported PHP versions as critical vulnerabilities are being patched November 19, test business apps, monitor vendor advisories and apply fixes quickly on internet exposed servers.",
-    "url": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T04:33:46.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "initial-access-brokers-go-quiet-expect-fewer-early-warnings-2026-11-18",
-    "title": "Initial access brokers go quiet, expect fewer early warnings",
-    "originalTitle": "Ransomware access brokers are moving their deals off public forums",
-    "summary": "With access sales moving off public forums, expect less early warning, tighten detection for VPN anomalies, webshells and RDP, harden MFA and block common initial access paths.",
-    "url": "https://www.helpnetsecurity.com/2026/11/19/ransomware-access-brokers-cybercrime/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-18T23:28:20.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "stolen-cloud-data-fuels-convincing-vendor-impersonation-atta-2026-11-18",
-    "title": "Stolen cloud data fuels convincing vendor impersonation attacks",
-    "originalTitle": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
-    "summary": "Attackers reuse stolen emails and documents to convincingly impersonate vendors after breaches, verify requests out of band, tighten identity protections and restrict shared cloud data exposure.",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-18T21:59:46.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "deepfake-tesla-livestream-scam-snags-millions-train-users-no-2026-11-18",
-    "title": "Deepfake Tesla livestream scam snags millions, train users now",
-    "originalTitle": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam",
-    "summary": "Attackers used an AI Elon Musk in a massive livestream to steal crypto, refresh user awareness and filters for fake streams and giveaway scams, block related domains.",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-18T20:49:32.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "supply-chain-breach-hits-40-irish-credit-unions-2026-11-18",
-    "title": "Supply-chain breach hits 40+ Irish credit unions",
-    "originalTitle": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-    "summary": "If you support Wellington IT or impacted credit unions, assume member data exposure, rotate credentials, enable fraud monitoring, and demand indicators, reset keys, and incident details from the vendor.",
-    "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-18T19:39:33.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "nginx-http-2-flaw-allows-unauthenticated-rce-update-now-2026-11-18",
-    "title": "NGINX HTTP/2 flaw allows unauthenticated RCE, update now",
-    "originalTitle": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-    "summary": "Patch NGINX to 1.31.9 or 1.30.7, or disable HTTP/2 support on internet-facing proxies, and review web server telemetry for crashes or child process anomalies.",
-    "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T18:31:17.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "f5-big-ip-critical-bugs-can-crash-traffic-patch-asap-2026-11-18",
-    "title": "F5 BIG-IP critical bugs can crash traffic, patch ASAP",
-    "originalTitle": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
-    "summary": "Update BIG-IP to vendor-fixed releases, review iRules and APM policies that trigger these flaws, and restrict exposure since TMM crashes can cause outages and potential code execution.",
-    "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T18:15:39.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "microsoft-agent-framework-pypi-hijacked-to-steal-cloud-creds-2026-11-18",
-    "title": "Microsoft Agent Framework PyPI hijacked to steal cloud creds",
-    "originalTitle": "Microsoft’s Agent Framework PyPI package compromised to steal credentials",
-    "summary": "Pull 1.26.3 or later, purge 1.26.1 and 1.26.2 from build systems, rotate Azure, GitHub, and Azure DevOps tokens, and audit developer endpoints for credential theft.",
-    "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-18T16:58:42.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "researchers-bypass-tpm-lockout-brute-force-hello-and-bitlock-2026-11-18",
-    "title": "Researchers bypass TPM lockout, brute force Hello and BitLocker PINs",
-    "originalTitle": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-    "summary": "Treat short PINs as weak, enforce 8+ digit or alphanumeric PINs, enable case intrusion alerts, and protect physical access since attackers can reset TPM lockouts with simple hardware tricks.",
-    "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T12:28:30.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "cisa-adds-four-actively-exploited-bugs-patch-these-now-2026-11-18",
-    "title": "CISA adds four actively exploited bugs, patch these now",
-    "originalTitle": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "summary": "Patch Synology DSM, BerriAI LiteLLM, Apache Axis and Vanderbilt products now, CISA added these to KEV for active exploitation, prioritize internet exposed systems and verify mitigations.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T12:00:00.000Z",
-    "fetchedAt": "2026-11-19T07:18:07.445Z"
-  },
-  {
-    "slug": "patch-java4shell-openjdk-flaw-across-servers-and-apps-2026-11-18",
-    "title": "Patch Java4Shell OpenJDK flaw across servers and apps",
-    "originalTitle": "Java4Shell OpenJDK flaw: Exploitation is tricky and hinges on specific CPUs (CVE-2026-114938)",
-    "summary": "Deploy Oracle and OpenJDK updates for CVE-2026-114938, prioritize internet-facing Java apps, and test high-risk services even if exploitation requires specific CPUs and conditions.",
-    "url": "https://www.helpnetsecurity.com/2026/11/18/java4shell-openjdk-vulnerability-cve-2026-114938/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T11:12:12.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "critical-puppet-server-rce-is-exploited-patch-immediately-2026-11-18",
-    "title": "Critical Puppet server RCE is exploited, patch immediately",
-    "originalTitle": "Critical Perforce Puppet RCE Exploited in Attacks",
-    "summary": "Upgrade Puppet Server to fixed versions, revoke untrusted agent certs, restrict inbound access, and check logs for anomalous agent activity since CVE-2026-115731 is under active attack and in CISA KEV.",
-    "url": "https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T10:37:08.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "apache-roller-rce-is-being-exploited-patch-now-2026-11-18",
-    "title": "Apache Roller RCE is being exploited, patch now",
-    "originalTitle": "Apache warns of Roller RCE vulnerability exploited in attacks",
-    "summary": "Update Roller to the fixed release, disable the XML-RPC endpoint if you cannot patch, and hunt for webshells and unusual Roller process activity on exposed servers.",
-    "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-18T10:35:05.000Z",
-    "fetchedAt": "2026-11-18T20:27:29.242Z"
-  },
-  {
-    "slug": "compromised-pypi-package-steals-cloud-creds-on-python-startu-2026-11-18",
-    "title": "Compromised PyPI package steals cloud creds on Python startup",
-    "originalTitle": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-    "summary": "If your builds pulled agent-framework 1.26.1 or 1.26.2 from PyPI, assume cloud credentials are compromised, remove the package, rotate all keys, and audit CI runners immediately.",
-    "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-18T06:45:26.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "bubbleloader-hides-in-trusted-windows-apps-to-drop-malware-2026-11-18",
-    "title": "BubbleLoader hides in trusted Windows apps to drop malware",
-    "originalTitle": "BubbleLoader malware turns copies of WinRAR and Windows Media Player into carriers",
-    "summary": "Block trojanized installers and enforce application control, BubbleLoader patches program entry points and hides payloads in PNGs to turn WinRAR, Media Player and other apps into malware droppers.",
-    "url": "https://www.helpnetsecurity.com/2026/11/18/winrar-bubbleloader-malware/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-18T06:00:03.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
-  },
-  {
-    "slug": "optimizely-hack-turned-178-major-websites-into-malware-traps-2026-11-18",
-    "title": "Optimizely hack turned 178 major websites into malware traps",
-    "originalTitle": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-    "summary": "Review and temporarily disable risky third-party tags, Optimizely’s breach injected credential-stealing malware into 178 high-traffic sites, underscoring CSP, SRI and vendor access hygiene.",
-    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-    "source": {
-      "name": "Krebs on Security"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks"
-      },
-      {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
-      },
-      {
-        "name": "The Record",
-        "url": "https://therecord.media/optimizely-malicious-code-customer-sites"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-18T02:52:04.000Z",
-    "fetchedAt": "2026-11-18T07:20:39.075Z"
   }
 ]
