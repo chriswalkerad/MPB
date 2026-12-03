@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-12-03",
+    "date": "2026-12-03",
+    "title": "Patch sprint, AI attackers picking up speed",
+    "intro": "Big patch day and a reminder that attackers have accelerators now. Prioritize network appliances and browsers, then mop up mobile and password managers.",
+    "items": [
+      {
+        "heading": "HPE Networking Central On-Prem: patch CVSS 10 bugs",
+        "body": "Two hardcoded credential flaws rated CVSS 10 plus 19 other issues in HPE Networking Central On-Premises can enable full appliance takeover and data access. Patch immediately and lock down management exposure until updated. Verify who can reach these systems and review logs for any odd admin activity.",
+        "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "hpe-cop-flaws-include-hardcoded-creds-patch-immediately-2026-12-02"
+      },
+      {
+        "heading": "Chrome 158 closes 229 holes, 14 critical",
+        "body": "Chrome 158 patches 229 vulnerabilities, including 14 critical use-after-free issues often used in real-world exploits. Push the update through your management tools and get those restarts. Include Chromium-based apps and kiosk devices in your sweep.",
+        "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "chrome-158-fixes-229-bugs-14-critical-roll-it-out-now-2026-12-02"
+      },
+      {
+        "heading": "Android December update fixes silent RCEs",
+        "body": "Three bugs in media and telecom components allow remote code execution without user action. Roll out the December Android update across managed devices, especially anything that handles video or voice. Remind users to install and reboot to complete the fix.",
+        "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "android-update-fixes-silent-rces-in-media-and-ims-2026-12-02"
+      },
+      {
+        "heading": "pCloud Pass vault copies were exfiltrated",
+        "body": "Encrypted vault copies were accessed, so treat stored credentials as potentially exposed over time. Have users change their pCloud Pass master password, enable 2FA, and rotate any passwords, API keys, or tokens kept in the vault. Watch for reused passwords in your environment and update those too.",
+        "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "pcloud-pass-vaults-accessed-rotate-passwords-and-secrets-2026-12-02"
+      },
+      {
+        "heading": "CISA and FBI warn on AI assisted attacks",
+        "body": "New guidance flags adversaries using AI to accelerate intrusions and scale operations. Read and implement the recommendations, then tune detections for rapid, automated pivots and tighten privileged access. Reinforce least privilege and review response playbooks for faster chains of events.",
+        "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+        "source": "SecurityWeek",
+        "category": "ai-security",
+        "storySlug": "cisa-and-fbi-warn-of-ai-assisted-attacks-read-the-guidance-2026-12-02"
+      },
+      {
+        "heading": "AI pentest tool breaks in fast",
+        "body": "Attackers using CyberStrikeAI planted PHP shells and queried subscriber records within seven minutes. Monitor for rapid multi host pivots and lock down exposed Linux services. Hunt for web shell indicators and tighten external service exposure.",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "ai-pentest-tool-breached-isp-in-minutes-watch-for-fast-pivot-2026-12-02"
+      },
+      {
+        "heading": "WhatsApp blocks vulnerable iOS builds",
+        "body": "A drive-by iPhone malware threat has led WhatsApp to block vulnerable iOS versions, some users on older devices may be logged out. Update devices to supported iOS builds to restore access and reduce risk. Consider enforcing minimum OS versions via MDM.",
+        "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "whatsapp-boots-older-iphones-update-ios-to-stay-protected-2026-12-02"
+      }
+    ],
+    "signOff": "Ship the patches, then check the alerts twice.",
+    "generatedAt": "2026-12-03T15:54:54.671Z"
+  },
+  {
     "slug": "2026-12-02",
     "date": "2026-12-02",
     "title": "Backdoored apps, leaked keys, and active exploits",
@@ -2056,79 +2122,5 @@
     ],
     "signOff": "Tickets can wait five minutes, patches cannot.",
     "generatedAt": "2026-11-02T22:21:26.340Z"
-  },
-  {
-    "slug": "2026-11-01",
-    "date": "2026-11-01",
-    "title": "Patch today, lock down SaaS, and tame third-party risk",
-    "intro": "Critical infra bugs, SaaS account takeovers, and script hijacks are in play. Get patches out and clamp down on credentials and third parties.",
-    "items": [
-      {
-        "heading": "CVSS 10 flaw in LXD and MicroCloud",
-        "body": "A critical bug lets attackers impersonate trusted clients and log in without a private key via the HTTPS API. Patch to the fixed releases now, restrict access to that API, and rotate client certificates. If you run LXD clusters or MicroCloud for customers, treat this as an emergency change.",
-        "url": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "critical-lxd-microcloud-bug-lets-attackers-impersonate-trust-2026-11-01"
-      },
-      {
-        "heading": "Android SMS of Death PoC released",
-        "body": "A single malicious text can crash phones or disrupt cellular service on unpatched devices, and a proof of concept is now public. Push the latest Android security update across your fleet and prioritize high risk users. Give your help desk a heads up if you expect lagging devices.",
-        "url": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "android-sms-of-death-poc-released-patch-devices-now-2026-10-31"
-      },
-      {
-        "heading": "Third-party script hijack drains Polymarket",
-        "body": "Attackers replaced a performance script with malware and drained funds from signed-in traders. This is your reminder that externally hosted scripts are a supply chain, not a convenience. Audit and self-host critical scripts, enable CSP and Subresource Integrity, and review third-party includes.",
-        "url": "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "polymarket-hack-tied-to-hijacked-third-party-script-2-7m-sto-2026-11-01"
-      },
-      {
-        "heading": "Northflank breach abused stored AI API keys",
-        "body": "Stored customer AI API keys were abused after a breach. Rotate and reissue all credentials and secrets kept in Northflank, audit API usage for abuse, and remove secrets from shared build and hosting systems. Assume any key you stored there is burned.",
-        "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "northflank-breach-abused-customer-ai-api-keys-2026-10-31"
-      },
-      {
-        "heading": "ChatGPT account takeover demo",
-        "body": "Researchers demonstrated a viable ChatGPT account takeover path. Treat it like any other SaaS: enforce MFA and SSO, audit team members and OAuth apps, and revoke suspicious sessions. Lock it down before users start pasting secrets into prompts.",
-        "url": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts/",
-        "source": "Simon Willison",
-        "category": "ai-security",
-        "storySlug": "chatgpt-account-takeover-demonstrated-lock-down-your-org-2026-10-31"
-      },
-      {
-        "heading": "Chainalysis breach via agentic attacks",
-        "body": "Attackers accessed internal tools and exposed customer names, emails, and roles. Alert affected users and expect targeted phishing. Review AI agent permissions, logging, and isolation controls before your own automations become a liability.",
-        "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "chainalysis-breach-tied-to-agentic-attacks-exposes-customer-2026-10-31"
-      },
-      {
-        "heading": "Chainalysis customer identity data exposed",
-        "body": "An external actor accessed Chainalysis customer identity data. The report says investigation content, authentication credentials, and session tokens were not accessed. Warn users and watch for phishing that leverages their identity details.",
-        "url": "https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "chainalysis-breach-exposed-customer-identity-data-2026-10-31"
-      },
-      {
-        "heading": "Pulling embedded files from OneNote for IR",
-        "body": "There is a SANS tool and process to extract embedded content from .one files, handy for investigating OneNote-delivered malware. Use it to triage suspicious notes and analyze attachments without opening them in the client.",
-        "url": "https://isc.sans.edu/diary/rss/33478",
-        "source": "SANS ISC",
-        "category": "defense",
-        "storySlug": "how-to-extract-embedded-files-from-onenote-for-analysis-2026-11-01"
-      }
-    ],
-    "signOff": "See you on the other side of the patch window.",
-    "generatedAt": "2026-11-01T18:27:16.125Z"
   }
 ]
