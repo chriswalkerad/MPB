@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-04",
+    "date": "2026-12-04",
+    "title": "Patch sprint: build hijacks, backup hits, crypto countdown",
+    "intro": "Active exploitation is hammering build systems, backups, and identity. Patch fast, audit hard, and start planning for a crypto change coming in 2027.",
+    "items": [
+      {
+        "heading": "TeamCity build agents spoofed",
+        "body": "Attackers are abusing CVE-2026-136858 to impersonate TeamCity On-Prem build agents and intercept builds, a classic supply chain setup. If you ship software or artifacts from TeamCity, treat this as urgent. Patch immediately, block or re-enroll untrusted agents, audit recent pipelines, and rotate any secrets used in builds.",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "teamcity-flaw-exploited-to-hijack-build-agents-patch-now-2026-12-04"
+      },
+      {
+        "heading": "Acronis backup plugin zero day",
+        "body": "A live exploit for CVE-2026-87887 lets attackers bypass authorization in Acronis Backup plugins for cPanel, WHM, and Plesk to reach backup data. Hosting stacks and MSP panels are juicy targets. Disable or update the plugins now, restrict panel access, review backup access logs, and rotate panel creds if you see anything odd.",
+        "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+        "source": "Help Net Security",
+        "category": "vulnerabilities",
+        "storySlug": "acronis-cpanel-whm-plesk-plugin-zero-day-exploited-2026-12-04"
+      },
+      {
+        "heading": "Veeam August flaws now under attack",
+        "body": "Two critical Veeam bugs from August are being actively exploited, per a national cyber agency. Backup platforms are prime ransomware pivot points. Apply the August patches, fence off management interfaces, and check logs for suspicious requests or new admin activity.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "attackers-now-exploiting-august-veeam-critical-bugs-2026-12-04"
+      },
+      {
+        "heading": "OpenEMR hit within 24 hours",
+        "body": "New OpenEMR bugs were weaponized a day after disclosure to steal login data from healthcare systems. If you host clinics or handle patient portals, assume targets are watching. Update immediately, rotate admin and user credentials, and review auth logs for unusual access.",
+        "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "openemr-flaws-exploited-within-a-day-patch-fast-2026-12-04"
+      },
+      {
+        "heading": "Rogue devices via device code phishing",
+        "body": "Huntress saw 468 attacker-controlled Windows devices planted across 305 tenants by abusing Entra ID device code flow phishing. That gives adversaries durable footholds with legit-looking devices. Audit device registrations, remove unknown endpoints, restrict or disable device code flow, and tighten enrollment with policy and MFA.",
+        "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+        "source": "Help Net Security",
+        "category": "threats",
+        "storySlug": "rogue-devices-planted-in-entra-id-via-device-code-phishing-2026-12-04"
+      },
+      {
+        "heading": "PingIDM and Azure API Mgmt added to KEV",
+        "body": "CISA put Ping Identity PingIDM and Microsoft Azure API Management flaws on the Known Exploited Vulnerabilities list, meaning active abuse. These should jump to the top of your patch board. Follow vendor guidance and remediate on the KEV timelines.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "source": "CISA Advisories",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-adds-pingidm-and-azure-api-management-bugs-to-kev-2026-12-04"
+      },
+      {
+        "heading": "Zimbra persistence beyond password resets",
+        "body": "Multiple Zimbra issues let mailbox takeovers survive even after a user changes their password. That is a nasty surprise for incident response. Update to 10.1.22, revoke tokens, review delegated access, and sign out active sessions across affected accounts.",
+        "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "new-zimbra-flaws-let-attackers-persist-after-password-resets-2026-12-04"
+      },
+      {
+        "heading": "Chrome sets P-256 CA distrust for 2027",
+        "body": "Chrome will stop trusting certificates that chain to ECDSA P-256 CA keys starting March 2027. This is a slow burn that will still break sites if you ignore it. Inventory your TLS chains now and coordinate with your CAs and vendors to move off affected hierarchies well ahead of the deadline.",
+        "url": "https://therecord.media/cryptography-google-chrome-security",
+        "source": "The Record",
+        "category": "industry",
+        "storySlug": "chrome-will-distrust-p-256-ca-keys-in-march-2027-2026-12-04"
+      }
+    ],
+    "signOff": "Alright, back to the queue. Patch what bites now and plan for what is next.",
+    "generatedAt": "2026-12-04T21:30:40.141Z"
+  },
+  {
     "slug": "2026-12-03",
     "date": "2026-12-03",
     "title": "Patch sprint, AI attackers picking up speed",
@@ -2048,79 +2122,5 @@
     ],
     "signOff": "Ship the patches, check the logs, then tackle the jammed tray 2.",
     "generatedAt": "2026-11-03T20:09:58.710Z"
-  },
-  {
-    "slug": "2026-11-02",
-    "date": "2026-11-02",
-    "title": "Perimeter fires: Ivanti, GitLab and NAS under active attack",
-    "intro": "Busy morning: two exploited enterprise bugs, NAS ransomware in the wild, and attackers sliding into Teams. Patch fast, lock down remote access, then sweep your dev tools.",
-    "items": [
-      {
-        "heading": "Ivanti gateways hit with chained zero days",
-        "body": "Two new flaws are being chained in zero day attacks since October. If you run Ivanti Connect Secure, patch immediately and prioritize updating gateways, then check for compromise.",
-        "url": "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "ivanti-connect-secure-hit-with-chained-zero-days-patch-now-2026-11-02"
-      },
-      {
-        "heading": "GitLab RCE actively exploited",
-        "body": "A max severity remote code execution bug is being used in the wild and over 1,000 servers remain unpatched. Update to the latest GitLab release and restrict internet exposure until you can verify posture.",
-        "url": "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "gitlab-rce-exploited-in-the-wild-thousands-still-unpatched-2026-11-02"
-      },
-      {
-        "heading": "C3RB3R ransomware goes after Synology NAS",
-        "body": "Attackers are actively targeting Synology NAS devices and will encrypt data if they are exposed. Update now and lock down remote access so these boxes are not reachable from the internet.",
-        "url": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "synology-warns-of-c3rb3r-ransomware-hitting-nas-devices-2026-11-02"
-      },
-      {
-        "heading": "Fake IT on Teams plus AD CS equals data theft",
-        "body": "Attackers posed as IT support on Teams to gain remote control, then minted certificates via AD CS to access privileged accounts. Disable or tightly vet external Teams chats and harden AD CS templates.",
-        "url": "https://thehackernews.com/2026/11/attackers-pose-as-it-support-on.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "attackers-pose-as-it-on-teams-abuse-ad-cs-to-steal-data-2026-11-02"
-      },
-      {
-        "heading": "Supermarket freezers hacked again",
-        "body": "Attackers twice remotely changed freezer temperatures across Europe, causing spoilage and spotlighting insecure remote access to building and OT systems. Segment OT from corporate networks and eliminate unnecessary remote entry points.",
-        "url": "https://therecord.media/cyberattack-grocery-freezers-europe",
-        "source": "The Record",
-        "category": "threats",
-        "storySlug": "hackers-hijack-supermarket-freezers-across-europe-again-2026-11-02"
-      },
-      {
-        "heading": "Malicious Claude Code extension via Cursor",
-        "body": "A bad Claude Code extension delivered through the Cursor IDE performed host reconnaissance and attempted a reverse SSH tunnel. Audit developer extensions, remove anything suspicious, and pin trusted plugins.",
-        "url": "https://www.securityweek.com/malicious-claude-code-extension-served-in-cursor-supply-chain-attack/",
-        "source": "SecurityWeek",
-        "category": "ai-security",
-        "storySlug": "malicious-claude-code-extension-pushed-via-cursor-ide-2026-11-02"
-      },
-      {
-        "heading": "VOLTA infostealer uses AI to pick richer targets",
-        "body": "A new infostealer uses AI to prioritize victims and maximize loot. Expect more of this, deploy EDR and tighten browser and credential hygiene to reduce the value and volume of what can be stolen.",
-        "url": "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "new-volta-infostealer-uses-ai-to-pick-the-richest-targets-2026-11-02"
-      },
-      {
-        "heading": "Windows Smart App Control fix",
-        "body": "Microsoft fixed an October issue that blocked activation of Smart App Control. Install the latest Windows 11 updates or re enable Smart App Control to restore application control.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-smart-app-control-broken-by-october-windows-update/",
-        "source": "BleepingComputer",
-        "category": "defense",
-        "storySlug": "microsoft-fixes-windows-smart-app-control-activation-issue-2026-11-02"
-      }
-    ],
-    "signOff": "Tickets can wait five minutes, patches cannot.",
-    "generatedAt": "2026-11-02T22:21:26.340Z"
   }
 ]
