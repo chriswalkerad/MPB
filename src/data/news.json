@@ -1,5 +1,140 @@
 [
   {
+    "slug": "teamcity-flaw-exploited-to-hijack-build-agents-patch-now-2026-12-04",
+    "title": "TeamCity flaw exploited to hijack build agents, patch now",
+    "originalTitle": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "summary": "Patch TeamCity On-Prem immediately, attackers are exploiting CVE-2026-136858 to impersonate build agents and intercept builds, risking supply chain compromise.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T19:18:19.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "chrome-will-distrust-p-256-ca-keys-in-march-2027-2026-12-04",
+    "title": "Chrome will distrust P-256 CA keys in March 2027",
+    "originalTitle": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "summary": "Inventory your TLS chains and coordinate with CAs now, Chrome will stop trusting certificates chaining to ECDSA P-256 CA keys in 2027 amid crypto concerns.",
+    "url": "https://therecord.media/cryptography-google-chrome-security",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+      }
+    ],
+    "category": "industry",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "openemr-flaws-exploited-within-a-day-patch-fast-2026-12-04",
+    "title": "OpenEMR flaws exploited within a day, patch fast",
+    "originalTitle": "OpenEMR healthcare software bugs exploited for credential theft",
+    "summary": "Update OpenEMR immediately and rotate credentials, attackers began exploiting newly disclosed bugs within 24 hours to steal login data from healthcare systems.",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T13:05:24.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "rogue-devices-planted-in-entra-id-via-device-code-phishing-2026-12-04",
+    "title": "Rogue devices planted in Entra ID via device code phishing",
+    "originalTitle": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+    "summary": "Audit and purge rogue device registrations and restrict device code flow, Huntress saw 468 attacker-controlled Windows devices added across 305 tenants via device code phishing.",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-04T12:41:06.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "cisa-adds-pingidm-and-azure-api-management-bugs-to-kev-2026-12-04",
+    "title": "CISA adds PingIDM and Azure API Management bugs to KEV",
+    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "summary": "Prioritize patching Ping Identity PingIDM and Microsoft Azure API Management, CISA says both are under active exploitation and should be remediated on deadline.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "acronis-cpanel-whm-plesk-plugin-zero-day-exploited-2026-12-04",
+    "title": "Acronis cPanel/WHM/Plesk plugin zero-day exploited",
+    "originalTitle": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+    "summary": "Disable or update Acronis Backup plugins for cPanel, WHM, and Plesk, CVE-2026-87887 is being exploited to bypass authorization and access backup data in targeted attacks.",
+    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T10:56:23.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "attackers-now-exploiting-august-veeam-critical-bugs-2026-12-04",
+    "title": "Attackers now exploiting August Veeam critical bugs",
+    "originalTitle": "Hackers now exploiting critical Veeam flaws patched in August",
+    "summary": "If you run Veeam, apply August patches and restrict management interfaces, Canadian cyber agency warns active exploitation of two critical flaws is underway.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T10:50:25.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
+    "slug": "new-zimbra-flaws-let-attackers-persist-after-password-resets-2026-12-04",
+    "title": "New Zimbra flaws let attackers persist after password resets",
+    "originalTitle": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "summary": "Patch to 10.1.22 and review token and delegated access settings, multiple Zimbra bugs let mailbox takeovers persist even after the user changes their password.",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T07:26:58.000Z",
+    "fetchedAt": "2026-12-04T20:45:03.851Z"
+  },
+  {
     "slug": "vbulletin-rce-fixed-public-exploit-is-out-patch-fast-2026-12-03",
     "title": "vBulletin RCE fixed, public exploit is out, patch fast",
     "originalTitle": "Critical vBulletin flaw lets attackers run commands without logging in",
@@ -1979,137 +2114,5 @@
     "category": "ai-security",
     "publishedAt": "2026-11-20T20:59:08.000Z",
     "fetchedAt": "2026-11-21T06:59:33.178Z"
-  },
-  {
-    "slug": "lawmakers-warn-on-chinese-open-weight-ai-check-your-model-su-2026-11-20",
-    "title": "Lawmakers warn on Chinese open-weight AI, check your model supply chain",
-    "originalTitle": "US companies’ use of Chinese open weight AI draws rebuke from House chairmen",
-    "summary": "Inventory where your AI models and weights come from, House leaders warn U.S. firms using cheaper Chinese open weights risk data exposure and national security compliance issues.",
-    "url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-20T20:25:00.000Z",
-    "fetchedAt": "2026-11-21T06:59:33.178Z"
-  },
-  {
-    "slug": "attackers-use-ai-tool-cairn-to-probe-targets-and-find-zero-d-2026-11-20",
-    "title": "Attackers use AI tool Cairn to probe targets and find zero days",
-    "originalTitle": "Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university",
-    "summary": "Prepare for faster recon and unknown bug hunting, researchers say a China-linked actor used the open source Cairn agent to persistently attack universities and likely discover a zero day.",
-    "url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-20T17:30:00.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "whatsapp-fixes-android-flaw-abused-to-boost-scam-credibility-2026-11-20",
-    "title": "WhatsApp fixes Android flaw abused to boost scam credibility",
-    "originalTitle": "WhatsApp Fixes Flaw Uncovered While Disrupting Scam Campaign",
-    "summary": "Update WhatsApp and WhatsApp Business on Android, Meta patched CVE-2026-23871 that may have been exploited to make scam messages appear more legitimate via ad-reply URL validation issues.",
-    "url": "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T16:01:02.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "n-able-breach-knocks-mail-assure-and-spamexperts-offline-2026-11-20",
-    "title": "N-able breach knocks Mail Assure and SpamExperts offline",
-    "originalTitle": "N-able says recent security breach led to major service outage",
-    "summary": "MSPs using N-able's email filtering should reset credentials and watch for phishing, attackers hit a server causing global outages for Mail Assure and SpamExperts Hosted Cloud.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/"
-      }
-    ],
-    "category": "msp-channel",
-    "publishedAt": "2026-11-20T13:18:36.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "patch-vcenter-now-zero-day-auth-bypass-exploited-since-septe-2026-11-20",
-    "title": "Patch vCenter now, zero-day auth bypass exploited since September",
-    "originalTitle": "VMware vCenter zero-day exploited for months before patch (CVE-2026-123890)",
-    "summary": "Admins should urgently apply Broadcom's vCenter fix for CVE-2026-123890, a 9.8 auth bypass exploited for months that grants unauthenticated admin access.",
-    "url": "https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "CISA Advisories",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T12:30:19.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "f5-issues-emergency-patches-for-critical-big-ip-rce-flaws-2026-11-20",
-    "title": "F5 issues emergency patches for critical BIG-IP RCE flaws",
-    "originalTitle": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-    "summary": "Patch internet-facing BIG-IP now to prevent RCE and DoS, five critical vulnerabilities are fixed and these devices are frequent targets.",
-    "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T10:57:43.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "sonicwall-gen-6-firewalls-won-t-get-fixes-retire-them-now-2026-11-20",
-    "title": "SonicWall Gen 6 firewalls won't get fixes, retire them now",
-    "originalTitle": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-    "summary": "Replace any internet-facing SonicWall Gen 6 appliances immediately, the vendor says unsupported devices will not receive security patches and are prime targets for automated attacks.",
-    "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T10:38:22.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "cisco-expressway-bug-under-active-exploit-get-it-off-the-int-2026-11-20",
-    "title": "Cisco Expressway bug under active exploit, get it off the internet",
-    "originalTitle": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-    "summary": "If you run Cisco Expressway, patch CVE-2026-76466 and restrict exposure now, attackers are already using PoC code to breach devices and pivot inside networks.",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T10:32:50.000Z",
-    "fetchedAt": "2026-11-20T20:08:04.450Z"
   }
 ]
