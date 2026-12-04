@@ -1,5 +1,171 @@
 [
   {
+    "slug": "vbulletin-rce-fixed-public-exploit-is-out-patch-fast-2026-12-03",
+    "title": "vBulletin RCE fixed, public exploit is out, patch fast",
+    "originalTitle": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "summary": "A critical vBulletin flaw allowing unauthenticated command execution has a working PoC, update to the November 19 release and check servers for webshells or odd admin activity.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-03T21:04:26.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "21-year-old-linux-bug-lets-ipv6-traffic-bypass-firewalls-2026-12-03",
+    "title": "21-year-old Linux bug lets IPv6 traffic bypass firewalls",
+    "originalTitle": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "summary": "A critical Netfilter conntrack flaw lets crafted IPv6 fragments slip past stateful rules, apply vendor kernel updates and consider dropping IPv6 fragments or disabling IPv6 at the edge.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-03T19:21:39.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "teamcity-auth-bypass-lets-attackers-hijack-build-agents-2026-12-03",
+    "title": "TeamCity auth bypass lets attackers hijack build agents",
+    "originalTitle": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+    "summary": "Patch TeamCity On-Prem to fix CVE-2026-136858 that lets unauthenticated attackers impersonate build agents, exposing secrets and builds, and restrict access plus rotate credentials used by agents.",
+    "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-03T14:44:24.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "device-code-phishing-plants-rogue-devices-in-305-entra-tenan-2026-12-03",
+    "title": "Device-code phishing plants rogue devices in 305 Entra tenants",
+    "originalTitle": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "summary": "Attackers abused device code flow to register over 400 rogue Windows devices, block device code auth where not needed, enforce compliant devices, and audit joined device registrations.",
+    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-03T14:14:17.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "nsa-urges-immediate-move-to-post-quantum-crypto-after-ai-fin-2026-12-03",
+    "title": "NSA urges immediate move to post-quantum crypto after AI findings",
+    "originalTitle": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+    "summary": "Citing undisclosed AI discoveries affecting current crypto, governments and vendors urge faster PQC adoption, inventory cryptography, enable hybrid TLS where supported, and track vendor timelines.",
+    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      },
+      {
+        "name": "The Record",
+        "url": "https://therecord.media/uk-cryptography-cyber-encryption"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-03T13:51:00.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "uk-to-ban-ransom-payments-by-public-sector-and-cni-orgs-2026-12-03",
+    "title": "UK to ban ransom payments by public sector and CNI orgs",
+    "originalTitle": "UK moves forward on ransomware ban, waters down reporting requirements",
+    "summary": "The UK will prohibit hospitals, schools, councils and CNI from paying ransoms, MSPs should update contracts, playbooks and insurance guidance and plan for recovery without payment.",
+    "url": "https://therecord.media/ransomware-united-kingdom-ban",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+      }
+    ],
+    "category": "industry",
+    "publishedAt": "2026-12-03T13:30:00.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "patch-acronis-backup-plugins-on-cpanel-whm-plesk-now-2026-12-03",
+    "title": "Patch Acronis Backup plugins on cPanel, WHM, Plesk now",
+    "originalTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "summary": "Acronis hotfixed an actively exploited auth flaw in its cPanel, WHM, and Plesk backup extensions, update immediately and hunt for unauthorized backups or new admin accounts.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
+    "slug": "hpe-central-on-prem-patches-fix-hardcoded-credential-flaws-2026-12-03",
+    "title": "HPE Central On-Prem patches fix hardcoded credential flaws",
+    "originalTitle": "HPE Patches Critical Flaws in Central On-Premises Platform",
+    "summary": "Critical issues in HPE Central On-Prem allow unauthenticated SSH and data access, apply updates now, restrict management interfaces, and rotate any credentials stored or used by the platform.",
+    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-03T10:54:19.000Z",
+    "fetchedAt": "2026-12-04T07:52:02.443Z"
+  },
+  {
     "slug": "ai-pentest-tool-breached-isp-in-minutes-watch-for-fast-pivot-2026-12-02",
     "title": "AI pentest tool breached ISP in minutes, watch for fast pivots",
     "originalTitle": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
@@ -1945,238 +2111,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-11-20T10:32:50.000Z",
     "fetchedAt": "2026-11-20T20:08:04.450Z"
-  },
-  {
-    "slug": "more-prompt-injection-data-made-models-easier-to-hijack-2026-11-20",
-    "title": "More prompt-injection data made models easier to hijack",
-    "originalTitle": "Your AI red team may be finding the same prompt injection thousands of times",
-    "summary": "Do not overfit defenses to one corpus, vary attack techniques, test with independent red teams, and add runtime guards for model outputs and tool use.",
-    "url": "https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-20T06:30:20.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "ai-agents-are-in-prod-api-keys-and-permissions-are-a-mess-2026-11-20",
-    "title": "AI agents are in prod, API keys and permissions are a mess",
-    "originalTitle": "AI agent API security hasn’t caught up with agents already running in production",
-    "summary": "Inventory AI agents, move keys to a managed secrets store, enforce least privilege and rotation, and monitor agent API calls before a prompt goes sideways.",
-    "url": "https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-20T05:30:11.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "new-windows-fastunlock-trick-runs-apps-on-a-locked-pc-2026-11-20",
-    "title": "New Windows FastUnlock trick runs apps on a locked PC",
-    "originalTitle": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-    "summary": "Until Microsoft ships a fix, lock down physical access, enable full disk encryption, block removable media, and log off instead of locking on shared systems.",
-    "url": "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T05:30:01.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "patch-vcenter-now-auth-bypass-zero-day-exploited-since-septe-2026-11-20",
-    "title": "Patch vCenter now, auth bypass zero-day exploited since September",
-    "originalTitle": "VMware patches vCenter zero-day exploited in attacks since September",
-    "summary": "Update vCenter Server immediately, a critical authentication bypass has been exploited in the wild since September, restrict vCenter exposure, review logs, and rotate credentials.",
-    "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T00:26:25.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "update-asus-control-center-express-hard-coded-key-enables-ta-2026-11-19",
-    "title": "Update ASUS Control Center Express, hard-coded key enables takeover",
-    "originalTitle": "ASUS warns of critical hard-coded key flaw in Control Center Express",
-    "summary": "Upgrade to 1.7.29 now, three critical bugs including a hard-coded encryption key allow remote admin takeover of the console and managed devices, audit access and rotate credentials.",
-    "url": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T21:15:59.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "patch-php-now-november-release-fixes-multiple-critical-rce-b-2026-11-19",
-    "title": "Patch PHP now, November release fixes multiple critical RCE bugs",
-    "originalTitle": "Critical PHP Flaws Allow Code Execution, But Don't Panic 'PHP2Shell'-Style",
-    "summary": "Apply the latest PHP updates across servers promptly, several critical vulnerabilities can lead to code execution depending on configuration, test and roll out patches to all supported versions.",
-    "url": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T19:57:31.000Z",
-    "fetchedAt": "2026-11-20T07:06:59.094Z"
-  },
-  {
-    "slug": "vmware-vcenter-zero-day-exploited-patch-now-2026-11-19",
-    "title": "VMware vCenter zero-day exploited, patch now",
-    "originalTitle": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
-    "summary": "If you run vCenter, install Broadcom’s patches immediately, block external access to the UI and APIs, and hunt for signs of auth bypass exploitation in recent logs.",
-    "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T19:21:06.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "php-ships-fixes-for-critical-rces-update-and-harden-sessions-2026-11-19",
-    "title": "PHP ships fixes for critical RCEs, update and harden sessions",
-    "originalTitle": "PHP security updates fix 18 flaws, including critical RCE bugs",
-    "summary": "Update to the latest PHP releases today, several critical bugs enable unauthenticated remote code execution, and review session settings to mitigate phpAfterShell-style abuse.",
-    "url": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T16:28:23.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "cisco-expressway-flaw-exploited-after-poc-apply-fixes-and-is-2026-11-19",
-    "title": "Cisco Expressway flaw exploited after PoC, apply fixes and isolate",
-    "originalTitle": "Hackers Exploit Cisco Expressway Vulnerability Soon After PoC Release",
-    "summary": "Apply Cisco’s fixes and isolate Expressway from the internet, attackers began exploiting the flaw soon after a PoC dropped, with evidence of lateral movement prep.",
-    "url": "https://www.securityweek.com/hackers-exploit-cisco-expressway-vulnerability-soon-after-poc-release/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T13:12:20.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "drupal-patches-critical-installer-rce-update-before-exploits-2026-11-19",
-    "title": "Drupal patches critical installer RCE, update before exploits spread",
-    "originalTitle": "Drupal patches critical RCE flaw, warns exploits may surface quickly",
-    "summary": "Update Drupal core immediately, a critical installer flaw can let unauthenticated attackers reinstall and take over sites, and internet-facing installers should be disabled.",
-    "url": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T13:08:08.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "puppet-enterprise-rce-is-being-exploited-patch-and-restrict-2026-11-19",
-    "title": "Puppet Enterprise RCE is being exploited, patch and restrict access",
-    "originalTitle": "Exploited Puppet flaw puts the server that configures your endpoint fleet at risk (CVE-2026-115731)",
-    "summary": "Patch Puppet Enterprise and restrict console access, CISA says a critical RCE is being exploited, so prioritize updates on servers managing your endpoint fleet.",
-    "url": "https://www.helpnetsecurity.com/2026/11/19/puppet-enterprise-vulnerability-cve-2026-115731-exploited/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T13:07:41.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "f5-fixes-critical-nginx2root-bugs-pocs-out-update-fast-2026-11-19",
-    "title": "F5 fixes critical NGINX2Root bugs, PoCs out, update fast",
-    "originalTitle": "F5 Patches Critical NGINX2Root Flaws as PoC Exploits Go Public",
-    "summary": "Patch NGINX now, PoC exploits are public and under certain configurations unauthenticated attackers can execute code, so update packages and limit exposure of management paths.",
-    "url": "https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/19/nginx2root-nginx-vulnerabilities/"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-19T10:26:51.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "n-able-cloud-breach-disrupts-mail-assure-management-for-msps-2026-11-19",
-    "title": "N-able cloud breach disrupts Mail Assure management for MSPs",
-    "originalTitle": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
-    "summary": "Expect management downtime in Mail Assure and validate email security policies, N-able disabled interfaces after a cloud server breach and recommends monitoring for suspicious changes.",
-    "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-19T09:31:26.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
-  },
-  {
-    "slug": "cisa-adds-litellm-and-other-exploited-bugs-to-kev-patch-now-2026-11-19",
-    "title": "CISA adds LiteLLM and other exploited bugs to KEV, patch now",
-    "originalTitle": "CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks",
-    "summary": "Treat LiteLLM, Synology DSM, Apache Axis and REDCap flaws as exploited, patch or mitigate now, especially AI proxy deployments that can enable LLMjacking and credential theft.",
-    "url": "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-19T08:00:00.000Z",
-    "fetchedAt": "2026-11-19T20:30:35.540Z"
   }
 ]
