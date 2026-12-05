@@ -1,5 +1,70 @@
 [
   {
+    "slug": "ai-labs-flag-weaknesses-in-widely-used-internet-cryptography-2026-12-05",
+    "title": "AI labs flag weaknesses in widely used internet cryptography",
+    "originalTitle": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "summary": "Monitor vendor and CISA guidance, prefer modern TLS suites, disable obsolete ciphers, and plan rapid updates as affected cryptographic components are evaluated and deprecated.",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-05T19:29:11.000Z",
+    "fetchedAt": "2026-12-05T20:24:18.702Z"
+  },
+  {
+    "slug": "fbi-attackers-using-autonomous-ai-to-speed-intrusions-2026-12-05",
+    "title": "FBI: Attackers using autonomous AI to speed intrusions",
+    "originalTitle": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+    "summary": "Expect faster, more automated intrusion campaigns, tighten rate limits, logging and MFA, and review protections against automated recon and credential stuffing on internet-facing services.",
+    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-05T17:28:53.000Z",
+    "fetchedAt": "2026-12-05T20:24:18.702Z"
+  },
+  {
+    "slug": "gl-inet-used-reverse-shells-to-access-customer-routers-2026-12-05",
+    "title": "GL.iNet used reverse shells to access customer routers",
+    "originalTitle": "GL.iNet admits using reverse shells on routers during breach response",
+    "summary": "Audit GL.iNet routers for unexpected reverse-shell connections, disable remote admin, update firmware, rotate credentials, and reassess whether vendor-initiated access fits client policy.",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-05T15:05:15.000Z",
+    "fetchedAt": "2026-12-05T20:24:18.702Z"
+  },
+  {
+    "slug": "active-exploits-hit-veeam-service-provider-console-and-opene-2026-12-05",
+    "title": "Active exploits hit Veeam Service Provider Console and OpenEMR, patch now",
+    "originalTitle": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "summary": "Patch Veeam Service Provider Console to 9.3.0.35057 and OpenEMR immediately, restrict internet exposure, and hunt logs for signs of arbitrary file write or console abuse.",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-05T11:04:59.000Z",
+    "fetchedAt": "2026-12-05T20:24:18.702Z"
+  },
+  {
     "slug": "spyware-mysupport-hid-in-app-store-for-six-months-2026-12-05",
     "title": "Spyware \"MySupport\" hid in App Store for six months",
     "originalTitle": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -2067,80 +2132,5 @@
     "category": "threats",
     "publishedAt": "2026-11-21T22:59:58.000Z",
     "fetchedAt": "2026-11-22T06:39:43.856Z"
-  },
-  {
-    "slug": "microsoft-entra-connect-health-bug-exposed-admin-emails-tena-2026-11-21",
-    "title": "Microsoft Entra Connect Health bug exposed admin emails, tenant configs",
-    "originalTitle": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-    "summary": "Audit Entra Connect Health and rotate credentials now, Microsoft says attackers exploited a flaw to access administrator email addresses and tenant configuration data.",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-21T18:01:58.000Z",
-    "fetchedAt": "2026-11-21T19:09:41.509Z"
-  },
-  {
-    "slug": "badbox-botnet-resurges-via-infected-android-tv-boxes-2026-11-21",
-    "title": "BADBOX botnet resurges via infected Android TV boxes",
-    "originalTitle": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-    "summary": "Avoid and isolate unvetted Android TV boxes on corporate networks, BADBOX malware is driving 40 billion daily ad requests from infected devices.",
-    "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-21T15:17:27.000Z",
-    "fetchedAt": "2026-11-21T19:09:41.509Z"
-  },
-  {
-    "slug": "attackers-ai-agents-found-zero-day-in-monai-label-gained-roo-2026-11-21",
-    "title": "Attackers' AI agents found zero day in MONAI Label, gained root",
-    "originalTitle": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-    "summary": "Patch or isolate MONAI Label instances, Amazon reports AI agents used a zero day in default setups to write outside storage and gain root on a server.",
-    "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-11-21T12:08:50.000Z",
-    "fetchedAt": "2026-11-21T19:09:41.509Z"
-  },
-  {
-    "slug": "critical-gpgme-bug-could-leak-app-data-via-malicious-openpgp-2026-11-21",
-    "title": "Critical GPGME bug could leak app data via malicious OpenPGP keys",
-    "originalTitle": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-    "summary": "Update GPGME to 2.3.0 and avoid importing untrusted keys, a memory bug triggered by long user IDs can expose data in apps using GnuPG.",
-    "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-21T11:05:53.000Z",
-    "fetchedAt": "2026-11-21T19:09:41.509Z"
-  },
-  {
-    "slug": "patch-now-actively-exploited-vmware-vcenter-cisco-expressway-2026-11-21",
-    "title": "Patch now: actively exploited VMware vCenter, Cisco Expressway, Apache Roller",
-    "originalTitle": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-    "summary": "Prioritize vendor fixes and mitigations, CISA added these bugs to its Known Exploited Vulnerabilities list indicating confirmed in-the-wild attacks.",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-21T08:49:13.000Z",
-    "fetchedAt": "2026-11-21T19:09:41.509Z"
   }
 ]
