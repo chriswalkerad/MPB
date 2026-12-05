@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-05",
+    "date": "2026-12-05",
+    "title": "AI-speed Attacks, Active Exploits, and a Patch Sprint",
+    "intro": "Attackers are leaning on automation while fresh exploits hit widely used tools. Prioritize patches and tighten controls before the day runs away.",
+    "items": [
+      {
+        "heading": "Veeam SPC and OpenEMR under active exploit",
+        "body": "Known exploits are in the wild against Veeam Service Provider Console and OpenEMR. Move Veeam SPC to 9.3.0.35057 and bring OpenEMR current today. If any instances are or were internet exposed, pull them behind a VPN and comb logs for arbitrary file writes or unusual console activity.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "active-exploits-hit-veeam-service-provider-console-and-opene-2026-12-05"
+      },
+      {
+        "heading": "PingIDM and Azure API Management exploited, patch now",
+        "body": "CISA added three actively exploited CVEs to KEV affecting Ping Identity PingIDM and Azure API Management. Update immediately or apply vendor mitigations if you cannot patch today. Verify all deployments, confirm versions, and document fixes for auditors.",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "patch-now-pingidm-and-azure-api-management-flaws-exploited-2026-12-05"
+      },
+      {
+        "heading": "FBI warns on autonomous AI speeding intrusions",
+        "body": "Intrusion campaigns are accelerating with automated recon and credential stuffing against internet facing services. Raise rate limits, enable detailed logging, and enforce MFA wherever possible. Harden WAF and bot defenses to spot and slow high volume automation.",
+        "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+        "source": "The Hacker News",
+        "category": "ai-security",
+        "storySlug": "fbi-attackers-using-autonomous-ai-to-speed-intrusions-2026-12-05"
+      },
+      {
+        "heading": "AI labs flag weaknesses in common internet crypto",
+        "body": "Researchers are calling out weaknesses in widely used cryptographic components. Stick to modern TLS configurations, retire obsolete ciphers, and watch vendor and CISA guidance as deprecations roll out. Plan for rapid updates if libraries or suites you rely on get downgraded.",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "ai-labs-flag-weaknesses-in-widely-used-internet-cryptography-2026-12-05"
+      },
+      {
+        "heading": "GL.iNet remote access via reverse shells",
+        "body": "GL.iNet accessed customer routers using reverse shells. If you manage these devices, audit for unexpected outbound shells, disable remote admin, update firmware, and rotate credentials. Reevaluate whether vendor initiated access aligns with client policy.",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "gl-inet-used-reverse-shells-to-access-customer-routers-2026-12-05"
+      },
+      {
+        "heading": "G.SKILL site pushed backdoored Windows tools",
+        "body": "Attackers replaced official downloads with a Windows backdoor on the vendor site. Pause any G.SKILL downloads, verify hashes, and reinstall only from trusted sources. Treat any machine that ran the tainted tools as compromised and reimage.",
+        "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "g-skill-site-hacked-to-push-backdoored-windows-downloads-2026-12-04"
+      },
+      {
+        "heading": "Spyware app hid on the App Store",
+        "body": "An Italian spyware app named MySupport evaded review and stayed live for months targeting local users. Lock down iPhones with MDM allowlists and routine app audits. Ensure managed devices cannot install unapproved apps.",
+        "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "spyware-mysupport-hid-in-app-store-for-six-months-2026-12-05"
+      },
+      {
+        "heading": "ABA site hit by AI driven malicious traffic",
+        "body": "The American Bar Association says automated attacks kept its site offline for ten days. Expect more bot traffic surges and plan for DDoS capacity, WAF coverage, and bot mitigation. Test failover pathways and communications for prolonged outages.",
+        "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+        "source": "The Record",
+        "category": "ai-security",
+        "storySlug": "aba-website-down-10-days-under-ai-driven-malicious-traffic-2026-12-04"
+      }
+    ],
+    "signOff": "Ship the patches, then coffee.",
+    "generatedAt": "2026-12-05T21:19:20.233Z"
+  },
+  {
     "slug": "2026-12-04",
     "date": "2026-12-04",
     "title": "Patch sprint: build hijacks, backup hits, crypto countdown",
@@ -2048,79 +2122,5 @@
     ],
     "signOff": "Backups are nice, but patches are faster. See you after the first coffee.",
     "generatedAt": "2026-11-04T20:27:19.841Z"
-  },
-  {
-    "slug": "2026-11-03",
-    "date": "2026-11-03",
-    "title": "Patch Now: kernel RCE, Node-RED hits, AI-fueled ops",
-    "intro": "Active exploits and a critical kernel bug make this a patch-first morning. Ransomware and AI-driven playbooks are closing gaps you meant to fix last quarter.",
-    "items": [
-      {
-        "heading": "Critical Linux TCP RCE, patch RHEL now",
-        "body": "A 9.8 CVSS flaw in IPv4 TCP allows unauthenticated remote code execution on exposed systems. Red Hat has shipped fixes, Ubuntu LTS updates are pending, so prioritize RHEL patching and apply mitigations and exposure reduction on Ubuntu in the meantime. Inventory internet-facing Linux hosts and tighten inbound rules until everything is updated.",
-        "url": "https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "critical-linux-tcp-rce-patched-in-rhel-ubuntu-fixes-pending-2026-11-03"
-      },
-      {
-        "heading": "Node-RED flaw actively dropping bots and shells",
-        "body": "Attackers are abusing a critical Node-RED bug, reportedly from a single IP, to plant Linux malware and webshells on exposed instances. Update Node-RED immediately and stop publishing editors and dashboards directly to the internet. Sweep for compromise, rotate credentials, and rebuild any affected nodes.",
-        "url": "https://www.securityweek.com/critical-node-red-flaw-exploited-in-attacks/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "node-red-under-fire-critical-flaw-exploited-to-drop-bots-and-2026-11-03"
-      },
-      {
-        "heading": "Siemens SIMATIC IoT2050 CVSS 10 under fire",
-        "body": "A missing authentication issue lets remote attackers run commands and install backdoors on internet-exposed IoT2050 Advanced devices. Patch or pull these units off the public internet and isolate them on segmented networks. Assume compromise if they were exposed and monitor for persistence.",
-        "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "siemens-simatic-iot2050-flaw-under-active-attack-cvss-10-2026-11-03"
-      },
-      {
-        "heading": "Ransomware hitting unpatched Synology NAS",
-        "body": "Attackers are exploiting a 2024 DSM vulnerability on unpatched Synology NAS to encrypt data and extort small businesses. Update DSM to current releases and lock down or disable remote access. Verify backups and test restores before you get the call.",
-        "url": "https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "ransomware-hitting-synology-nas-via-old-dsm-bug-update-now-2026-11-03"
-      },
-      {
-        "heading": "CryptoPayment Gateway plugin, pull it now",
-        "body": "An unauthenticated CVSS 10 flaw in the CryptoPayment Gateway WordPress plugin allows file deletion and theft of wallet credentials. Disable or remove the plugin and check sites for signs of tampering. If you handle wallets, rotate keys and review access logs.",
-        "url": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "attackers-probe-unpatched-cryptopayment-wp-plugin-cvss-10-2026-11-03"
-      },
-      {
-        "heading": "3AM ransomware iterates its way through UK schools",
-        "body": "A 3AM affiliate encrypted 37 machines across a UK school estate while tweaking commands in small, AI-like loops to bypass defenses. The tactic points to automated trial and error against controls and unmanaged hosts. Close gaps on unmanaged endpoints, restrict admin tooling, and monitor for repetitive command patterns.",
-        "url": "https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "3am-ransomware-hits-uk-schools-shows-off-ai-style-attack-loo-2026-11-03"
-      },
-      {
-        "heading": "ARTEX shows AI-driven recon and exploit chaining",
-        "body": "A Chinese group used the open-source ARTEX multi-agent framework against about 200 organizations to automate discovery and chaining of weaknesses. Expect faster campaigns that hit whatever is exposed first. Reduce internet-facing services, enforce MFA, and tighten change monitoring to spot automation.",
-        "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "chinese-hackers-automate-attacks-with-artex-ai-framework-2026-11-02"
-      },
-      {
-        "heading": "Binance breach: one laptop, big blast radius",
-        "body": "Analysis of a record crypto theft shows how a single compromised endpoint cascaded into systemic loss. The lesson: separate privileges, require hardware-backed keys, and segment so one device cannot reach the crown jewels. Recheck admin workflows and emergency access paths before attackers do.",
-        "url": "https://www.darkreading.com/cyberattacks-data-breaches/binance-hack-test-attack-paths",
-        "source": "Dark Reading",
-        "category": "defense",
-        "storySlug": "binance-breach-shows-how-one-laptop-can-sink-the-ship-2026-11-02"
-      }
-    ],
-    "signOff": "Ship the patches, check the logs, then tackle the jammed tray 2.",
-    "generatedAt": "2026-11-03T20:09:58.710Z"
   }
 ]
