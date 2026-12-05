@@ -1,5 +1,75 @@
 [
   {
+    "slug": "spyware-mysupport-hid-in-app-store-for-six-months-2026-12-05",
+    "title": "Spyware \"MySupport\" hid in App Store for six months",
+    "originalTitle": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "summary": "Lock down iPhones with MDM allowlists and auditing, an Italian spyware app evaded review and lived in the App Store for months targeting local users.",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-05T05:55:22.000Z",
+    "fetchedAt": "2026-12-05T07:37:45.796Z"
+  },
+  {
+    "slug": "patch-now-pingidm-and-azure-api-management-flaws-exploited-2026-12-05",
+    "title": "Patch now: PingIDM and Azure API Management flaws exploited",
+    "originalTitle": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "summary": "Update Ping Identity PingIDM and Azure API Management immediately, CISA added three actively exploited CVEs to KEV, audit deployments and apply vendor patches or mitigations today.",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-05T05:51:09.000Z",
+    "fetchedAt": "2026-12-05T07:37:45.796Z"
+  },
+  {
+    "slug": "g-skill-site-hacked-to-push-backdoored-windows-downloads-2026-12-04",
+    "title": "G.SKILL site hacked to push backdoored Windows downloads",
+    "originalTitle": "G.SKILL website hacked to distribute malware in software downloads",
+    "summary": "Avoid G.SKILL downloads and reimage any systems that ran them, attackers swapped official tools with a Windows backdoor, verify file hashes and trusted sources before installing.",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-04T21:56:42.000Z",
+    "fetchedAt": "2026-12-05T07:37:45.796Z"
+  },
+  {
+    "slug": "aba-website-down-10-days-under-ai-driven-malicious-traffic-2026-12-04",
+    "title": "ABA website down 10 days under AI-driven malicious traffic",
+    "originalTitle": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+    "summary": "Expect more automated attacks and plan DDoS, WAF, and bot mitigation, the American Bar Association says AI-powered malicious activity has kept its site offline.",
+    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-04T21:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:37:45.796Z"
+  },
+  {
+    "slug": "40-codesys-plc-bugs-put-industrial-gear-at-risk-2026-12-04",
+    "title": "40 CODESYS PLC bugs put industrial gear at risk",
+    "originalTitle": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+    "summary": "If you support manufacturing or OT, segment PLC networks and restrict remote access, patching CODESYS across millions of devices is complex and attackers are probing.",
+    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-04T20:39:25.000Z",
+    "fetchedAt": "2026-12-05T07:37:45.796Z"
+  },
+  {
     "slug": "teamcity-flaw-exploited-to-hijack-build-agents-patch-now-2026-12-04",
     "title": "TeamCity flaw exploited to hijack build agents, patch now",
     "originalTitle": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -2072,47 +2142,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-11-21T08:49:13.000Z",
     "fetchedAt": "2026-11-21T19:09:41.509Z"
-  },
-  {
-    "slug": "ransomware-recovery-firm-indicted-for-paying-hackers-marking-2026-11-21",
-    "title": "Ransomware recovery firm indicted for paying hackers, marking up keys",
-    "originalTitle": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-    "summary": "Demand transparency from any ransomware recovery service, a federal indictment says RansomwareHelp bought keys from attackers then billed victims for fake cryptographic work.",
-    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-    "source": {
-      "name": "Krebs on Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-21T00:36:39.000Z",
-    "fetchedAt": "2026-11-21T06:59:33.178Z"
-  },
-  {
-    "slug": "attackers-hitting-vmware-vcenter-zero-day-take-vcenter-off-t-2026-11-20",
-    "title": "Attackers hitting VMware vCenter zero-day, take vCenter off the internet",
-    "originalTitle": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-    "summary": "Lock down vCenter now, restrict admin access, enforce MFA, monitor for compromise, and apply all recent VMware patches, reports warn of active zero-day targeting management servers.",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-20T21:03:27.000Z",
-    "fetchedAt": "2026-11-21T06:59:33.178Z"
-  },
-  {
-    "slug": "ai-prompts-aren-t-private-canaries-show-secrets-leak-across-2026-11-20",
-    "title": "AI prompts aren't private, canaries show secrets leak across tools",
-    "originalTitle": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-    "summary": "Do not paste sensitive data into AI assistants, a 2 million canary test shows prompts and outputs propagate across vendors, breaking privacy and compliance controls.",
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "source": {
-      "name": "Ars Technica"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-20T20:59:08.000Z",
-    "fetchedAt": "2026-11-21T06:59:33.178Z"
   }
 ]
