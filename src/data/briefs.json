@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-12-06",
+    "date": "2026-12-06",
+    "title": "Patch fast, rotate keys, mind the AI heat",
+    "intro": "Active exploits and fresh breaches are headlining. Prioritize patches, rotate stale tokens, and tighten controls before tickets pile up.",
+    "items": [
+      {
+        "heading": "Active exploits: patch Veeam SPC and OpenEMR",
+        "body": "Exploits are in the wild against Veeam Service Provider Console and OpenEMR. Get SPC to 9.3.0.35057 and update OpenEMR immediately, pull any consoles off the internet, and comb logs for arbitrary file writes or odd console actions. If you host for clients, schedule emergency maintenance and send advisories now.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "active-exploits-hit-veeam-service-provider-console-and-opene-2026-12-05"
+      },
+      {
+        "heading": "Mixpanel breach: rotate tokens now",
+        "body": "Mixpanel says attackers reached its systems through a third-party flaw. Rotate all Mixpanel API tokens, secrets, and webhooks, audit project and access logs, and watch for unusual project changes or webhook calls. If keys are embedded in apps or pipelines, plan emergency redeploys.",
+        "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "mixpanel-breach-via-third-party-flaw-rotate-keys-now-2026-12-05"
+      },
+      {
+        "heading": "GL.iNet reverse shells on customer routers",
+        "body": "GL.iNet used reverse shells to access customer routers. Audit fleets for unexpected outbound shell connections, disable remote admin, update firmware, and rotate credentials. Reassess whether vendor-initiated access aligns with your policy and client contracts.",
+        "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "gl-inet-used-reverse-shells-to-access-customer-routers-2026-12-05"
+      },
+      {
+        "heading": "Principal Financial takes systems offline after attack",
+        "body": "Principal pulled systems offline after a cyber incident, so expect customer-facing outages. If your services or funds touch Principal, brief affected clients, validate integrations and data flows, and prep contingencies. Monitor official status updates for restoration timelines.",
+        "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "principal-financial-group-takes-systems-offline-after-cybera-2026-12-06"
+      },
+      {
+        "heading": "FBI: automate defenses against AI-driven campaigns",
+        "body": "The FBI warns attackers are using AI to speed phishing, credential attacks, and intrusions. Automate detection and response where possible, and harden MFA, logging, and phishing controls. Expect less time to spot and stop an attack, tune alerts accordingly.",
+        "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "fbi-automate-defenses-to-counter-ai-driven-attacks-2026-12-06"
+      },
+      {
+        "heading": "AI labs warn on internet crypto weaknesses",
+        "body": "AI researchers flagged weaknesses in widely used internet cryptography. Track vendor and CISA advisories, prefer modern TLS suites, and disable obsolete ciphers. Plan for rapid updates as components get evaluated and deprecated.",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "ai-labs-flag-weaknesses-in-widely-used-internet-cryptography-2026-12-05"
+      },
+      {
+        "heading": "Monash IVF breach exposes patient data",
+        "body": "An Australian fertility provider reported data theft affecting patient health and treatment information. Healthcare MSPs should check client exposure, refresh incident comms, and tighten access and backup protections. Prepare staff to handle sensitive patient inquiries.",
+        "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "monash-ivf-breach-exposes-sensitive-patient-and-treatment-da-2026-12-06"
+      }
+    ],
+    "signOff": "Ship the patches before the coffee gets cold.",
+    "generatedAt": "2026-12-06T21:20:15.637Z"
+  },
+  {
     "slug": "2026-12-05",
     "date": "2026-12-05",
     "title": "AI-speed Attacks, Active Exploits, and a Patch Sprint",
@@ -2048,79 +2114,5 @@
     ],
     "signOff": "Back to the queue, but start those updates first.",
     "generatedAt": "2026-11-05T20:42:02.424Z"
-  },
-  {
-    "slug": "2026-11-04",
-    "date": "2026-11-04",
-    "title": "Patch sprint: WordPress RCE, Xen escapes, Chrome and Android fixes",
-    "intro": "Attackers are moving fast, so should you. Active exploits, hypervisor trouble, and big browser and mobile patches all land at once.",
-    "items": [
-      {
-        "heading": "WordPress core RCE under active attack",
-        "body": "CISA says attackers are exploiting a high severity race condition in WordPress core during upgrades to get remote code execution. Update core on every site today, confirm auto updates actually applied, and review recent upgrade logs, file integrity, and admin accounts for tampering.",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-wordpress-rce-flaw-as-actively-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "wordpress-core-rce-is-being-exploited-patch-now-2026-11-04"
-      },
-      {
-        "heading": "Xen guests can access other VMs’ memory",
-        "body": "New flaws let a malicious guest read or modify memory of other VMs, including dom0, with no reliable mitigations published. Patch hypervisors immediately, prioritize multi tenant hosts, and consider isolating or pausing untrusted workloads until maintenance is done.",
-        "url": "https://thehackernews.com/2026/11/xen-hypervisor-flaws-let-one-malicious.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "xen-bugs-let-a-vm-read-and-write-other-vms-memory-2026-11-04"
-      },
-      {
-        "heading": "Chrome 157 fixes 213 bugs, seven critical",
-        "body": "Google shipped Chrome 157 with fixes for 213 issues, including seven critical flaws across desktop and Android. Push the update across fleets, make sure users relaunch to complete the patch, and verify compliance after rollout.",
-        "url": "https://www.securityweek.com/chrome-157-rolls-out-with-213-security-fixes-seven-rated-critical/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "chrome-157-fixes-213-bugs-seven-critical-roll-it-out-2026-11-04"
-      },
-      {
-        "heading": "Android November patch fixes no click RCE",
-        "body": "Google’s November update fixes a critical remote code execution bug in Android 14 through 17 that requires no user interaction. Move managed devices to the 2026-11-01 patch level or later and prioritize high risk users first.",
-        "url": "https://thehackernews.com/2026/11/google-patches-critical-android-flaw.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "android-november-patches-fix-critical-no-click-rce-2026-11-04"
-      },
-      {
-        "heading": "Zero click mobile hits via booby trapped sites",
-        "body": "A large watering hole campaign is targeting visitors with zero click exploits for recently fixed mobile flaws. Keep iOS and Android fully patched, enforce DNS and web filtering for mobile traffic, and limit risky browsing on managed devices.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-use-n-day-exploits-in-zero-click-attacks-on-ios-android-devices/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "zero-click-mobile-attacks-use-n-day-bugs-via-booby-trapped-s-2026-11-04"
-      },
-      {
-        "heading": "Poisoned cPGuard update on hosting servers",
-        "body": "Attackers compromised cPGuard update servers, pushed malicious builds, and stole customer data, hitting thousands of hosting boxes. If you run cPGuard, check for tampered updates, follow OPSShield guidance, rotate all credentials, and audit affected servers for lateral movement.",
-        "url": "https://www.helpnetsecurity.com/2026/11/04/cpguard-update-supply-chain-compromised/",
-        "source": "Help Net Security",
-        "category": "threats",
-        "storySlug": "poisoned-cpguard-update-hits-thousands-of-hosting-servers-2026-11-04"
-      },
-      {
-        "heading": "Stolen AI tokens fuel dev platform breaches",
-        "body": "Attackers are harvesting AI provider keys and using AI assisted tooling to automate intrusion across platforms like WorkOS, Northflank, and Trigger.dev. Treat these tokens like any other secret, audit where they live, restrict scopes, monitor usage, and rotate keys now.",
-        "url": "https://www.securityweek.com/ai-linked-breaches-mount-as-workos-northflank-trigger-dev-disclose-hacks/",
-        "source": "SecurityWeek",
-        "category": "ai-security",
-        "storySlug": "stolen-ai-tokens-fuel-breaches-at-workos-northflank-trigger-2026-11-04"
-      },
-      {
-        "heading": "Rails Active Storage file write via images",
-        "body": "A bug in Active Storage lets crafted uploads processed with ImageMagick write arbitrary files on the server, which can open code execution paths in some apps. Update Rails to 8.1.4.1 or 8.0.5.2, and tighten upload handling, file type checks, and processing until patched.",
-        "url": "https://thehackernews.com/2026/11/critical-rails-flaw-lets-attackers.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "rails-active-storage-bug-allows-server-file-writes-via-image-2026-11-04"
-      }
-    ],
-    "signOff": "Backups are nice, but patches are faster. See you after the first coffee.",
-    "generatedAt": "2026-11-04T20:27:19.841Z"
   }
 ]
