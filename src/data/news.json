@@ -1,5 +1,47 @@
 [
   {
+    "slug": "principal-financial-group-takes-systems-offline-after-cybera-2026-12-06",
+    "title": "Principal Financial Group takes systems offline after cyberattack",
+    "originalTitle": "Principal Financial Group hit by cyberattack, takes systems offline",
+    "summary": "Expect customer-facing outages as Principal investigates a breach, so prepare to field client questions and review exposure if your services or funds run through Principal.",
+    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-06T18:36:49.000Z",
+    "fetchedAt": "2026-12-06T20:25:37.720Z"
+  },
+  {
+    "slug": "fbi-automate-defenses-to-counter-ai-driven-attacks-2026-12-06",
+    "title": "FBI: Automate defenses to counter AI-driven attacks",
+    "originalTitle": "FBI urges automated defenses against AI-powered cyberattacks",
+    "summary": "FBI warns attackers are using AI to speed phishing, credential attacks and intrusion, urging orgs to automate detection and response and harden MFA, logging and phishing controls.",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-06T17:23:14.000Z",
+    "fetchedAt": "2026-12-06T20:25:37.720Z"
+  },
+  {
+    "slug": "monash-ivf-breach-exposes-sensitive-patient-and-treatment-da-2026-12-06",
+    "title": "Monash IVF breach exposes sensitive patient and treatment data",
+    "originalTitle": "Monash IVF data breach exposes fertility, patient data",
+    "summary": "Australian fertility provider reports data theft affecting patient health and treatment info, so healthcare MSPs should check client exposure, update incident comms and tighten access and backup protections.",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-06T15:13:25.000Z",
+    "fetchedAt": "2026-12-06T20:25:37.720Z"
+  },
+  {
     "slug": "mixpanel-breach-via-third-party-flaw-rotate-keys-now-2026-12-05",
     "title": "Mixpanel breach via third-party flaw, rotate keys now",
     "originalTitle": "Mixpanel discloses new security breach impacting customers",
@@ -2048,61 +2090,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-11-22T23:05:09.000Z",
     "fetchedAt": "2026-11-23T07:28:32.264Z"
-  },
-  {
-    "slug": "patch-gl-inet-cloud-flaw-routers-and-kvms-backdoored-2026-11-22",
-    "title": "Patch GL.iNet cloud flaw, routers and KVMs backdoored",
-    "originalTitle": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-    "summary": "If you manage GL.iNet routers or KVM devices, disable cloud remote management, update firmware, rotate credentials, and hunt for backdoors, attackers are actively exploiting a cloud-side flaw.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-22T18:45:37.000Z",
-    "fetchedAt": "2026-11-22T19:31:55.697Z"
-  },
-  {
-    "slug": "check-rsyslog-timestamp-formats-on-debian-and-ubuntu-2026-11-22",
-    "title": "Check rsyslog timestamp formats on Debian and Ubuntu",
-    "originalTitle": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-    "summary": "Review your rsyslog configs and SIEM parsers, Debian and Ubuntu dropped a directive in early 2023 that can change syslog timestamp formats and break correlation or parsing.",
-    "url": "https://isc.sans.edu/diary/rss/33530",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-22T18:40:18.000Z",
-    "fetchedAt": "2026-11-22T19:31:55.697Z"
-  },
-  {
-    "slug": "cleverbridge-breach-exposes-card-numbers-and-cvvs-2026-11-22",
-    "title": "Cleverbridge breach exposes card numbers and CVVs",
-    "originalTitle": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-    "summary": "Assume payment data used via Cleverbridge is compromised, notify impacted customers, monitor for fraud, and be ready for chargebacks as the e-commerce platform reports theft of full card details.",
-    "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-22T15:43:04.000Z",
-    "fetchedAt": "2026-11-22T19:31:55.697Z"
-  },
-  {
-    "slug": "signal-blocks-siri-and-android-assistants-from-capturing-cha-2026-11-22",
-    "title": "Signal blocks Siri and Android assistants from capturing chats",
-    "originalTitle": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-    "summary": "Have privacy-focused users update Signal, enable screenshot blocking on iOS, and use new Android settings to stop assistants like Gemini from capturing chats and leaking sensitive data.",
-    "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-22T15:15:25.000Z",
-    "fetchedAt": "2026-11-22T19:31:55.697Z"
   }
 ]
