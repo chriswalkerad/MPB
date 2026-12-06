@@ -1,5 +1,19 @@
 [
   {
+    "slug": "mixpanel-breach-via-third-party-flaw-rotate-keys-now-2026-12-05",
+    "title": "Mixpanel breach via third-party flaw, rotate keys now",
+    "originalTitle": "Mixpanel discloses new security breach impacting customers",
+    "summary": "Mixpanel says attackers exploited a third-party vulnerability to access its systems, so rotate Mixpanel tokens and secrets, review audit logs, and watch for suspicious project or webhook activity.",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-05T20:33:30.000Z",
+    "fetchedAt": "2026-12-06T07:24:37.953Z"
+  },
+  {
     "slug": "ai-labs-flag-weaknesses-in-widely-used-internet-cryptography-2026-12-05",
     "title": "AI labs flag weaknesses in widely used internet cryptography",
     "originalTitle": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -2090,47 +2104,5 @@
     "category": "ai-security",
     "publishedAt": "2026-11-22T15:15:25.000Z",
     "fetchedAt": "2026-11-22T19:31:55.697Z"
-  },
-  {
-    "slug": "openrouter-drops-3-ai-hosts-after-months-of-prompt-theft-2026-11-22",
-    "title": "OpenRouter drops 3 AI hosts after months of prompt theft",
-    "originalTitle": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-    "summary": "Assume prompts may leak at AI hosting providers, review OpenRouter routes, avoid sensitive data in prompts, and consider self-hosted or vetted inference after months-long prompt theft was uncovered.",
-    "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-22T05:06:55.000Z",
-    "fetchedAt": "2026-11-22T06:39:43.856Z"
-  },
-  {
-    "slug": "patch-ghostscript-now-sandbox-escape-rce-via-file-uploads-2026-11-22",
-    "title": "Patch Ghostscript now, sandbox-escape RCE via file uploads",
-    "originalTitle": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-    "summary": "If your stack uses Ghostscript or ImageMagick to process uploads, update to patched builds and block PS/PDF processing for untrusted files, crafted uploads can execute commands server-side.",
-    "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-22T05:03:41.000Z",
-    "fetchedAt": "2026-11-22T06:39:43.856Z"
-  },
-  {
-    "slug": "rackspace-spot-breach-exposed-customer-kubernetes-secrets-2026-11-21",
-    "title": "Rackspace Spot breach exposed customer Kubernetes secrets",
-    "originalTitle": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-    "summary": "Using Rackspace Spot, rotate Kubernetes secrets and tokens, hunt for rogue deployments, lock down API keys, and enforce MFA after attackers used stolen credentials to access customer clusters.",
-    "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-21T22:59:58.000Z",
-    "fetchedAt": "2026-11-22T06:39:43.856Z"
   }
 ]
