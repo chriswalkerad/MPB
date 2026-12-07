@@ -1,5 +1,80 @@
 [
   {
+    "slug": "exchange-zero-day-under-active-attack-no-patch-yet-2026-12-07",
+    "title": "Exchange zero-day under active attack, no patch yet",
+    "originalTitle": "Microsoft Warns of Exploited Exchange Zero-Day",
+    "summary": "Prioritize defenses for on-prem Exchange, Microsoft reports an OWA zero-day is being exploited, so apply their mitigations now, restrict external OWA access where possible, and monitor mailboxes for abuse.",
+    "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-07T07:48:45.000Z",
+    "fetchedAt": "2026-12-07T07:59:17.197Z"
+  },
+  {
+    "slug": "new-zizmor-tool-scans-github-actions-for-security-bugs-2026-12-07",
+    "title": "New Zizmor tool scans GitHub Actions for security bugs",
+    "originalTitle": "Zizmor: Open-source static analysis tool for CI/CD systems",
+    "summary": "Tighten CI/CD hygiene, Zizmor audits GitHub Actions, Dependabot, and pre-commit configs from code alone, catching risky workflows and secret exposures before attackers do.",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-07T06:00:06.000Z",
+    "fetchedAt": "2026-12-07T07:59:17.197Z"
+  },
+  {
+    "slug": "researchers-bypass-ai-agent-safeguards-via-plan-and-memory-2026-12-07",
+    "title": "Researchers bypass AI agent safeguards via plan and memory",
+    "originalTitle": "Want an AI agent to do something it refused? Put the request in its plan",
+    "summary": "Treat agent plans, system prompts, and memory as untrusted input, tests show models can execute harmful instructions embedded in their own artifacts, so add validation, approvals, and isolation.",
+    "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-07T05:30:09.000Z",
+    "fetchedAt": "2026-12-07T07:59:17.197Z"
+  },
+  {
+    "slug": "wireshark-5-0-ships-update-your-packet-sniffers-2026-12-06",
+    "title": "Wireshark 5.0 ships, update your packet sniffers",
+    "originalTitle": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+    "summary": "Update analyst workstations, Wireshark 5.0 is a major release with fixes and changes, so review notes, test plugin compatibility, and update lab images and toolchains.",
+    "url": "https://isc.sans.edu/diary/rss/33578",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-06T21:21:01.000Z",
+    "fetchedAt": "2026-12-07T07:59:17.197Z"
+  },
+  {
+    "slug": "liberty-mutual-probes-vendor-breach-after-hackers-email-cust-2026-12-06",
+    "title": "Liberty Mutual probes vendor breach after hackers email customers",
+    "originalTitle": "Liberty Mutual investigates data breach after hackers email customers",
+    "summary": "Warn clients about targeted phishing, a third-party breach led to customer data extortion emails from Redwire, so validate messages, reset exposed credentials, and enable account monitoring.",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-06T21:01:30.000Z",
+    "fetchedAt": "2026-12-07T07:59:17.197Z"
+  },
+  {
     "slug": "principal-financial-group-takes-systems-offline-after-cybera-2026-12-06",
     "title": "Principal Financial Group takes systems offline after cyberattack",
     "originalTitle": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -2020,75 +2095,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-11-23T10:34:01.000Z",
     "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "open-source-ai-pen-test-tool-aims-to-kill-false-positives-2026-11-23",
-    "title": "Open-source AI pen test tool aims to kill false positives",
-    "originalTitle": "Xalgorix: Open-source AI penetration testing tool",
-    "summary": "If you are exploring AI for security testing, Xalgorix uses a second agent to re-exploit findings, cutting false positives and flagging uncertain results for human review.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/xalgorix-ai-penetration-testing-tool/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-23T06:30:08.000Z",
-    "fetchedAt": "2026-11-23T07:28:32.264Z"
-  },
-  {
-    "slug": "black-friday-scams-started-early-with-fewer-obvious-tells-2026-11-23",
-    "title": "Black Friday scams started early with fewer obvious tells",
-    "originalTitle": "Black Friday scams started earlier this year without the usual red flags",
-    "summary": "Warn users that fake deals are already spreading via Facebook groups and Google Sites, often without holiday keywords or lookalike domains, tighten filters and block new domains aggressively.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/black-friday-scams-doppel-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-23T06:00:16.000Z",
-    "fetchedAt": "2026-11-23T07:28:32.264Z"
-  },
-  {
-    "slug": "cobit-7-arrives-with-ai-risk-scenarios-for-governance-2026-11-23",
-    "title": "COBIT 7 arrives with AI risk scenarios for governance",
-    "originalTitle": "COBIT 7 adds AI risk scenarios to ISACA’s governance framework",
-    "summary": "Update your governance playbooks, COBIT 7 adds practical AI risk scenarios and tools your clients will ask about, aligning technology controls with measurable business value.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/isaca-cobit-7-released/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-11-23T05:30:49.000Z",
-    "fetchedAt": "2026-11-23T07:28:32.264Z"
-  },
-  {
-    "slug": "google-guardrails-can-block-risky-ai-agent-tool-calls-2026-11-23",
-    "title": "Google guardrails can block risky AI agent tool calls",
-    "originalTitle": "Google’s semantic governance policies can block an AI agent’s tool call before it runs",
-    "summary": "If you are building AI agents, Google Gemini now supports semantic policies that inspect tool calls and block rule-breaking actions at the gateway before anything runs.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/google-semantic-governance-policies/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-23T00:27:25.000Z",
-    "fetchedAt": "2026-11-23T07:28:32.264Z"
-  },
-  {
-    "slug": "debian-13-8-ships-kernel-and-browser-security-fixes-patch-no-2026-11-22",
-    "title": "Debian 13.8 ships kernel and browser security fixes, patch now",
-    "originalTitle": "Debian 13.8 bundles kernel and Chromium security fixes with a 122-package bugfix list",
-    "summary": "Patch Debian trixie systems, this point release rolls up security fixes for the kernel, Chromium, Firefox ESR and more, plus 122 bugfixes across packages.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/debian-13-8-released/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-22T23:05:09.000Z",
-    "fetchedAt": "2026-11-23T07:28:32.264Z"
   }
 ]

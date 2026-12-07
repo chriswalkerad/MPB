@@ -1,11 +1,4 @@
 {
-  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/": "2026-11-07T05:53:43.562Z",
-  "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/": "2026-11-07T05:53:43.562Z",
-  "https://www.darkreading.com/cybersecurity-operations/uk-tech-sovereignty-ai-policy": "2026-11-07T05:53:43.562Z",
-  "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/": "2026-11-07T05:53:43.562Z",
-  "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/": "2026-11-07T05:53:43.562Z",
-  "https://www.cisa.gov/news-events/alerts/2026/11/06/cisa-adds-one-known-exploited-vulnerability-catalog": "2026-11-07T05:53:43.562Z",
-  "https://www.darkreading.com/cyberattacks-data-breaches/opera-o-de-influ-ncia-russa-tem-como-alvo-generalizado-a-am-rica-latina": "2026-11-07T05:53:43.562Z",
   "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/": "2026-11-07T12:54:42.076Z",
   "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html": "2026-11-07T12:54:42.076Z",
   "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/": "2026-11-07T21:46:01.105Z",
@@ -1257,5 +1250,20 @@
   "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": "2026-12-06T20:25:37.720Z",
   "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": "2026-12-06T20:25:37.720Z",
   "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": "2026-12-06T20:25:37.720Z",
-  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/": "2026-12-06T20:25:37.720Z"
+  "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/": "2026-12-06T20:25:37.720Z",
+  "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/": "2026-12-07T07:59:17.197Z",
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/": "2026-12-07T07:59:17.197Z",
+  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": "2026-12-07T07:59:17.197Z",
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/": "2026-12-07T07:59:17.197Z",
+  "https://isc.sans.edu/diary/rss/33580": "2026-12-07T07:59:17.197Z",
+  "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/": "2026-12-07T07:59:17.197Z",
+  "https://simonwillison.net/2026/Dec/6/datasette-apps/": "2026-12-07T07:59:17.197Z",
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": "2026-12-07T07:59:17.197Z",
+  "https://isc.sans.edu/diary/rss/33578": "2026-12-07T07:59:17.197Z",
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": "2026-12-07T07:59:17.197Z"
 }
