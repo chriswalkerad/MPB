@@ -1,5 +1,130 @@
 [
   {
+    "slug": "fake-github-windows-apps-spread-infostealers-verify-repos-2026-12-07",
+    "title": "Fake GitHub Windows apps spread infostealers, verify repos",
+    "originalTitle": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "summary": "Threat actors are seeding GitHub with lookalike repos for popular Windows apps, so only download from verified publishers, validate checksums, and block clickjacking-style installers in the browser.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-07T22:32:02.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "hashicorp-github-breach-may-have-exposed-release-signing-key-2026-12-07",
+    "title": "HashiCorp GitHub breach may have exposed release-signing keys",
+    "originalTitle": "HashiCorp GitHub breach exposes keys used to publish software",
+    "summary": "Attackers hijacked HashiCorp bot accounts to run credential-stealing workflows across key repos, so treat recent binaries with extra scrutiny, verify signatures, rotate tokens, and watch for supply chain updates.",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-07T18:25:28.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "ai-assisted-attack-stole-9-000-mfa-secrets-from-cas-servers-2026-12-07",
+    "title": "AI-assisted attack stole ~9,000 MFA secrets from CAS servers",
+    "originalTitle": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "summary": "CrowdStrike reports an LLM-assisted intruder breached Apereo CAS deployments and exfiltrated thousands of MFA secrets, so audit your CAS exposure, rotate secrets, and tighten admin and API access.",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-07T17:50:04.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "doordash-breach-data-fuels-phishing-prep-users-and-filters-2026-12-07",
+    "title": "DoorDash breach data fuels phishing, prep users and filters",
+    "originalTitle": "DoorDash hack allegedly exposed 274 million email addresses",
+    "summary": "With 274 million email addresses reportedly added to Have I Been Pwned from the DoorDash hack, expect phishing spikes, tighten inbound filtering, and remind users not to reuse passwords.",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-07T14:51:42.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "patch-teamviewer-now-critical-rce-chain-fixed-2026-12-07",
+    "title": "Patch TeamViewer now, critical RCE chain fixed",
+    "originalTitle": "TeamViewer urges customers to patch max severity RCE chain",
+    "summary": "TeamViewer released fixes for a maximum severity vulnerability chain allowing remote code execution over the network, so update all clients and servers immediately, disable unused services, and audit access logs.",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-07T12:21:42.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "cisa-azure-api-management-flaw-exploited-rotate-keys-2026-12-07",
+    "title": "CISA: Azure API Management flaw exploited, rotate keys",
+    "originalTitle": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "summary": "An Azure API Management bug letting unauthenticated attackers perform admin actions has been exploited, so rotate API keys, audit APIM roles and logs, and apply Microsoft’s mitigations immediately.",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-07T09:34:17.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
+    "slug": "exchange-owa-zero-day-actively-exploited-apply-mitigations-2026-12-07",
+    "title": "Exchange OWA zero-day actively exploited, apply mitigations",
+    "originalTitle": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "summary": "Unpatched XSS in on-prem Exchange OWA is being exploited via crafted emails, so apply Microsoft's mitigations now, enable URL rewrite, enforce MFA, and monitor OWA logs for suspicious session hijacks.",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"
+      },
+      {
+        "name": "CISA Advisories",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-07T08:30:41.000Z",
+    "fetchedAt": "2026-12-08T01:55:42.260Z"
+  },
+  {
     "slug": "exchange-zero-day-under-active-attack-no-patch-yet-2026-12-07",
     "title": "Exchange zero-day under active attack, no patch yet",
     "originalTitle": "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -1934,166 +2059,5 @@
     "category": "defense",
     "publishedAt": "2026-11-24T05:30:07.000Z",
     "fetchedAt": "2026-11-24T09:48:36.560Z"
-  },
-  {
-    "slug": "openrouter-drops-ai-providers-after-prompt-and-secret-leaks-2026-11-23",
-    "title": "OpenRouter drops AI providers after prompt and secret leaks",
-    "originalTitle": "OpenRouter drops AI providers over leaked prompts and secrets",
-    "summary": "Review any AI integrations and vendor data policies, OpenRouter removed three model providers for violating handling rules and exposing user prompts and credentials.",
-    "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-23T20:00:20.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "microsoft-azure-apim-classic-flaw-used-to-steal-api-secrets-2026-11-23",
-    "title": "Microsoft: Azure APIM Classic flaw used to steal API secrets",
-    "originalTitle": "Microsoft Azure flaw exploited to steal customers' API credentials",
-    "summary": "Rotate keys and migrate off APIM Classic tiers, attackers exploited an Azure API Management bug to grab stored credentials, impacting energy and other sectors.",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/azure-flaw-exploited-to-target-secrets-at-norwegian-energy-firms/"
-      },
-      {
-        "name": "The Record",
-        "url": "https://therecord.media/norway-microsoft-cyberattack-equinor"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-23T19:42:20.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "crowdstrike-buying-zscaler-for-43-9b-reshapes-security-stack-2026-11-23",
-    "title": "CrowdStrike buying Zscaler for $43.9B reshapes security stacks",
-    "originalTitle": "CrowdStrike to purchase Zscaler for $43.9 billion",
-    "summary": "Expect platform consolidation questions from clients and procurement changes, the deal combines endpoint and zero trust portfolios with big AI ambitions.",
-    "url": "https://therecord.media/crowdstrike-zscaler",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/23/crowdstrike-zscaler-43-9-billion-acquisition/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/crowdstrike-to-acquire-zscaler-in-43-9-billion-deal/"
-      }
-    ],
-    "category": "msp-channel",
-    "publishedAt": "2026-11-23T17:14:00.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "n-able-patches-critical-mail-assure-flaw-found-during-breach-2026-11-23",
-    "title": "N-able patches critical Mail Assure flaw found during breach",
-    "originalTitle": "N-able Patches Critical Flaw Disclosed After Mail Assure Cyberattack",
-    "summary": "If you run Mail Assure or SpamExperts, patch now, restrict API access, and review logs, CISA added the SSRF bug to KEV after confirmed exploitation.",
-    "url": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
-      },
-      {
-        "name": "CISA Advisories",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-23T15:06:49.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "gl-inet-cloud-breach-pushed-malware-to-routers-and-kvms-2026-11-23",
-    "title": "GL.iNet cloud breach pushed malware to routers and KVMs",
-    "originalTitle": "GL.iNet cloud compromise hits routers and KVMs, older backdoors also found",
-    "summary": "Disconnect affected devices from GoodCloud, flash clean firmware, and rotate credentials, attackers abused the vendor’s cloud to install malware on customer hardware.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-23T15:05:50.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "screenconnect-bug-let-attackers-hijack-msp-tech-pcs-2026-11-23",
-    "title": "ScreenConnect bug let attackers hijack MSP tech PCs",
-    "originalTitle": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-    "summary": "Update ScreenConnect clients and servers immediately and audit guest session activity, a critical client flaw is being exploited to run payloads on technicians' machines.",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-23T12:41:04.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "cisco-expressway-zero-click-rce-is-under-active-attack-2026-11-23",
-    "title": "Cisco Expressway zero click RCE is under active attack",
-    "originalTitle": "Cisco Expressway vulnerability exploited to breach internal networks (CVE-2026-76466)",
-    "summary": "Patch Expressway to the latest releases and hunt for signs of compromise, attackers are exploiting CVE-2026-76466 to breach internal networks.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-23T12:26:10.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
-  },
-  {
-    "slug": "entra-connect-health-api-bug-exposed-tenant-contact-and-conf-2026-11-23",
-    "title": "Entra Connect Health API bug exposed tenant contact and config data",
-    "originalTitle": "Attackers exploited Microsoft Entra Connect Health flaw to access tenant data",
-    "summary": "Check your tenant for unusual API access and update as advised, Microsoft says attackers read technical contact emails and configuration via the Connect Health API flaw.",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-23T10:34:01.000Z",
-    "fetchedAt": "2026-11-23T23:49:31.219Z"
   }
 ]
