@@ -1,5 +1,71 @@
 [
   {
+    "slug": "2026-12-08",
+    "date": "2026-12-08",
+    "title": "Active exploits, urgent patches, and a supply chain wobble",
+    "intro": "Attackers are already knocking on doors, and a few vendors are slamming patches out. If you run Exchange, TeamViewer, or Azure APIM, you have work to do.",
+    "items": [
+      {
+        "heading": "Exchange OWA zero-day under active attack",
+        "body": "Attackers are exploiting an XSS flaw in on-prem Exchange OWA via crafted emails to hijack sessions. This hits exposed mail front ends hard. Apply Microsoft's mitigations now, enable the URL Rewrite rule, enforce MFA, and watch OWA logs for suspicious sessions.",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "exchange-owa-zero-day-actively-exploited-apply-mitigations-2026-12-07"
+      },
+      {
+        "heading": "Patch TeamViewer, critical RCE chain fixed",
+        "body": "TeamViewer shipped fixes for a maximum severity chain that enables remote code execution over the network. This is the kind of bug that turns remote support into remote compromise. Update all clients and servers immediately, disable unused services, and audit access logs for odd connections.",
+        "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "patch-teamviewer-now-critical-rce-chain-fixed-2026-12-07"
+      },
+      {
+        "heading": "Azure API Management admin bug exploited",
+        "body": "CISA says a bug in Azure API Management is being abused to let unauthenticated actors perform admin actions. If you use APIM, assume keys and configs may have been peeked at. Rotate API keys, review APIM roles and logs, and apply Microsoft's mitigations right away.",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-azure-api-management-flaw-exploited-rotate-keys-2026-12-07"
+      },
+      {
+        "heading": "HashiCorp repos abused, signing keys at risk",
+        "body": "Attackers hijacked HashiCorp bot accounts and ran credential-stealing workflows across important repos, potentially putting release-signing keys in play. That is a supply chain headache for anyone pulling fresh binaries. Treat recent releases with extra scrutiny, verify signatures, rotate tokens, and watch for vendor advisories.",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "hashicorp-github-breach-may-have-exposed-release-signing-key-2026-12-07"
+      },
+      {
+        "heading": "Fake GitHub Windows app repos pushing infostealers",
+        "body": "Lookalike GitHub repos for popular Windows apps are luring downloads that install infostealers. Users and techs grabbing portable tools are easy targets. Only pull from verified publishers, validate checksums, and block clickjacking-style installers in the browser.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "fake-github-windows-apps-spread-infostealers-verify-repos-2026-12-07"
+      },
+      {
+        "heading": "LLM-assisted breach loots CAS MFA secrets",
+        "body": "CrowdStrike reports an intruder using LLM help broke into Apereo CAS deployments and exfiltrated around 9,000 MFA secrets. That is a direct hit to your second factor if you run CAS. Audit your CAS exposure, rotate secrets, and tighten admin and API access.",
+        "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "source": "The Hacker News",
+        "category": "ai-security",
+        "storySlug": "ai-assisted-attack-stole-9-000-mfa-secrets-from-cas-servers-2026-12-07"
+      },
+      {
+        "heading": "DoorDash emails added to HIBP, expect phishing",
+        "body": "Have I Been Pwned just loaded about 274 million addresses tied to the DoorDash incident. Your users and shared mailboxes will see more spray and pray and look-alike messages. Tighten inbound filtering and remind folks not to reuse passwords.",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "doordash-breach-data-fuels-phishing-prep-users-and-filters-2026-12-07"
+      }
+    ],
+    "signOff": "Alright, go patch the big stuff and brief the help desk.",
+    "generatedAt": "2026-12-08T03:00:41.642Z"
+  },
+  {
     "slug": "2026-12-06",
     "date": "2026-12-06",
     "title": "Patch fast, rotate keys, mind the AI heat",
@@ -2040,79 +2106,5 @@
     ],
     "signOff": "Patch what you must, block what you can, then grab coffee.",
     "generatedAt": "2026-11-06T19:58:35.306Z"
-  },
-  {
-    "slug": "2026-11-05",
-    "date": "2026-11-05",
-    "title": "Patch sprint: coolers, switches, SSH, and a CA breach",
-    "intro": "Attackers are poking everything from SSH on Alpine to supermarket chillers. Patch what you can, segment what you cannot, and keep management interfaces off the internet.",
-    "items": [
-      {
-        "heading": "OpenSSH bug hits musl based Linux like Alpine",
-        "body": "A flaw lets logins succeed on musl based systems even when password authentication is disabled, an oversized password can bypass the setting. If you run Alpine in containers or on hosts, patch now and rebuild images, and limit SSH exposure to trusted networks. Audit accounts and access controls on any musl based distro until updates are applied.",
-        "url": "https://www.bleepingcomputer.com/news/security/openssh-flaw-lets-attackers-log-into-password-disabled-linux-accounts/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "openssh-bug-lets-logins-on-password-disabled-alpine-accounts-2026-11-05"
-      },
-      {
-        "heading": "Lock down refrigeration and building controllers",
-        "body": "Authorities warn attackers are targeting cooling systems and building controls to cause outages. Segment these networks from IT, change default credentials, and restrict or monitor any remote access. Treat facility systems like production: least privilege, logging, and no direct internet exposure.",
-        "url": "https://therecord.media/cyberattacks-refrigeration-cisa-fbi",
-        "source": "The Record",
-        "category": "threats",
-        "storySlug": "feds-warn-harden-cooling-systems-after-supermarket-hacks-2026-11-05"
-      },
-      {
-        "heading": "DigiCert incident exposed customer data and IDs",
-        "body": "A misconfiguration let intruders access DigiCert customer details and uploaded identity verification documents. Review recent certificate enrollments and watch for fraud or social engineering that leverages stolen identity data. Consider revalidating key contacts and tighten who can request or approve certificates.",
-        "url": "https://www.bleepingcomputer.com/news/security/digicert-data-breach-exposes-customer-information-identity-documents/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "digicert-breach-exposes-customer-data-and-identity-documents-2026-11-05"
-      },
-      {
-        "heading": "Zyxel GS1900 zero day still exploitable",
-        "body": "Older fixes missed an in the wild bug that allows unauthenticated command execution via the web interface. Install the latest GS1900 firmware immediately, and disable or IP restrict the web UI. Pull management off the internet and lock these to an admin VLAN until verified patched.",
-        "url": "https://www.securityweek.com/zyxel-switch-hacks-blamed-on-patched-flaw-actually-exploited-a-zero-day/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "zyxel-gs1900-switches-still-exploitable-install-new-firmware-2026-11-05"
-      },
-      {
-        "heading": "Cisco and WatchGuard patched, SonicWall GMS left exposed",
-        "body": "Cisco UCS Central and WatchGuard gear have new fixes available, apply them now. Reported flaws in SonicWall GMS and Analyzer will not be patched, plan to retire, isolate, or strictly firewall these systems. If they must stay up, limit to management networks and monitor closely.",
-        "url": "https://www.securityweek.com/cisco-watchguard-release-patches-sonicwall-wont-fix-gms-flaws/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "cisco-watchguard-ship-fixes-sonicwall-gms-flaws-left-unpatch-2026-11-05"
-      },
-      {
-        "heading": "Trojanized Control Web Panel server plants backdoor",
-        "body": "Attackers are distributing a tampered cwpsrv that drops the CWPdoor backdoor on Linux hosts. Verify your CWP binaries from trusted sources, reinstall cwpsrv if integrity is in doubt, and audit for unauthorized accounts or processes. Rotate credentials and review outbound connections from affected servers.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-backdoor-linux-servers-using-trojanized-cwp-web-server/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "trojanized-cwp-web-server-backdoors-linux-hosts-2026-11-05"
-      },
-      {
-        "heading": "GhostMap can brick Android with boot loops",
-        "body": "A no permission app can force persistent reboots that may require a device wipe to recover. Push OS updates, block untrusted app installs, and enforce device health via MDM. Have a recovery playbook for impacted users and backups for critical mobile data.",
-        "url": "https://www.bleepingcomputer.com/news/security/ghostmap-android-flaw-lets-malicious-app-trigger-persistent-boot-loop/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "ghostmap-android-flaw-can-force-persistent-boot-loops-2026-11-05"
-      },
-      {
-        "heading": "Shadow AI use surges, governance spend follows",
-        "body": "Unapproved AI tools are spreading faster than policy, even as budgets for AI governance rise. Invest in discovery and enforcement so you can see and control AI access, think DNS, proxy, or CASB level policy. Publish a clear acceptable use policy and provide sanctioned options to reduce workarounds.",
-        "url": "https://www.helpnetsecurity.com/2026/11/05/dnsfilter-shadow-ai-cost-report/",
-        "source": "Help Net Security",
-        "category": "ai-security",
-        "storySlug": "dnsfilter-shadow-ai-surging-invest-in-discovery-and-policy-2026-11-05"
-      }
-    ],
-    "signOff": "Back to the queue, but start those updates first.",
-    "generatedAt": "2026-11-05T20:42:02.424Z"
   }
 ]
