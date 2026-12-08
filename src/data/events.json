@@ -22777,5 +22777,139 @@
     "url": "https://cybersecuritysummit.com/summits/",
     "source": "Cybersecurity Summit",
     "description": "One day executive event for the Jacksonville security community, with keynotes, panels, and a curated expo. Good mix of strategy and practitioner insight."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Healthcare Cybersecurity 2027",
+    "slug": "the-official-cybersecurity-summit-healthcare-cybersecurity-2-2027",
+    "date": "2027-04-28T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Compliance & GRC",
+      "Security Awareness"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A focused half-day on protecting hospitals and health tech, from HIPAA headaches to ransomware. Good signal for practitioners who live at the intersection of compliance and incident response."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Threat Intelligence 2027",
+    "slug": "the-official-cybersecurity-summit-threat-intelligence-2027",
+    "date": "2027-07-14T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Threat Intelligence",
+      "Incident Response"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Sharpen your threat intel program with real-world TTPs, detection tactics, and peer lessons. Quick-hit format with plenty to bring back to your SOC."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Financial Security 2027",
+    "slug": "the-official-cybersecurity-summit-financial-security-2027-2",
+    "date": "2027-09-01T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Compliance & GRC"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Dive into financial sector threats, regulatory updates, and fraud defense. If you juggle GLBA, FFIEC, and a cranky SIEM, you will get value."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Cloud Security 2027",
+    "slug": "the-official-cybersecurity-summit-cloud-security-2027",
+    "date": "2027-09-15T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Cloud Security",
+      "AppSec & DevSecOps"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Practical cloud defense across IAM, posture, and workload protection. Expect actionable guidance you can apply in AWS, Azure, and GCP."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Application Security 2027",
+    "slug": "the-official-cybersecurity-summit-application-security-2027",
+    "date": "2027-10-20T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AppSec & DevSecOps"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "AppSec in the real world, from secure SDLC to runtime protection. Good for builders and breakers who ship code and sleep at night."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Nationwide 2027",
+    "slug": "the-official-cybersecurity-summit-nationwide-2027",
+    "date": "2027-11-03T11:00:00-04:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A broad security update curated for pros across industries. Solid content and an easy way to bank a few CPEs."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: AI Governance 2027",
+    "slug": "the-official-cybersecurity-summit-ai-governance-2027",
+    "date": "2027-12-01T11:00:00-05:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AI & Machine Learning",
+      "Compliance & GRC"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "How to govern AI safely, from model risk to policy and controls. Useful if legal asks the hard questions and engineering ships agents anyway."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Security Validation 2027",
+    "slug": "the-official-cybersecurity-summit-security-validation-2027",
+    "date": "2027-12-15T11:00:00-05:00",
+    "type": "conference",
+    "format": "virtual",
+    "city": "Virtual",
+    "region": "virtual",
+    "cost": "",
+    "tags": [
+      "AppSec & DevSecOps",
+      "Incident Response"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "Prove your controls work with validation, BAS, and continuous testing. Less guessing, more evidence for auditors and attackers alike."
   }
 ]
