@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "Exchange spoofing, TeamViewer RCE, and supply chain jitters",
+    "intro": "Active exploits against core tools and a supply chain scare to kick off the week. Patch fast, lock down IoT, and prep users for phishing bait.",
+    "items": [
+      {
+        "heading": "Patch exploited Exchange spoofing bug now",
+        "body": "A Microsoft Exchange Server spoofing flaw, CVE-2026-145693, is under active attack. Apply Microsoft’s mitigations immediately, then comb auth logs for weird OWA and EWS activity. If you host Exchange for clients, schedule emergency maintenance and brief the help desk.",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "patch-exploited-microsoft-exchange-spoofing-bug-now-2026-12-08"
+      },
+      {
+        "heading": "Update TeamViewer now, critical RCE chain fixed",
+        "body": "A no click exploit chain, CVE-2026-125690, enables remote code execution on vulnerable clients. Push the fixed release everywhere and disable unattended access on any endpoint you cannot patch today. Review TeamViewer connection logs for anything unexpected.",
+        "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+        "source": "Help Net Security",
+        "category": "vulnerabilities",
+        "storySlug": "update-teamviewer-now-critical-rce-chain-fixed-2026-12-08"
+      },
+      {
+        "heading": "HashiCorp hit, pause Terraform and Vault auto updates",
+        "body": "Attackers abused CI bot accounts to steal secrets, so treat recent builds cautiously. Pause automated upgrades of HashiCorp tools, pin versions, and verify release signatures until trusted builds resume. Consider rotating any secrets that may have touched affected pipelines.",
+        "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "hashicorp-hit-pause-automated-terraform-and-vault-upgrades-2026-12-08"
+      },
+      {
+        "heading": "Fortra revokes all Cobalt Strike licenses",
+        "body": "Fortra is resetting licenses after an incident, so expect download interruptions and new keys. Audit for unauthorized Cobalt Strike beacons and refresh detections as actors pivot to older or forked builds. Coordinate with internal testers and red teams on reissued licenses.",
+        "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "fortra-revokes-all-cobalt-strike-licenses-after-incident-2026-12-08"
+      },
+      {
+        "heading": "Mirai still hammers routers and cameras",
+        "body": "Most observed payloads target edge and IoT gear, especially routers and IP cameras. Change defaults, rotate credentials, segment IoT from production networks, and disable UPnP and remote admin. Watch egress from these segments to catch infections early.",
+        "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+        "source": "Dark Reading",
+        "category": "threats",
+        "storySlug": "mirai-still-dominates-attacks-on-edge-and-iot-gear-2026-12-08"
+      },
+      {
+        "heading": "Expect phishing after DoorDash data leak claims",
+        "body": "A threat actor posted a sample claiming millions of DoorDash records. Warn users to expect convincing spam and smishing, enforce MFA, and reset any reused passwords. Add rules for brand spoofing and monitor for lookalike domains.",
+        "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "prepare-for-phishing-waves-after-doordash-data-leak-claims-2026-12-08"
+      },
+      {
+        "heading": "Fake GitHub Windows apps spread infostealers",
+        "body": "Lookalike GitHub repos for popular Windows apps are being used to push infostealers. Only download from verified publishers, validate checksums, and block clickjacking style installers in the browser. Developers should pin hashes and require signed releases.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "fake-github-windows-apps-spread-infostealers-verify-repos-2026-12-07"
+      },
+      {
+        "heading": "WhatsApp adds on device scam detection",
+        "body": "WhatsApp’s new Scam Alert flags messages from unknown senders on device. It pauses suspicious chats and provides context so users can block or report before engaging. Advise users to enable Scam Alert in your mobile security guides.",
+        "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+        "source": "The Hacker News",
+        "category": "defense",
+        "storySlug": "whatsapp-adds-on-device-scam-detection-for-unknown-senders-2026-12-08"
+      }
+    ],
+    "signOff": "Patch, pin, and pour coffee. See you tomorrow.",
+    "generatedAt": "2026-12-09T00:08:22.576Z"
+  },
+  {
     "slug": "2026-12-08",
     "date": "2026-12-08",
     "title": "Active exploits, urgent patches, and a supply chain wobble",
@@ -2032,79 +2106,5 @@
     ],
     "signOff": "That is enough chaos for one morning, back to the queue.",
     "generatedAt": "2026-11-07T18:04:01.496Z"
-  },
-  {
-    "slug": "2026-11-06",
-    "date": "2026-11-06",
-    "title": "Patch and prepare: Barracuda root bug, SSHole, and creds",
-    "intro": "Busy morning. Preauth root on email gateways, an OpenSSH auth hole, active NAS exploits, and two vendor breaches lined up for phishing.",
-    "items": [
-      {
-        "heading": "Barracuda ESG preauth root, update now",
-        "body": "A combo of authentication bypass and command injection on Barracuda Email Security Gateway can hand attackers root without logging in. If your ESG filters your mail, this is front door risk with high blast radius. Patch immediately, then review for odd restore or diagnostic actions and hunt for persistence.",
-        "url": "https://thehackernews.com/2026/11/experts-demonstrate-barracuda-email.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "barracuda-esg-bugs-allow-root-without-login-patch-asap-2026-11-06"
-      },
-      {
-        "heading": "Chainalysis creds and tokens exposed",
-        "body": "Chainalysis says all customer passwords, API keys, and live tokens were exposed during an ongoing investigation. If you integrate with their services, those secrets are now liabilities. Rotate everything now and audit access logs for misuse.",
-        "url": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "chainalysis-breach-exposed-all-customer-credentials-and-toke-2026-11-06"
-      },
-      {
-        "heading": "DigiCert business system breached",
-        "body": "Names and contact info of DigiCert business customers were accessed, certificate issuance systems were not affected. Expect convincing phishing aimed at cert buyers and admins. Brief support staff, verify any certificate change or reissue requests out of band, and tune email filters for related lures.",
-        "url": "https://therecord.media/digicert-certificate-authority-reports-data-breach",
-        "source": "The Record",
-        "category": "threats",
-        "storySlug": "digicert-reports-breach-of-internal-business-system-2026-11-06"
-      },
-      {
-        "heading": "OpenSSH SSHole on musl systems",
-        "body": "On musl-based Linux without PAM, a bug tracked as CVE-2026-123158 is being exploited to allow logins. If you run Alpine or similar in production, you are on the hook. Update OpenSSH to 10.6p2, disable password auth where possible, and watch auth logs for anomalies.",
-        "url": "https://www.helpnetsecurity.com/2026/11/06/openssh-sshole-cve-2026-123158-exploitation/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "openssh-sshole-lets-logins-on-musl-systems-patch-now-2026-11-06"
-      },
-      {
-        "heading": "QNAP NAS hit via Plex2Shell",
-        "body": "QNAP reports active exploitation of Plex2Shell on NAS devices. Media servers on boxes with public exposure are easy prey and pivot points into networks. Update Plex Media Server from the QNAP App Center, remove vulnerable builds, and keep NAS services off the internet.",
-        "url": "https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "qnap-nas-under-attack-via-plex2shell-update-plex-now-2026-11-06"
-      },
-      {
-        "heading": "D-Link DGS-3130 zero-days, no patches",
-        "body": "Multiple flaws on D-Link DGS-3130 switches have no fixes yet. Until updates land, limit who and what can reach the management plane. Disable remote admin, enforce tight ACLs, segment networks, and monitor for strange logins or config changes.",
-        "url": "https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "d-link-dgs-3130-switches-hit-by-zero-days-apply-mitigations-2026-11-06"
-      },
-      {
-        "heading": "WordPress risk during patching",
-        "body": "Sites are getting hit while an actively exploited fix is still installing. That patch window is an attack window if the site stays online. Put sites in maintenance mode or block web access until updates complete, and schedule critical updates during low traffic windows.",
-        "url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "wordpress-sites-can-be-hit-during-patching-block-web-during-2026-11-06"
-      },
-      {
-        "heading": "Backdoored GitHub security tools",
-        "body": "Malicious repos are posing as defensive tools and dropping backdoors and info stealers. If your team grabs utilities from GitHub, treat them like untrusted code. Verify maintainers, read build scripts, pin to known-good commits, and run new tools in sandboxes with minimal tokens.",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "fake-github-security-tools-drop-backdoors-verify-before-you-2026-11-06"
-      }
-    ],
-    "signOff": "Patch what you must, block what you can, then grab coffee.",
-    "generatedAt": "2026-11-06T19:58:35.306Z"
   }
 ]
