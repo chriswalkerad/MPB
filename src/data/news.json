@@ -1,5 +1,164 @@
 [
   {
+    "slug": "patch-iis-now-nemesiis-rce-is-being-exploited-2026-12-09",
+    "title": "Patch IIS now: NemesIIS RCE is being exploited",
+    "originalTitle": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+    "summary": "Patch IIS immediately, NemesIIS allows unauthenticated one-request RCE and is already exploited, with public PoC and potential wormability hitting Exchange, SharePoint, RD Web, and more.",
+    "url": "https://isc.sans.edu/diary/rss/33592",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [
+      {
+        "name": "The Record",
+        "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-09T18:20:17.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "hunt-nemesiis-scans-with-cloudflare-graphql-analytics-2026-12-09",
+    "title": "Hunt NemesIIS scans with Cloudflare GraphQL Analytics",
+    "originalTitle": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+    "summary": "Use Cloudflare’s GraphQL Analytics API to hunt for NemesIIS probing, SANS outlines queries to spot attack patterns and prioritize patching or mitigation.",
+    "url": "https://isc.sans.edu/diary/rss/33594",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-09T18:12:08.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "hidden-ai-prompts-in-images-can-hijack-agents-meet-dolos-2026-12-09",
+    "title": "Hidden AI prompts in images can hijack agents, meet Dolos",
+    "originalTitle": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+    "summary": "Treat images as untrusted inputs, researchers show Dolos hides malicious prompts in pictures to hijack AI agents via steganographic prompt injection.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-09T16:58:35.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "iis2bleed-leaks-asp-net-keys-can-lead-to-rce-2026-12-09",
+    "title": "IIS2Bleed leaks ASP.NET keys, can lead to RCE",
+    "originalTitle": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "summary": "Update Windows servers, IIS2Bleed lets unauthenticated attackers read HTTP.sys memory to recover ASP.NET keys, potentially enabling remote code execution on affected IIS configurations.",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-09T15:52:58.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "26-year-old-glibc-bug-enables-local-root-on-debian-ubuntu-2026-12-09",
+    "title": "26-year-old glibc bug enables local root on Debian/Ubuntu",
+    "originalTitle": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "summary": "Update Debian and Ubuntu systems, a long-standing glibc flaw in setuid contexts enables local privilege escalation to root through widely used system libraries.",
+    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-09T14:54:01.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "wordpress-plugin-feeds-hijacked-to-add-hidden-admin-accounts-2026-12-09",
+    "title": "WordPress plugin feeds hijacked to add hidden admin accounts",
+    "originalTitle": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+    "summary": "Audit WordPress sites using ExtendThemes plugins, attackers hijacked remote notification feeds to run malicious JavaScript and create hidden admin accounts without altering plugin code.",
+    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-09T11:07:42.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "emperador-ransomware-kills-30-security-tools-with-signed-bin-2026-12-09",
+    "title": "Emperador ransomware kills 30 security tools with signed binary",
+    "originalTitle": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "summary": "Prepare for defenses to be disabled, Emperador ransomware deploys a Microsoft-signed SystemKiller tool that terminates security products from 30 vendors before encrypting files.",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-09T11:00:00.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
+    "slug": "ivanti-itsm-cvss-10-rce-exploit-attempts-spotted-2026-12-09",
+    "title": "Ivanti ITSM CVSS 10 RCE, exploit attempts spotted",
+    "originalTitle": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "summary": "Patch Ivanti ITSM now, a CVSS 10 remote code execution flaw is public and exploit attempts are already hitting honeypots, making internet-exposed instances high risk.",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-09T10:50:25.000Z",
+    "fetchedAt": "2026-12-09T20:46:48.667Z"
+  },
+  {
     "slug": "patch-tuesday-1-300-fixes-exchange-owa-zero-day-under-attack-2026-12-09",
     "title": "Patch Tuesday: 1,300+ fixes, Exchange OWA zero-day under attack",
     "originalTitle": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1879,211 +2038,5 @@
     "category": "threats",
     "publishedAt": "2026-11-25T21:33:33.000Z",
     "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "fake-net-job-tests-push-malicious-nuget-packages-to-devs-2026-11-25",
-    "title": "Fake .NET job tests push malicious NuGet packages to devs",
-    "originalTitle": "Attackers Target .NET Developers With Poisoned Job Assessments",
-    "summary": "Warn dev teams and audit NuGet deps, attackers seeded 13 packages in a phony recruitment campaign to drop malware and pivot from developer machines to wider environments.",
-    "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-25T15:48:04.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "geoserver-flaws-probed-for-rce-chains-attackers-are-poking-n-2026-11-25",
-    "title": "GeoServer flaws probed for RCE chains, attackers are poking now",
-    "originalTitle": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-    "summary": "If you expose GeoServer, patch the latest release and lock down access, researchers see active probing of two high severity bugs that enable unauthenticated file reads and code execution.",
-    "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T15:27:36.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "fincen-takes-systems-offline-after-cyber-incident-filing-dea-2026-11-25",
-    "title": "FinCEN takes systems offline after cyber incident, filing deadlines extended",
-    "originalTitle": "US Treasury’s FinCEN Disconnects Systems Following Cyber Incident",
-    "summary": "Tell financial clients to check extensions, the U.S. Treasury’s FinCEN disconnected some systems after unauthorized access and is granting extra time for impacted Bank Secrecy Act filings.",
-    "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"
-      }
-    ],
-    "category": "industry",
-    "publishedAt": "2026-11-25T13:39:21.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "cisa-adds-10-exploited-bugs-to-kev-retail-danfoss-controller-2026-11-25",
-    "title": "CISA adds 10 exploited bugs to KEV, retail Danfoss controllers included",
-    "originalTitle": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "summary": "Prioritize patching KEV additions, including multiple Danfoss AK-SM controller flaws used by grocers and HPE enterprise bugs, as CISA confirms active exploitation across common infrastructure.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T12:00:00.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "leaked-aws-keys-are-abused-in-seconds-docker-decoy-study-sho-2026-11-25",
-    "title": "Leaked AWS keys are abused in seconds, Docker decoy study shows",
-    "originalTitle": "Bots exploited leaked AWS key from Docker image in under 8 seconds",
-    "summary": "Lock CI/CD secrets and enable key guards, researchers found bots exploited cloud credentials from public Docker images in under eight seconds, proving instant exposure requires automated revocation.",
-    "url": "https://www.helpnetsecurity.com/2026/11/25/docker-aws-key-exposure-bots/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-25T11:22:32.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "critical-drupal-rce-under-active-attack-patch-now-2026-11-25",
-    "title": "Critical Drupal RCE under active attack, patch now",
-    "originalTitle": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-    "summary": "If you run Drupal, apply the Fail2Install fix immediately, attackers are hijacking unpatched sites via an installer flaw that allows remote code execution without authentication.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/25/drupal-installer-rce-cve-2026-132165-exploited/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T10:10:20.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "november-microsoft-patches-trigger-authentication-issues-for-2026-11-25",
-    "title": "November Microsoft patches trigger authentication issues for some customers",
-    "originalTitle": "Microsoft confirms authentication issues after November updates",
-    "summary": "Expect login failures after November updates, Microsoft acknowledged auth problems tied to a recent RCE fix, so plan workarounds and test rollbacks or mitigations where needed.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-11-25T09:02:57.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
-  },
-  {
-    "slug": "palo-alto-patches-fragnesia-bug-letting-attackers-root-firew-2026-11-25",
-    "title": "Palo Alto patches Fragnesia bug letting attackers root firewalls",
-    "originalTitle": "Palo Alto Networks Patches Fragnesia Flaw Used to Root Firewalls",
-    "summary": "Patch Palo Alto Networks firewalls now, a Fragnesia flaw chained with PHP2Shell is being exploited to gain root on devices, with AI-assisted attacks already observed.",
-    "url": "https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T08:12:24.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
-  },
-  {
-    "slug": "actively-exploited-drupal-core-rce-lands-in-cisa-kev-2026-11-25",
-    "title": "Actively exploited Drupal core RCE lands in CISA KEV",
-    "originalTitle": "Drupal Flaw Found by Anthropic Scanner Exploited in Attacks",
-    "summary": "Update Drupal core within CISA's three-day window, a newly exploited RCE found by Anthropic's scanner is in KEV and is being used in attacks.",
-    "url": "https://www.securityweek.com/drupal-flaw-found-by-anthropic-scanner-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T08:01:06.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
-  },
-  {
-    "slug": "abandoned-anticsrf-library-puts-old-asp-net-apps-at-rce-risk-2026-11-25",
-    "title": "Abandoned AntiCsrf library puts old ASP.NET apps at RCE risk",
-    "originalTitle": "Exploited: Abandoned Idunno.AntiCsrf library opens legacy ASP.NET apps to RCE (CVE-2026-131914)",
-    "summary": "Audit legacy ASP.NET apps for Idunno.AntiCsrf and remove or patch, CISA says the abandoned library's deserialization flaw is being exploited for remote code execution.",
-    "url": "https://www.helpnetsecurity.com/2026/11/25/idunno-anticsrf-rce-cve-2026-131914-exploited/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T07:22:32.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
-  },
-  {
-    "slug": "ai-driven-campaign-hits-24-check-point-management-servers-2026-11-25",
-    "title": "AI-driven campaign hits 24 Check Point management servers",
-    "originalTitle": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-    "summary": "Harden and monitor Check Point Security Management servers, an AI-assisted campaign has compromised 24 management servers across 22 organizations to pivot deeper into networks.",
-    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-25T06:50:19.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
-  },
-  {
-    "slug": "vishing-crews-hijack-cloud-accounts-for-data-theft-and-extor-2026-11-25",
-    "title": "Vishing crews hijack cloud accounts for data theft and extortion",
-    "originalTitle": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-    "summary": "Train staff and lock down helpdesk processes, Unit 42 reports vishing-led cloud account takeovers targeting US, UK and Australian firms for data theft and extortion.",
-    "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-25T06:37:06.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
-  },
-  {
-    "slug": "wordpress-blocks-six-backdoored-wp-connect-plugins-2026-11-25",
-    "title": "WordPress blocks six backdoored WP Connect plugins",
-    "originalTitle": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-    "summary": "Remove or audit WP Connect plugins, WordPress blocked six backdoored releases that would have enabled arbitrary code execution after the developer's account was compromised.",
-    "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-25T06:21:12.000Z",
-    "fetchedAt": "2026-11-25T08:25:01.994Z"
   }
 ]
