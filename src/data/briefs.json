@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-10",
+    "date": "2026-12-10",
+    "title": "IIS and Ivanti under fire, patch now and hunt the probes",
+    "intro": "Active exploit traffic is slamming internet-facing gear. Patch the big stuff first, then verify your defenses are actually seeing the noise.",
+    "items": [
+      {
+        "heading": "NemesIIS RCE is live, one request to own IIS",
+        "body": "Unauthenticated remote code execution on IIS is being exploited, with a public proof of concept and worm potential that puts Exchange, SharePoint, RD Web and other IIS apps in the blast radius. If it faces the internet, patch immediately or pull exposure, add WAF rules, and watch for odd process launches and web logs spiking. Prioritize any IIS boxes tied to email or remote access, they are prime targets.",
+        "url": "https://isc.sans.edu/diary/rss/33592",
+        "source": "SANS ISC",
+        "category": "vulnerabilities",
+        "storySlug": "patch-iis-now-nemesiis-rce-is-being-exploited-2026-12-09"
+      },
+      {
+        "heading": "Ivanti ITSM RCE at max severity, probes observed",
+        "body": "A CVSS 10 remote code execution flaw in Ivanti ITSM is public and honeypots are seeing exploit attempts. If you run Ivanti ITSM, patch now, restrict external access, and monitor for new processes and web shell indicators. Do not leave these consoles exposed to the internet until you are sure they are fixed and clean.",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "ivanti-itsm-cvss-10-rce-exploit-attempts-spotted-2026-12-09"
+      },
+      {
+        "heading": "IIS2Bleed leaks keys, cascades to possible RCE",
+        "body": "IIS2Bleed lets attackers read HTTP.sys memory and recover ASP.NET keys, which can be leveraged for remote code execution in certain IIS setups. Update affected Windows servers, rotate ASP.NET machine keys, and invalidate sessions and cookies that rely on them. Review IIS logs for anomalies and tighten exposure until patched.",
+        "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "iis2bleed-leaks-asp-net-keys-can-lead-to-rce-2026-12-09"
+      },
+      {
+        "heading": "Use Cloudflare to spot NemesIIS recon",
+        "body": "SANS shows how to use Cloudflare’s GraphQL Analytics API to detect NemesIIS probing patterns. Pull recent request data to flag suspicious paths and methods, then prioritize patching and temporary blocks for hit assets. This is a quick way to validate whether your perimeter saw early-stage activity while you patch.",
+        "url": "https://isc.sans.edu/diary/rss/33594",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "hunt-nemesiis-scans-with-cloudflare-graphql-analytics-2026-12-09"
+      },
+      {
+        "heading": "Old glibc flaw gives local root on Debian and Ubuntu",
+        "body": "A decades old glibc bug can escalate privileges to root in setuid contexts on Debian and Ubuntu. Apply distro updates promptly across servers and workstations, including build agents and jump hosts. Treat shared hosts and multi user systems as higher risk until patched, and limit local shell access where possible.",
+        "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "26-year-old-glibc-bug-enables-local-root-on-debian-ubuntu-2026-12-09"
+      },
+      {
+        "heading": "Ransomware using signed killer to disable defenses",
+        "body": "Emperador ransomware ships a Microsoft signed SystemKiller that terminates products from 30 security vendors before encryption. Expect EDR and AV to be targeted and add controls like tamper protection, application control, and service protection baselines. Monitor for mass service stop events and block signed but unusual admin tools through allowlists.",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "emperador-ransomware-kills-30-security-tools-with-signed-bin-2026-12-09"
+      },
+      {
+        "heading": "WordPress plugin feed hijack adds stealth admins",
+        "body": "Attackers hijacked remote notification feeds used by ExtendThemes plugins to run malicious JavaScript and create hidden admin accounts without changing plugin code. Audit any WordPress sites using these plugins, update them, and review the users table for suspicious admins. Reset credentials and disable remote feed features until verified safe.",
+        "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "wordpress-plugin-feeds-hijacked-to-add-hidden-admin-accounts-2026-12-09"
+      },
+      {
+        "heading": "Stego prompts in images can hijack AI agents",
+        "body": "Researchers demonstrate Dolos, which hides malicious prompts in images to drive AI agents through prompt injection. Treat images as untrusted input, strip or gate content before agents act, and disable automatic tool execution for unverified content. Add policy checks to prevent agents from taking high risk actions without human review.",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+        "source": "Dark Reading",
+        "category": "ai-security",
+        "storySlug": "hidden-ai-prompts-in-images-can-hijack-agents-meet-dolos-2026-12-09"
+      }
+    ],
+    "signOff": "Ship the patches, watch the logs, and your coffee might still be warm.",
+    "generatedAt": "2026-12-10T04:14:11.229Z"
+  },
+  {
     "slug": "2026-12-09",
     "date": "2026-12-09",
     "title": "Exchange spoofing, TeamViewer RCE, and supply chain jitters",
@@ -2040,71 +2114,5 @@
     ],
     "signOff": "Ship the patches, send the warning, and get on with your morning.",
     "generatedAt": "2026-11-08T18:23:16.778Z"
-  },
-  {
-    "slug": "2026-11-07",
-    "date": "2026-11-07",
-    "title": "Patch SonicWall, rotate keys, trust but verify AI tools",
-    "intro": "Active exploits are hitting VPNs, and keys are spilling from vendors and AI tools. Today is patch, rotate, and verify.",
-    "items": [
-      {
-        "heading": "SonicWall SSL-VPN MFA bypass under active attack",
-        "body": "An actively exploited SonicOS flaw lets attackers bypass SAML checks and MFA on SSL-VPN by abusing other login method credentials, and it is already on CISA's KEV list. Patch SonicOS immediately, then audit authentication method settings and VPN logs for unusual access. If possible, limit VPN exposure, disable unused auth methods, and tighten SAML policies.",
-        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "sonicwall-ssl-vpn-mfa-bypass-exploited-patch-sonicos-now-2026-11-07"
-      },
-      {
-        "heading": "Chainalysis customer tokens and creds stolen, rotate now",
-        "body": "Chainalysis reports a multifront attack that stole customer tokens and credentials. If you rely on Chainalysis, assume compromise and rotate all API keys, OAuth tokens, and passwords now, then review logs for misuse. Check any downstream automations and integrations that may reuse those credentials.",
-        "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-        "source": "Ars Technica",
-        "category": "threats",
-        "storySlug": "chainalysis-says-customer-tokens-and-credentials-stolen-rota-2026-11-06"
-      },
-      {
-        "heading": "WorkOS breach tied to AI agent access",
-        "body": "WorkOS says an AI agent accessed customer data. If you or your vendors use WorkOS, read the incident notice, rotate API keys and SSO secrets, and audit access. Reevaluate what automated agents can reach and reduce their privileges.",
-        "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "workos-breach-tied-to-ai-agent-rotate-keys-and-audit-access-2026-11-06"
-      },
-      {
-        "heading": "Claude Code saved plaintext secrets to repos",
-        "body": "A \"Don't Ask Again\" behavior caused approved commands to land in project settings files with plaintext passwords and API keys, which often get committed. Audit your repos for exposed secrets, purge history if needed, and rotate anything you find. Add secret scanning and pre-commit checks to prevent repeats.",
-        "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "claude-code-don-t-ask-again-saved-secrets-to-repos-1-122-lea-2026-11-07"
-      },
-      {
-        "heading": "DigiCert internal business system breached",
-        "body": "Names and contact details of business customers were accessed, though DigiCert says certificate issuance systems were not impacted. Expect targeted phishing and renewal scams aimed at your certificate buyers. Brief those users to verify requests through known channels and lock down who can approve cert changes.",
-        "url": "https://therecord.media/digicert-certificate-authority-reports-data-breach",
-        "source": "The Record",
-        "category": "threats",
-        "storySlug": "digicert-reports-breach-of-internal-business-system-2026-11-06"
-      },
-      {
-        "heading": "Backdoored “security” tools on GitHub",
-        "body": "Malicious projects are posing as security tools and delivering backdoors and info stealers. Verify maintainers, read build scripts, and test in isolated environments before running anything. Prefer signed releases and vendor pages, and pin hashes in automation.",
-        "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "fake-github-security-tools-drop-backdoors-verify-before-you-2026-11-06"
-      },
-      {
-        "heading": "GPT-6 Cyber claims big bug finds in Firefox, Linux",
-        "body": "OpenAI says its new model has uncovered large numbers of issues across major projects. Expect a wave of advisories and proof of concept exploits, so validate vendor guidance and prioritize patches accordingly. Do not run random PoCs from strangers in your lab or pipeline.",
-        "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "openai-unveils-gpt-6-cyber-massive-bug-finds-in-firefox-linu-2026-11-06"
-      }
-    ],
-    "signOff": "That is enough chaos for one morning, back to the queue.",
-    "generatedAt": "2026-11-07T18:04:01.496Z"
   }
 ]
