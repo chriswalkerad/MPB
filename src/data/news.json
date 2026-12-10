@@ -1,5 +1,154 @@
 [
   {
+    "slug": "nemesiis-flaw-is-under-attack-stolen-iis-keys-persist-after-2026-12-10",
+    "title": "NemesIIS flaw is under attack, stolen IIS keys persist after patch",
+    "originalTitle": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+    "summary": "Patch CVE-2026-142748 immediately, rotate ASP.NET machine keys and secrets, and check IIS logs for exploitation since attackers are already stealing long-lived keys.",
+    "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T12:24:19.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "microsoft-fixes-printing-bugs-from-november-security-updates-2026-12-10",
+    "title": "Microsoft fixes printing bugs from November security updates",
+    "originalTitle": "Microsoft fixes printing issues triggered by security updates",
+    "summary": "Install the latest Windows update to restore printing with complex documents, validate critical print workflows, and plan maintenance windows to avoid user disruption.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-10T10:52:26.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "f5-big-ip-apm-flaw-under-active-exploit-patch-available-2026-12-10",
+    "title": "F5 BIG-IP APM flaw under active exploit, patch available",
+    "originalTitle": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+    "summary": "Prioritize upgrading BIG-IP APM and F5 AI Guardrails or Red Team to fixes, as RCE and SSRF bugs are under exploitation that could grant code execution or internal access.",
+    "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T10:47:11.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "cisco-secure-email-gateway-zero-day-gives-root-fix-now-2026-12-10",
+    "title": "Cisco Secure Email Gateway zero-day gives root, fix now",
+    "originalTitle": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "summary": "Apply Cisco AsyncOS updates or mitigations for CVE-2026-131530, review mail logs for odd headers, and assume compromise on exposed SEG appliances now being exploited.",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T09:44:22.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "ai-driven-attacks-disrupt-unemployment-sites-in-17-states-2026-12-10",
+    "title": "AI-driven attacks disrupt unemployment sites in 17 states",
+    "originalTitle": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "summary": "Expect smarter bot and account takeover campaigns, tighten identity proofing, add bot detection and rate limiting, and monitor for unusual login and claim patterns.",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-10T08:01:11.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "apache-http-2-bug-can-lead-to-rce-update-to-2-4-72-2026-12-10",
+    "title": "Apache HTTP/2 bug can lead to RCE, update to 2.4.72",
+    "originalTitle": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "summary": "If you run Apache with HTTP/2 and reverse DNS lookups, patch to 2.4.72 now and disable reverse DNS until updated to reduce risk of crashes or RCE.",
+    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T07:27:01.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "ivanti-itsm-cvss-10-rce-probed-one-day-after-patch-2026-12-10",
+    "title": "Ivanti ITSM CVSS 10 RCE probed one day after patch",
+    "originalTitle": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "summary": "Patch Ivanti ITSM immediately, restrict external access, and monitor for crafted JSON .NET payloads as attackers are already testing the new RCE vulnerability.",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T06:41:22.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "hashicorp-suspends-terraform-cloud-after-breach-2026-12-09",
+    "title": "HashiCorp suspends Terraform Cloud after breach",
+    "originalTitle": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "summary": "Assume tokens and state data may be at risk, rotate credentials, review Terraform Cloud audit logs, and be ready for service disruption during HashiCorp’s containment.",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-09T23:05:10.000Z",
+    "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
     "slug": "patch-iis-now-nemesiis-rce-is-being-exploited-2026-12-09",
     "title": "Patch IIS now: NemesIIS RCE is being exploited",
     "originalTitle": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
@@ -1823,220 +1972,5 @@
     "category": "threats",
     "publishedAt": "2026-11-26T15:23:28.000Z",
     "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "juniper-session-smart-conductor-rce-exploited-patch-now-2026-11-26",
-    "title": "Juniper Session Smart Conductor RCE exploited, patch now",
-    "originalTitle": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-    "summary": "Patch CVE-2026-103406 immediately, attackers are exploiting a critical bug in Juniper Session Smart Conductor to run commands as root, restrict management access and check for compromise.",
-    "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-26T13:04:06.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "sys01-spies-on-gmail-outlook-via-forced-browser-management-2026-11-26",
-    "title": "SYS01 spies on Gmail, Outlook via forced browser management",
-    "originalTitle": "SYS010 malware abuses browser management to spy on Gmail, Outlook",
-    "summary": "Halt malvertising infections and lock down Chrome policies, new SYS01 variant enrolls browsers into enterprise management to force-install a data-stealing extension targeting Gmail and Outlook.",
-    "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T11:50:17.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "mitel-micollab-zero-days-exploited-in-extortion-attacks-2026-11-26",
-    "title": "Mitel MiCollab zero-days exploited in extortion attacks",
-    "originalTitle": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-    "summary": "Review Mitel advisories and isolate vulnerable MiCollab servers, attackers exploited previously unknown flaws, likely with AI tooling, in a suspected extortion campaign.",
-    "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-26T11:35:25.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "data-recovery-exec-charged-with-secretly-paying-ransomware-g-2026-11-26",
-    "title": "Data recovery exec charged with secretly paying ransomware gangs",
-    "originalTitle": "Data recovery firm co-founder accused of cashing in on ransomware victims",
-    "summary": "Vet any data recovery partners, prosecutors say a firm paid ransoms while denying it to victims, raising legal, ethical and negotiation risks for incident response.",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-11-26T09:59:07.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "drupal-installer-patch-left-a-gap-now-under-attack-2026-11-26",
-    "title": "Drupal installer patch left a gap, now under attack",
-    "originalTitle": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-    "summary": "Update Drupal again now, a previous installer fix left some sites takeover-ready and attacks are underway, disable installer files and review access logs.",
-    "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-26T09:12:26.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "1password-breach-exposes-customer-data-vaults-reportedly-saf-2026-11-26",
-    "title": "1Password breach exposes customer data, vaults reportedly safe",
-    "originalTitle": "1Password Breach Exposes Customer Data, Internal Source Code",
-    "summary": "Expect phishing and check your account alerts, a hijacked employee GitHub account let an attacker steal some customer names and emails plus source code, no vault access reported.",
-    "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-26T08:32:10.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "drupal-patch-now-site-takeover-bug-under-active-exploit-2026-11-26",
-    "title": "Drupal: patch now, site takeover bug under active exploit",
-    "originalTitle": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-    "summary": "Update Drupal core immediately and remediate incomplete installations, attackers are actively exploiting a highly critical bug that can enable full site takeover.",
-    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-26T07:02:34.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "cisa-adds-mitel-juniper-vates-danfoss-bugs-to-kev-patch-now-2026-11-26",
-    "title": "CISA adds Mitel, Juniper, Vates, Danfoss bugs to KEV, patch now",
-    "originalTitle": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-    "summary": "Prioritize patching or mitigations for newly exploited flaws in Mitel MiCollab, Juniper, Vates, and Danfoss, and reduce internet exposure for any affected devices.",
-    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-26T06:44:46.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "proxmox-9-3-adds-san-snapshots-eases-ransomware-recovery-2026-11-26",
-    "title": "Proxmox 9.3 adds SAN snapshots, eases ransomware recovery",
-    "originalTitle": "Proxmox 9.3 adds production snapshots for SAN-backed VMs",
-    "summary": "If you run Proxmox on SAN-backed LVM, enable and test the new production snapshots so you can snapshot before risky changes and speed ransomware recovery.",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/proxmox-9-3-adds-production-snapshots-for-san-backed-vms/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-26T06:07:23.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "4-400-fake-shopping-domains-primed-for-holiday-scams-2026-11-26",
-    "title": "4,400+ fake shopping domains primed for holiday scams",
-    "originalTitle": "More than 4,400 malicious domains are waiting for holiday shoppers",
-    "summary": "Tighten DNS filtering, user training, and email controls now, thousands of fake shopping domains are primed to impersonate retailers and fuel payment fraud and account takeover.",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/fortinet-holiday-shopping-cyber-threats-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T06:00:53.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "google-locks-down-workspace-ai-agents-mandates-gated-access-2026-11-26",
-    "title": "Google locks down Workspace AI agents, mandates gated access",
-    "originalTitle": "Google mandates MCP or CLI access for Workspace AI agents starting February 2027",
-    "summary": "Inventory any Workspace AI agents, plan dedicated identities and human approvals, and prepare to route agent access via approved interfaces like MCP or CLI ahead of Google's February 2027 enforcement.",
-    "url": "https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-26T05:30:05.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "1password-discloses-breach-of-backend-systems-vaults-unaffec-2026-11-26",
-    "title": "1Password discloses breach of backend systems, vaults unaffected",
-    "originalTitle": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-    "summary": "Review 1Password admin logs and integrations, enforce phishing-resistant MFA, and monitor vendor advisories after attackers accessed some backend systems and customer information.",
-    "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T04:20:22.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "malicious-nuget-packages-target-net-devs-via-fake-assessment-2026-11-26",
-    "title": "Malicious NuGet packages target .NET devs via fake assessments",
-    "originalTitle": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-    "summary": "Block unvetted NuGet sources and scan build agents, 13 malicious packages masqueraded as UI controls and executed payloads when projects were built or run.",
-    "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T03:48:52.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "palo-alto-warns-pan-os-devices-hit-via-fragnesia-php2shell-2026-11-25",
-    "title": "Palo Alto warns: PAN-OS devices hit via Fragnesia, PHP2Shell",
-    "originalTitle": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-    "summary": "Immediately block public access to PAN-OS management interfaces, apply available fixes, and hunt for activity chaining Fragnesia with PHP2Shell exploits on your devices.",
-    "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-25T22:05:09.000Z",
-    "fetchedAt": "2026-11-26T08:09:23.972Z"
-  },
-  {
-    "slug": "1password-breach-via-hacked-github-account-steals-customer-d-2026-11-25",
-    "title": "1Password breach via hacked GitHub account steals customer data",
-    "originalTitle": "1Password customer data stolen after employee GitHub account breach",
-    "summary": "Rotate client secrets and watch for phishing, 1Password says an employee’s GitHub was compromised and malicious code hit backend systems to exfiltrate some customer data.",
-    "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-25T21:33:33.000Z",
-    "fetchedAt": "2026-11-25T21:38:38.767Z"
   }
 ]
