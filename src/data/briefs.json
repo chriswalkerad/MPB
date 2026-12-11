@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "Edge appliances under fire, patch now and check logs",
+    "intro": "Attackers are chewing through edge gear while Windows gets a printing bandage. Patch first, rotate secrets where required, then validate the printers.",
+    "items": [
+      {
+        "heading": "Cisco Secure Email zero day gets root",
+        "body": "A zero day in Cisco Secure Email Gateway is being exploited to gain root. Apply AsyncOS updates or vendor mitigations immediately, review mail logs for odd headers, and treat Internet-exposed appliances as compromised until you can verify. If you manage SEG for customers, get a change window now.",
+        "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "cisco-secure-email-gateway-zero-day-gives-root-fix-now-2026-12-10"
+      },
+      {
+        "heading": "F5 BIG-IP APM under active exploit",
+        "body": "RCE and SSRF bugs in BIG-IP APM and F5 AI Guardrails and/or Red Team are being exploited, enabling code execution or internal access. Prioritize upgrades to the fixed releases, limit exposure to the Internet, and review access logs for anomalies. If you cannot patch today, restrict external access.",
+        "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "f5-big-ip-apm-flaw-under-active-exploit-patch-available-2026-12-10"
+      },
+      {
+        "heading": "Ivanti ITSM CVSS 10 probed right after patch",
+        "body": "Attackers started poking the new Ivanti ITSM RCE within a day of disclosure. Patch immediately, restrict external access, and monitor for crafted JSON .NET payloads that may indicate exploitation attempts. If this app is customer-facing, consider temporary geofencing or WAF rules.",
+        "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "ivanti-itsm-cvss-10-rce-probed-one-day-after-patch-2026-12-10"
+      },
+      {
+        "heading": "NemesIIS exploited, keys persist until you rotate",
+        "body": "CVE-2026-142748 in IIS is under active attack and thieves are stealing long-lived ASP.NET machine keys. Patch, then rotate machine keys and related secrets, and comb IIS logs for signs of exploitation. Patching alone will not evict an attacker who already took your keys.",
+        "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+        "source": "Help Net Security",
+        "category": "vulnerabilities",
+        "storySlug": "nemesiis-flaw-is-under-attack-stolen-iis-keys-persist-after-2026-12-10"
+      },
+      {
+        "heading": "Apache HTTP/2 bug can lead to RCE",
+        "body": "If you run Apache with HTTP/2 and reverse DNS lookups enabled, a new flaw can crash the server or lead to code execution. Update to 2.4.72 as soon as possible and disable reverse DNS until updated. Prioritize Internet-facing instances first.",
+        "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "apache-http-2-bug-can-lead-to-rce-update-to-2-4-72-2026-12-10"
+      },
+      {
+        "heading": "HashiCorp pauses Terraform Cloud after breach",
+        "body": "HashiCorp suspended Terraform Cloud while containing a breach and warns that tokens and state data may be at risk. Rotate credentials and tokens, review Terraform Cloud audit logs, and prepare for service disruption. Consider pausing runs that touch production until you reissue secrets.",
+        "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "hashicorp-suspends-terraform-cloud-after-breach-2026-12-09"
+      },
+      {
+        "heading": "Microsoft fixes November printing snafu",
+        "body": "The latest Windows updates restore printing for complex documents broken by November's security updates. Deploy after a quick validation of critical print workflows and schedule a maintenance window to reduce user impact. Move fast to avoid a morning print queue meltdown.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "microsoft-fixes-printing-bugs-from-november-security-updates-2026-12-10"
+      },
+      {
+        "heading": "AI-driven bots slam unemployment sites",
+        "body": "Automated attacks disrupted unemployment portals in 17 states, a preview of smarter bot and account takeover campaigns. Tighten identity proofing on public-facing apps, add bot detection and rate limiting, and watch for unusual login and claim patterns. Expect similar tactics anywhere accounts or payouts can be abused.",
+        "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "ai-driven-attacks-disrupt-unemployment-sites-in-17-states-2026-12-10"
+      }
+    ],
+    "signOff": "Alright, back to the queue.",
+    "generatedAt": "2026-12-11T06:38:19.871Z"
+  },
+  {
     "slug": "2026-12-10",
     "date": "2026-12-10",
     "title": "IIS and Ivanti under fire, patch now and hunt the probes",
@@ -2072,47 +2146,5 @@
     ],
     "signOff": "Patch the perimeter, lock SSH, then grab that coffee.",
     "generatedAt": "2026-11-09T23:00:32.450Z"
-  },
-  {
-    "slug": "2026-11-08",
-    "date": "2026-11-08",
-    "title": "Third parties, weak MFA, and leaked secrets",
-    "intro": "Supply chain and auth missteps are doing real damage. Patch edge gear, lock down third-party hooks, and keep users off the free gift card bait.",
-    "items": [
-      {
-        "heading": "Compromised service provider fuels $133M transfers at Arkéa",
-        "body": "Attackers rode a breached service provider to push about $133 million in fraudulent transfers at Crédit Mutuel Arkéa before systems were halted. If your environment allows third-party integrations to initiate money movement, your controls are only as strong as their security. Audit and limit third-party permissions, enforce dual approvals and transaction caps, and alert on unusual transfer patterns or off hours activity.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "service-provider-breach-drives-133m-fraud-at-cr-dit-mutuel-a-2026-11-07"
-      },
-      {
-        "heading": "Fake gift card giveaways harvest data and trigger charges",
-        "body": "CTM360 reports large campaigns impersonating brands and celebrities that harvest personal data and steer victims into paid subscriptions without delivering rewards. Expect more users to click and more help desk noise. Block known domains, tighten link filtering, add clear banners on external mail, and remind users that no real gift card needs a verification page.",
-        "url": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "fake-gift-card-giveaways-steal-data-and-money-via-bogus-veri-2026-11-07"
-      },
-      {
-        "heading": "SonicOS bug weakens VPN MFA, patch immediately",
-        "body": "SonicWall fixed an actively exploited flaw that lets attackers bypass SAML checks and MFA on VPNs by using other login method credentials. Update SonicOS now, then review authentication settings and logs for odd sessions and lock down fallback auth paths. If you use SAML, validate policies and disable unneeded methods.",
-        "url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "sonicwall-fixes-exploited-sonicos-bug-that-weakens-vpn-mfa-2026-11-07"
-      },
-      {
-        "heading": "Claude Code saves secrets, 1,122 leaks via repo files",
-        "body": "The 'Don't Ask Again' feature can store approved commands with plaintext passwords and API keys in project settings files that often get committed, with 1,122 leaks identified. Audit your repos for these files, remove sensitive entries, and rotate exposed credentials. Add secrets scanning and pre-commit checks, and avoid committing tool settings that carry secrets.",
-        "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "claude-code-don-t-ask-again-saved-secrets-to-repos-1-122-lea-2026-11-07"
-      }
-    ],
-    "signOff": "Ship the patches, send the warning, and get on with your morning.",
-    "generatedAt": "2026-11-08T18:23:16.778Z"
   }
 ]
