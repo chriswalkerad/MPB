@@ -1,5 +1,113 @@
 [
   {
+    "slug": "citrix-fixes-six-critical-netscaler-flaws-including-rce-2026-12-11",
+    "title": "Citrix fixes six critical NetScaler flaws including RCE",
+    "originalTitle": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "summary": "Patch NetScaler ADC, Gateway and Console quickly, multiple critical flaws could allow remote code execution and bypass authentication on customer managed appliances.",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T07:06:30.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
+    "slug": "microsoft-ships-oob-fix-for-new-iis-rce-attackers-active-2026-12-11",
+    "title": "Microsoft ships OOB fix for new IIS RCE, attackers active",
+    "originalTitle": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "summary": "Install the out-of-band Windows update for CVE-2026-105519 now, active exploits achieve IIS remote code execution on applications using ASP.NET Forms Authentication.",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T05:03:54.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
+    "slug": "ransomware-gang-breached-238-fortigate-firewalls-worldwide-2026-12-10",
+    "title": "Ransomware gang breached 238 FortiGate firewalls worldwide",
+    "originalTitle": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "summary": "Audit FortiGate appliances for unknown users and harvested credentials, an exposed staging server shows widespread compromises used to pivot into networks for ransomware.",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-10T23:15:51.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
+    "slug": "pan-os-saml-bug-exploited-to-disrupt-firewalls-update-fast-2026-12-10",
+    "title": "PAN-OS SAML bug exploited to disrupt firewalls, update fast",
+    "originalTitle": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "summary": "Upgrade PAN-OS or disable affected SAML configurations, CVE-2026-0342 is being exploited to break authentication and disrupt firewalls.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T22:37:40.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
+    "slug": "widely-used-python-orjson-library-has-unpatched-rce-flaws-2026-12-10",
+    "title": "Widely used Python orjson library has unpatched RCE flaws",
+    "originalTitle": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+    "summary": "Restrict untrusted JSON inputs or pin to safer alternatives, orjson bugs allow code execution and data tampering with no fixed release yet.",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T17:43:18.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
+    "slug": "fortimanager-and-fortianalyzer-auth-bypass-exploited-patch-n-2026-12-10",
+    "title": "FortiManager and FortiAnalyzer auth bypass exploited, patch now",
+    "originalTitle": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "summary": "Update to the fixed Fortinet versions or pull admin interfaces off the internet, CVE-2026-147577 lets unauthenticated attackers take over centralized management.",
+    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T17:14:11.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
+  },
+  {
     "slug": "nemesiis-flaw-is-under-attack-stolen-iis-keys-persist-after-2026-12-10",
     "title": "NemesIIS flaw is under attack, stolen IIS keys persist after patch",
     "originalTitle": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
@@ -21,6 +129,49 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-10T12:24:19.000Z",
     "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "nemesiis-asp-net-flaw-under-mass-exploit-patch-now-2026-12-10",
+    "title": "NemesIIS ASP.NET flaw under mass exploit, patch now",
+    "originalTitle": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+    "summary": "Patch all IIS servers and ASP.NET apps immediately, the NemesIIS bug enables unauthenticated remote code execution and is being widely abused against over 2,200 hosts.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+      },
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33600"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      },
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33602"
+      },
+      {
+        "name": "CISA Advisories",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "fetchedAt": "2026-12-11T09:11:24.998Z"
   },
   {
     "slug": "microsoft-fixes-printing-bugs-from-november-security-updates-2026-12-10",
@@ -1860,117 +2011,5 @@
     "category": "threats",
     "publishedAt": "2026-11-27T09:29:30.000Z",
     "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "microsoft-ships-emergency-hotpatch-to-fix-windows-server-202-2026-11-27",
-    "title": "Microsoft ships emergency hotpatch to fix Windows Server 2025 crashes",
-    "originalTitle": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-    "summary": "Apply the new hotpatch or roll back the faulty update after testing, Microsoft issued an out-of-band fix for Server 2025 systems crashing after November’s hotpatch.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-27T09:08:16.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "critical-nfs-bug-lets-remote-users-get-root-on-linux-servers-2026-11-27",
-    "title": "Critical NFS bug lets remote users get root on Linux servers",
-    "originalTitle": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-    "summary": "Admins running NFS on Linux should patch or restrict NFS to trusted networks immediately, a 12-year-old bug CVE-2026-99362 allows remote attackers to gain root.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-27T08:06:58.000Z",
-    "fetchedAt": "2026-11-27T08:19:58.141Z"
-  },
-  {
-    "slug": "hex-pm-warns-of-possible-breach-after-server-command-executi-2026-11-27",
-    "title": "Hex.pm warns of possible breach after server command execution flaw",
-    "originalTitle": "Hex Package Manager Warns of Potential Data Breach",
-    "summary": "Treat Elixir dependencies as potentially at risk, a flaw let attackers run commands on hex.pm servers, with read access unlogged and tampering still under review.",
-    "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-27T07:44:49.000Z",
-    "fetchedAt": "2026-11-27T08:19:58.141Z"
-  },
-  {
-    "slug": "sap-probes-github-breach-after-stolen-tokens-used-to-copy-co-2026-11-27",
-    "title": "SAP probes GitHub breach after stolen tokens used to copy code",
-    "originalTitle": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-    "summary": "Expect advisories and update watchlists, attackers used stolen SAP employee tokens to copy and alter source code on GitHub, monitor for downstream fixes and potential malicious commits.",
-    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-27T07:36:14.000Z",
-    "fetchedAt": "2026-11-27T08:19:58.141Z"
-  },
-  {
-    "slug": "switzerland-says-ai-assisted-attacks-breached-critical-infra-2026-11-27",
-    "title": "Switzerland says AI-assisted attacks breached critical infrastructure",
-    "originalTitle": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-    "summary": "Prepare for AI-augmented intrusion tradecraft, Swiss authorities confirmed multiple attacks using AI agents, including two successful breaches of critical infrastructure with limited disruption.",
-    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-27T06:04:20.000Z",
-    "fetchedAt": "2026-11-27T08:19:58.141Z"
-  },
-  {
-    "slug": "unpatched-cacti-zero-day-allows-rce-via-guest-access-2026-11-27",
-    "title": "Unpatched Cacti zero-day allows RCE via guest access",
-    "originalTitle": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-    "summary": "If you expose Cacti, disable guest access, restrict to VPN, monitor for compromise, a new zero-day enables remote code execution in four HTTP requests.",
-    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-27T05:48:20.000Z",
-    "fetchedAt": "2026-11-27T08:19:58.141Z"
-  },
-  {
-    "slug": "fake-paid-interviews-steal-google-and-okta-logins-2026-11-26",
-    "title": "Fake paid interviews steal Google and Okta logins",
-    "originalTitle": "Fake paid expert interviews impersonate brands to steal Google logins",
-    "summary": "Train users to distrust paid interview invites, attackers impersonate major brands to steal Google Workspace and Okta credentials via webinar lures, so enforce phishing-resistant MFA and monitor OAuth app grants.",
-    "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T17:15:27.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
-  },
-  {
-    "slug": "remus-malware-steals-gmail-via-fake-google-sheets-extension-2026-11-26",
-    "title": "Remus malware steals Gmail via fake Google Sheets extension",
-    "originalTitle": "Remus malware steals Gmail messages via fake Google Sheets extension",
-    "summary": "Block unapproved Chrome extensions and audit email access, Remus infostealer uses a malicious Google Sheets extension to exfiltrate Gmail messages and evade detection.",
-    "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-26T15:23:28.000Z",
-    "fetchedAt": "2026-11-26T21:27:13.686Z"
   }
 ]
