@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-12",
+    "date": "2026-12-12",
+    "title": "Patch Parade: F5, Citrix, Vite, and More Under Fire",
+    "intro": "Busy patch day with multiple active exploits and one big supply chain bruise. Law enforcement bagged a ransomware crew, but affiliates are not going anywhere.",
+    "items": [
+      {
+        "heading": "F5 zero-days exploited in the wild",
+        "body": "F5 says attackers are exploiting fresh flaws in BIG-IP APM plus AI Guardrails and AI Red Team. If you manage these, patch immediately, lock down management access, and check for signs of compromise. MSPs with customer appliances should prioritize maintenance windows now.",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "f5-big-ip-apm-and-ai-tools-hit-by-zero-days-patch-now-2026-12-11"
+      },
+      {
+        "heading": "Citrix NetScaler criticals, including RCE",
+        "body": "Citrix pushed fixes for six serious bugs in NetScaler ADC, Gateway and Console that include remote code execution and auth bypass on customer managed appliances. This is high blast radius for remote access and load balancers. Patch fast, restrict admin interfaces, and review configs for exposure.",
+        "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "citrix-fixes-six-critical-netscaler-flaws-including-rce-2026-12-11"
+      },
+      {
+        "heading": "Vite bug lands in CISA KEV, active exploitation",
+        "body": "CVE-2026-140097 in Vite is being exploited to seed Havoc C2 through poisoned frontend projects. If you ship anything with Vite, update to the fixed release and audit your pipelines and templates for tampering. Treat any recently pulled starter kits or example repos as suspect.",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "source": "CISA Advisories",
+        "category": "vulnerabilities",
+        "storySlug": "vite-flaw-added-to-cisa-kev-exploitation-underway-update-now-2026-12-11"
+      },
+      {
+        "heading": "Palo Alto PAN-OS SAML flaw under probing",
+        "body": "Attackers are poking at a newly fixed SAML SSO issue in PAN-OS, and DoS attempts are in the mix. Upgrade to the patched PAN-OS for CVE-2026-0342, harden SAML settings, and watch your logs for spikes or failed auth storms. If you expose management, put it behind VPN or ACLs.",
+        "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "palo-alto-firewalls-targeted-via-saml-bug-upgrade-pan-os-2026-12-11"
+      },
+      {
+        "heading": "SharePoint 0-day saw early abuse",
+        "body": "Researchers say a SharePoint flaw was actively exploited two months before Microsoft shipped a fix. Get the latest updates applied and hunt for unusual access, new users, or webshell indicators on your SharePoint servers. Assume exposure if you lagged on patching.",
+        "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "patch-sharepoint-0-day-was-exploited-months-before-fix-2026-12-11"
+      },
+      {
+        "heading": "GitHub breach hit 4,300 enterprise repos",
+        "body": "GitHub reports a May supply chain incident exposed names and account details tied to enterprise customers across 4,300 repositories. If you rely on GitHub Enterprise or manage orgs, review access, rotate tokens, and scrub secrets from repos and pipelines. Use fine grained PATs and tighten org policies while you are at it.",
+        "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "github-breach-exposed-enterprise-customer-data-from-4-300-re-2026-12-11"
+      },
+      {
+        "heading": "Chaos ransomware sites seized, arrests made",
+        "body": "Police took down Chaos ransomware infrastructure and arrested four suspects in Ukraine. Good news, but affiliates often rebrand and keep hitting SMBs. Keep backups isolated, tighten RDP and VPN, and rehearse your ransomware playbook.",
+        "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "police-seize-chaos-ransomware-sites-arrest-four-suspects-2026-12-11"
+      },
+      {
+        "heading": "New Entra resource policies in preview",
+        "body": "Microsoft Entra now offers resource policies to block risky identity changes and accidental deletions before they land. This is useful guardrails for MSPs wrangling multi tenant identity. Test it in a lab, then roll into production with clear change controls.",
+        "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "new-entra-policy-blocks-risky-identity-changes-before-they-h-2026-12-11"
+      }
+    ],
+    "signOff": "Ship the patches, check the logs, and grab that first coffee.",
+    "generatedAt": "2026-12-12T06:35:08.148Z"
+  },
+  {
     "slug": "2026-12-11",
     "date": "2026-12-11",
     "title": "Edge appliances under fire, patch now and check logs",
@@ -2072,79 +2146,5 @@
     ],
     "signOff": "Patch first, coffee second.",
     "generatedAt": "2026-11-10T20:29:29.239Z"
-  },
-  {
-    "slug": "2026-11-09",
-    "date": "2026-11-09",
-    "title": "Exploited SSH and VPN bugs, Plex hits, AI abuse, weak crypto",
-    "intro": "Active exploits are landing on SSH, SonicWall, and QNAP. Also on the board: AI used as a break-in tool, deepfake fraud, and a reminder to retire weak crypto.",
-    "items": [
-      {
-        "heading": "OpenSSH “SSHole” exploited, patch and kill passwords",
-        "body": "Attackers are abusing an auth bypass nicknamed SSHole to run commands, steal creds, and persist on Linux hosts. Patch OpenSSH everywhere and disable password logins where you can. Restrict SSH to keys and trusted sources, and review logs and recent account or service changes.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-sshole-openssh-flaw-to-breach-linux-systems/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "openssh-sshole-bug-is-being-exploited-patch-now-2026-11-09"
-      },
-      {
-        "heading": "SonicWall SSL-VPN SAML MFA bypass, fix fast",
-        "body": "An exploited SonicOS bug lets attackers with valid credentials bypass SAML-enforced MFA on SSL-VPN portals. There is no workaround, so install the patches now. If you cannot patch immediately, limit portal exposure and monitor authentication logs closely.",
-        "url": "https://www.helpnetsecurity.com/2026/11/09/exploited-sonicwall-ssl-vpn-flaw-lets-attackers-bypass-saml-enforced-mfa-cve-2026-19868/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "sonicwall-ssl-vpn-flaw-lets-attackers-bypass-saml-mfa-fix-fa-2026-11-09"
-      },
-      {
-        "heading": "Plex2Shell hits QNAP NAS, update or disable Plex",
-        "body": "A four-bug chain is being used to gain code execution on QNAP devices exposed to the internet via Plex Media Server. Update Plex on QNAP immediately or disable it until patched. Pull NAS services off the public internet and check for suspicious processes or new accounts.",
-        "url": "https://www.securityweek.com/plex2shell-exploited-against-qnap-nas-users/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "qnap-nas-hit-by-plex2shell-exploits-update-plex-media-server-2026-11-09"
-      },
-      {
-        "heading": "AI assistant plug-in used to breach host",
-        "body": "Attackers leveraged a customer assistant interface to access accounts and exfiltrate data at a hosting provider. Treat AI assistant integrations like third party apps: audit scopes, restrict actions, log everything, and disable what you do not need. Put them behind SSO and least privilege and test them like any API.",
-        "url": "https://therecord.media/cyberattack-germany-ai-mittwald",
-        "source": "The Record",
-        "category": "ai-security",
-        "storySlug": "ai-assistant-plug-in-abused-to-breach-german-web-host-2026-11-09"
-      },
-      {
-        "heading": "Retire RSA-1024 and SHA-1 keys",
-        "body": "AI assisted techniques are lowering the cost to forge signatures on weak crypto. Inventory systems and devices for 1024-bit RSA and SHA-1 and move to RSA-2048 or ECDSA. Rotate keys and certificates and update trust stores so legacy algorithms are fully out of your environment.",
-        "url": "https://www.securityweek.com/google-deepminds-ai-agents-make-1024-bit-rsa-keys-cheaper-to-attack/",
-        "source": "SecurityWeek",
-        "category": "ai-security",
-        "storySlug": "ai-advances-make-rsa-1024-cheaper-to-break-retire-weak-keys-2026-11-09"
-      },
-      {
-        "heading": "Deepfake CEO wire fraud: $129M lesson",
-        "body": "Attackers used deepfake executives and bogus attorneys to pressure employees into wiring large transfers. Reinforce out-of-band verification, separation of duties, and spending limits. Train staff to slow down on urgent payment requests and call back known numbers before sending money.",
-        "url": "https://www.helpnetsecurity.com/2026/11/09/deepfake-ceo-fraud-129-million-indictment/",
-        "source": "Help Net Security",
-        "category": "threats",
-        "storySlug": "deepfake-ceos-steal-129-million-tighten-payment-verification-2026-11-09"
-      },
-      {
-        "heading": "Attackers target refrigeration controllers",
-        "body": "Warnings highlight attackers probing controllers used by supermarkets and cold storage. Remove internet exposure, update firmware, enforce strong credentials, and watch for setpoint changes or odd traffic. Keep these devices isolated from IT networks.",
-        "url": "https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "attackers-target-refrigeration-controllers-patch-and-lock-do-2026-11-09"
-      },
-      {
-        "heading": "PyPI adds Security tab for attestations",
-        "body": "PyPI now shows release attestations to help verify package provenance. Point dev teams to the new Security tab and adopt attestations in build and release pipelines to spot tampering and cut supply chain risk. Bake these checks into dependency management so bad releases never ship.",
-        "url": "https://www.helpnetsecurity.com/2026/11/09/pypi-security-tab-release-attestations/",
-        "source": "Help Net Security",
-        "category": "defense",
-        "storySlug": "pypi-adds-security-tab-to-show-release-attestations-2026-11-09"
-      }
-    ],
-    "signOff": "Patch the perimeter, lock SSH, then grab that coffee.",
-    "generatedAt": "2026-11-09T23:00:32.450Z"
   }
 ]
