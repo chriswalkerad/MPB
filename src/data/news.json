@@ -1,5 +1,126 @@
 [
   {
+    "slug": "police-seize-chaos-ransomware-sites-arrest-four-suspects-2026-12-11",
+    "title": "Police seize Chaos ransomware sites, arrest four suspects",
+    "originalTitle": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "summary": "Authorities seized Chaos ransomware infrastructure and arrested four in Ukraine, stay vigilant as affiliates may rebrand and continue targeting SMBs.",
+    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-11T17:09:20.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "github-breach-exposed-enterprise-customer-data-from-4-300-re-2026-12-11",
+    "title": "GitHub breach exposed enterprise customer data from 4,300 repos",
+    "originalTitle": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "summary": "Review your GitHub org access, rotate tokens and scrub secrets from repos, GitHub says names and account details were stolen in a May supply chain attack.",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-11T13:32:50.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "vite-flaw-added-to-cisa-kev-exploitation-underway-update-now-2026-12-11",
+    "title": "Vite flaw added to CISA KEV, exploitation underway, update now",
+    "originalTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "summary": "Update Vite to the patched release and audit pipelines, attackers are exploiting CVE-2026-140097 to push Havoc C2 via poisoned frontend projects.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T12:00:00.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "palo-alto-firewalls-targeted-via-saml-bug-upgrade-pan-os-2026-12-11",
+    "title": "Palo Alto firewalls targeted via SAML bug, upgrade PAN-OS",
+    "originalTitle": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "summary": "Apply the patched PAN-OS for CVE-2026-0342, harden SAML SSO and watch for DoS attempts, attackers are probing this newly fixed flaw.",
+    "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T10:42:05.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "f5-big-ip-apm-and-ai-tools-hit-by-zero-days-patch-now-2026-12-11",
+    "title": "F5 BIG-IP APM and AI tools hit by zero-days, patch now",
+    "originalTitle": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "summary": "Update BIG-IP APM, AI Guardrails and AI Red Team immediately, restrict management access and monitor for compromise, F5 says attackers exploited these flaws in the wild.",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T09:34:17.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "new-entra-policy-blocks-risky-identity-changes-before-they-h-2026-12-11",
+    "title": "New Entra policy blocks risky identity changes before they happen",
+    "originalTitle": "Microsoft Entra gives admins a way to block unwanted identity changes",
+    "summary": "Enable Microsoft Entra resource policies to prevent accidental deletions and enforce guardrails on identity configuration changes, the feature is in preview.",
+    "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-11T09:32:40.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
+    "slug": "patch-sharepoint-0-day-was-exploited-months-before-fix-2026-12-11",
+    "title": "Patch SharePoint, 0-day was exploited months before fix",
+    "originalTitle": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "summary": "Install SharePoint updates and hunt for intrusion signs, researchers say the flaw was actively abused two months pre-patch.",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-11T09:19:37.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
+  },
+  {
     "slug": "citrix-fixes-six-critical-netscaler-flaws-including-rce-2026-12-11",
     "title": "Citrix fixes six critical NetScaler flaws including RCE",
     "originalTitle": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
@@ -129,6 +250,37 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-10T12:24:19.000Z",
     "fetchedAt": "2026-12-10T14:23:35.574Z"
+  },
+  {
+    "slug": "patch-iis-fast-nemesiis-iis2bleed-and-cve-2026-105519-2026-12-10",
+    "title": "Patch IIS fast: NemesIIS, IIS2Bleed and CVE-2026-105519",
+    "originalTitle": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "summary": "Apply the latest ASP.NET/IIS updates, rotate ASP.NET machine keys, and install Microsoft’s out-of-band fix for CVE-2026-105519, attackers are actively exploiting.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "SANS ISC",
+        "url": "https://isc.sans.edu/diary/rss/33616"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+      },
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "fetchedAt": "2026-12-12T05:49:21.707Z"
   },
   {
     "slug": "nemesiis-asp-net-flaw-under-mass-exploit-patch-now-2026-12-10",
@@ -1908,108 +2060,5 @@
     "category": "threats",
     "publishedAt": "2026-11-28T08:08:11.000Z",
     "fetchedAt": "2026-11-28T19:57:33.733Z"
-  },
-  {
-    "slug": "unpatched-cacti-zero-day-with-public-exploit-allows-rce-2026-11-27",
-    "title": "Unpatched Cacti zero-day with public exploit allows RCE",
-    "originalTitle": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-    "summary": "If you run Cacti, restrict access and monitor now, a public proof-of-concept enables unauthenticated remote code execution while a patch is pending.",
-    "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-27T17:06:13.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "sap-confirms-cyber-incident-amid-reports-of-source-code-acce-2026-11-27",
-    "title": "SAP confirms cyber incident amid reports of source code access",
-    "originalTitle": "Software giant SAP confirms cyber incident amid reports of source code breach",
-    "summary": "Tell SAP stakeholders to monitor advisories and tighten change controls, a breach of development infrastructure could lead to supply chain risk or malicious updates.",
-    "url": "https://therecord.media/sap-germany-cyberattack-github",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-27T13:15:00.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "cisa-adds-actively-exploited-geoserver-and-drupal-bugs-to-ke-2026-11-27",
-    "title": "CISA adds actively exploited GeoServer and Drupal bugs to KEV",
-    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "summary": "Prioritize patching GeoServer and Drupal instances, CISA says these flaws are under active exploitation, so treat them as emergency change tickets for internet-exposed systems.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-27T12:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "malicious-microsoft-store-app-delivered-vinci-rat-via-signed-2026-11-27",
-    "title": "Malicious Microsoft Store app delivered Vinci RAT via signed installer",
-    "originalTitle": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "summary": "Block unsolicited Store app installs and hunt for Vinci RAT, attackers used a Microsoft-signed “Snipping-Tool.exe” to gain remote control on victims’ systems.",
-    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-27T11:49:34.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "wsus-is-being-removed-from-windows-server-2028-plan-your-mov-2026-11-27",
-    "title": "WSUS is being removed from Windows Server 2028, plan your move",
-    "originalTitle": "Microsoft removes WSUS server role in Windows Server 2028",
-    "summary": "Inventory your WSUS dependencies and start migration plans to Windows Update for Business, Intune, or third-party patching before Windows Server 2028 lands without WSUS.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-11-27T11:18:36.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "china-and-north-korea-adopt-artex-ai-pentesting-framework-2026-11-27",
-    "title": "China and North Korea adopt ARTEX AI pentesting framework",
-    "originalTitle": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
-    "summary": "Expect faster, automated intrusion chains, tune detections for rapid multi-step exploitation and harden exposed services as state actors operationalize AI-driven tooling.",
-    "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-27T11:06:57.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
-  },
-  {
-    "slug": "official-q-dir-and-desktopok-installers-trojanized-deliverin-2026-11-27",
-    "title": "Official Q-Dir and DesktopOK installers trojanized, delivering RATs",
-    "originalTitle": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-    "summary": "Stop using recent SoftwareOK downloads, reimage or thoroughly cleanse machines that ran them, and rotate credentials, the site’s installers were tampered to push remote access malware.",
-    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-27T09:29:30.000Z",
-    "fetchedAt": "2026-11-27T21:11:33.939Z"
   }
 ]
