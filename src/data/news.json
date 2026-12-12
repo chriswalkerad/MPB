@@ -1,5 +1,47 @@
 [
   {
+    "slug": "ledger-warns-of-signing-flaw-update-apps-and-move-funds-2026-12-12",
+    "title": "Ledger warns of signing flaw, update apps and move funds",
+    "originalTitle": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "summary": "If clients use Ledger with Taproot or affected apps, install updates immediately then move funds to new accounts, as a signing flaw could expose private keys after enough transactions.",
+    "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-12T11:48:35.000Z",
+    "fetchedAt": "2026-12-12T22:00:39.059Z"
+  },
+  {
+    "slug": "hcp-terraform-breach-hits-customers-service-still-offline-2026-12-12",
+    "title": "HCP Terraform breach hits customers, service still offline",
+    "originalTitle": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "summary": "If you use HCP Terraform, rotate API tokens, audit state and pipeline access, and watch incident updates, as HashiCorp confirms a customer-impacting breach and ongoing outage.",
+    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-12T10:53:27.000Z",
+    "fetchedAt": "2026-12-12T22:00:39.059Z"
+  },
+  {
+    "slug": "nemesiis-attackers-use-ai-to-find-asp-net-secrets-2026-12-12",
+    "title": "NemesIIS attackers use AI to find ASP.NET secrets",
+    "originalTitle": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "summary": "If you patched NemesIIS, rotate ASP.NET machine keys and database credentials, check servers for leaked secrets, and review logs, as attackers used ARTEX AI to harvest persistence.",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-12T10:10:06.000Z",
+    "fetchedAt": "2026-12-12T22:00:39.059Z"
+  },
+  {
     "slug": "police-seize-chaos-ransomware-sites-arrest-four-suspects-2026-12-11",
     "title": "Police seize Chaos ransomware sites, arrest four suspects",
     "originalTitle": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
@@ -2018,47 +2060,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-11-29T09:21:14.000Z",
     "fetchedAt": "2026-11-29T20:27:18.233Z"
-  },
-  {
-    "slug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28",
-    "title": "College Board breach triggers account takeovers and password resets",
-    "originalTitle": "College Board confirms data breach after unauthorized password changes",
-    "summary": "Tell affected students to reset passwords and enable MFA, College Board confirmed attackers accessed registration and financial aid systems and changed some account passwords during Thanksgiving.",
-    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-28T17:45:59.000Z",
-    "fetchedAt": "2026-11-28T19:57:33.733Z"
-  },
-  {
-    "slug": "q-dir-and-desktopok-installers-hijacked-to-drop-python-rat-2026-11-28",
-    "title": "Q-Dir and DesktopOK installers hijacked to drop Python RAT",
-    "originalTitle": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-    "summary": "Pull and reimage any recent Q-Dir or DesktopOK installs, official sites served trojanized packages that drop a Python-based RAT, so hunt for suspicious processes and outbound beacons.",
-    "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-28T15:32:49.000Z",
-    "fetchedAt": "2026-11-28T19:57:33.733Z"
-  },
-  {
-    "slug": "pcloud-pass-attacked-email-exposure-and-rogue-logins-reporte-2026-11-28",
-    "title": "pCloud Pass attacked, email exposure and rogue logins reported",
-    "originalTitle": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "summary": "Warn users and monitor for alerts, pCloud says attackers accessed some emails and attempted logins on its password manager, so rotate master passwords and enforce 2FA immediately.",
-    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-28T08:08:11.000Z",
-    "fetchedAt": "2026-11-28T19:57:33.733Z"
   }
 ]
