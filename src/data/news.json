@@ -2018,47 +2018,5 @@
     "category": "threats",
     "publishedAt": "2026-11-29T15:16:42.000Z",
     "fetchedAt": "2026-11-29T20:27:18.233Z"
-  },
-  {
-    "slug": "sans-holiday-hack-2026-is-live-free-hands-on-blue-team-train-2026-11-29",
-    "title": "SANS Holiday Hack 2026 is live, free hands-on blue team training",
-    "originalTitle": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
-    "summary": "Sign your team up for the free SANS Holiday Hack Challenge to practice incident response, cloud and network skills, a solid December training option for junior analysts.",
-    "url": "https://isc.sans.edu/diary/rss/33544",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-29T09:24:12.000Z",
-    "fetchedAt": "2026-11-29T20:27:18.233Z"
-  },
-  {
-    "slug": "yara-x-updated-1-24-and-1-25-deliver-fixes-and-improvements-2026-11-29",
-    "title": "YARA-X updated, 1.24 and 1.25 deliver fixes and improvements",
-    "originalTitle": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
-    "summary": "Upgrade YARA-X in your detection pipelines, the latest releases bring eight improvements and fifteen bug fixes to enhance rule performance and stability for malware scanning.",
-    "url": "https://isc.sans.edu/diary/rss/33542",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-29T09:23:32.000Z",
-    "fetchedAt": "2026-11-29T20:27:18.233Z"
-  },
-  {
-    "slug": "update-wireshark-now-39-security-fixes-in-4-6-10-2026-11-29",
-    "title": "Update Wireshark now: 39 security fixes in 4.6.10",
-    "originalTitle": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
-    "summary": "Update all Wireshark installs to 4.6.10 immediately, it fixes 39 security issues and 14 bugs that could impact stability and safety during packet analysis.",
-    "url": "https://isc.sans.edu/diary/rss/33540",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-29T09:21:14.000Z",
-    "fetchedAt": "2026-11-29T20:27:18.233Z"
   }
 ]
