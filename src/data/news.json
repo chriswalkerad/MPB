@@ -1,5 +1,75 @@
 [
   {
+    "slug": "aisoc-open-source-ai-soc-to-auto-triage-alerts-2026-12-14",
+    "title": "AiSOC: open-source AI SOC to auto-triage alerts",
+    "originalTitle": "AiSOC: Open-source AI security operations center",
+    "summary": "If you pilot this open-source AI SOC, keep humans in the loop, constrain data access, and audit every agent action as it groups alerts and drafts investigations.",
+    "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-14T07:00:23.000Z",
+    "fetchedAt": "2026-12-14T07:47:45.682Z"
+  },
+  {
+    "slug": "phish-kit-hides-credential-trap-in-html-attachments-2026-12-14",
+    "title": "Phish kit hides credential trap in HTML attachments",
+    "originalTitle": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+    "summary": "Block or detonate .html attachments and strip active content, attackers are hiding multi-stage credential traps in HTML that look harmless in email.",
+    "url": "https://isc.sans.edu/diary/rss/33622",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-14T06:30:32.000Z",
+    "fetchedAt": "2026-12-14T07:47:45.682Z"
+  },
+  {
+    "slug": "healthcare-ransom-median-hits-1-5m-stolen-creds-lead-attacks-2026-12-14",
+    "title": "Healthcare ransom median hits $1.5M, stolen creds lead attacks",
+    "originalTitle": "Healthcare’s median ransom payment hits $1.5 million",
+    "summary": "If you support healthcare, clamp down on identity risk now, enforce phishing-resistant MFA, monitor for credential abuse, and rehearse ransomware response playbooks as median ransoms reach $1.5M.",
+    "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-14T05:00:12.000Z",
+    "fetchedAt": "2026-12-14T07:47:45.682Z"
+  },
+  {
+    "slug": "cloudflare-pulls-1-1-1-1-dns-in-belgium-on-january-2-2026-12-13",
+    "title": "Cloudflare pulls 1.1.1.1 DNS in Belgium on January 2",
+    "originalTitle": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "summary": "Audit resolver configs and migrate Belgian clients off 1.1.1.1 before January 2, then validate content filtering and logging continue to work with the new DNS provider.",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "industry",
+    "publishedAt": "2026-12-13T15:26:13.000Z",
+    "fetchedAt": "2026-12-14T07:47:45.682Z"
+  },
+  {
+    "slug": "use-deception-to-catch-ai-orchestrated-intrusions-early-2026-12-13",
+    "title": "Use deception to catch AI-orchestrated intrusions early",
+    "originalTitle": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+    "summary": "Deploy instrumented decoys and honey services to watch AI-led recon and exploitation, then turn those observations into detections and blocks before attackers reach production.",
+    "url": "https://isc.sans.edu/diary/rss/33618",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-13T15:02:32.000Z",
+    "fetchedAt": "2026-12-14T07:47:45.682Z"
+  },
+  {
     "slug": "ledger-warns-of-signing-flaw-update-apps-and-move-funds-2026-12-12",
     "title": "Ledger warns of signing flaw, update apps and move funds",
     "originalTitle": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -1962,61 +2032,5 @@
     "category": "threats",
     "publishedAt": "2026-11-30T08:53:56.000Z",
     "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "critical-erlang-otp-tls-bug-lets-attackers-impersonate-serve-2026-11-30",
-    "title": "Critical Erlang/OTP TLS bug lets attackers impersonate servers",
-    "originalTitle": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-    "summary": "Patch Erlang/OTP now, CVE-2026-124286 lets attackers impersonate servers and intercept TLS traffic in Erlang/Elixir TLS clients, update to the latest OTP releases or your distro’s fixes.",
-    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-30T05:46:07.000Z",
-    "fetchedAt": "2026-11-30T08:08:31.263Z"
-  },
-  {
-    "slug": "new-open-source-tools-to-test-firewalls-and-boost-defense-2026-11-30",
-    "title": "New open-source tools to test firewalls and boost defense",
-    "originalTitle": "Hottest cybersecurity open-source tools of the month: November 2026",
-    "summary": "Leverage November’s standout open-source tools, including fireperf to stress test firewalls and routers, to strengthen network testing, detection workflows, and automation without new licenses.",
-    "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-11-30T05:00:04.000Z",
-    "fetchedAt": "2026-11-30T08:08:31.263Z"
-  },
-  {
-    "slug": "backdoored-php-obfuscator-injects-a-backdoor-into-your-code-2026-11-29",
-    "title": "Backdoored PHP obfuscator injects a backdoor into your code",
-    "originalTitle": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-    "summary": "Avoid obfuscator.tools entirely, SANS ISC reports it adds a backdoor to obfuscated PHP code, audit and replace any affected files, rotate credentials, and monitor web servers for indicators.",
-    "url": "https://isc.sans.edu/diary/rss/33556",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-29T21:02:10.000Z",
-    "fetchedAt": "2026-11-30T08:08:31.263Z"
-  },
-  {
-    "slug": "new-balance-japan-breach-exposes-3-7-million-customer-record-2026-11-29",
-    "title": "New Balance Japan breach exposes 3.7 million customer records",
-    "originalTitle": "New Balance Japan suffers breach exposing 3.7 million customer records",
-    "summary": "Alert users with New Balance Japan accounts to reset passwords and enable MFA, expect phishing and credential stuffing after customer records were exposed via a third party.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-29T15:16:42.000Z",
-    "fetchedAt": "2026-11-29T20:27:18.233Z"
   }
 ]
