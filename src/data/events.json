@@ -22911,5 +22911,221 @@
     "url": "https://cybersecuritysummit.com/summits/",
     "source": "Cybersecurity Summit",
     "description": "Prove your controls work with validation, BAS, and continuous testing. Less guessing, more evidence for auditors and attackers alike."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Nashville 2027",
+    "slug": "the-official-cybersecurity-summit-nashville-2027",
+    "date": "2027-05-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Nashville",
+    "state": "TN",
+    "region": "southeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One day in-person summit by the Official Cybersecurity Summit in Nashville, connecting senior security leaders with leading cyber solution providers. Plan for a full day, 8am to 6pm."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Raleigh 2027",
+    "slug": "the-official-cybersecurity-summit-raleigh-2027",
+    "date": "2027-07-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Raleigh",
+    "state": "NC",
+    "region": "southeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit brings its one-day program to Raleigh, connecting security leaders with top solution providers. Full day agenda, 8am to 6pm."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Chicago 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-chicago-2027-fall",
+    "date": "2027-09-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Chicago",
+    "state": "IL",
+    "region": "midwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One day in-person summit in Chicago that connects senior security leaders with leading cyber solution providers. Expect a focused day of sessions and networking."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Philadelphia 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-philadelphia-2027-fall",
+    "date": "2027-09-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Philadelphia",
+    "state": "PA",
+    "region": "northeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit returns to Philadelphia for a one-day in-person program connecting security leaders and solution providers. All-day agenda, no fluff."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Atlanta 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-atlanta-2027-fall",
+    "date": "2027-09-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Atlanta",
+    "state": "GA",
+    "region": "southeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A full-day in-person summit in Atlanta for security leaders to connect with leading cyber solution providers. Bring questions, leave with contacts."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Columbus 2027",
+    "slug": "the-official-cybersecurity-summit-columbus-2027",
+    "date": "2027-09-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Columbus",
+    "state": "OH",
+    "region": "midwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One-day in-person summit in Columbus that connects senior security leaders with top solution providers. Solid option for regional pros who want signal over noise."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Scottsdale 2027",
+    "slug": "the-official-cybersecurity-summit-scottsdale-2027",
+    "date": "2027-10-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "region": "southwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit heads to Scottsdale for a one-day in-person program connecting security leaders and solution providers. Block your calendar 8am to 6pm."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Seattle/Bellevue 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-seattle-bellevue-2027-fall",
+    "date": "2027-10-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Seattle/Bellevue",
+    "state": "WA",
+    "region": "west-coast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A full-day in-person summit serving the Seattle and Bellevue community, connecting security leaders with leading solution providers. Practical conversations, easy networking."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Dallas 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-dallas-2027-fall",
+    "date": "2027-10-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Dallas",
+    "state": "TX",
+    "region": "southwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit returns to Dallas for a one-day in-person summit connecting security leaders and solution providers. Come for the sessions, stay for the hallway track."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Los Angeles / Long Beach 2027",
+    "slug": "the-official-cybersecurity-summit-los-angeles-long-beach-202-2027",
+    "date": "2027-10-26T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Los Angeles / Long Beach",
+    "state": "CA",
+    "region": "west-coast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One-day in-person summit serving the Los Angeles and Long Beach community, connecting senior security leaders with leading cyber solution providers. Tight agenda, plenty of networking."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Houston 2027",
+    "slug": "the-official-cybersecurity-summit-houston-2027",
+    "date": "2027-11-01T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Houston",
+    "state": "TX",
+    "region": "southwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit brings a full-day in-person program to Houston, connecting security leaders with top solution providers. Useful conversations without the sales pitch."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: New York 2027 (Fall)",
+    "slug": "the-official-cybersecurity-summit-new-york-2027-fall",
+    "date": "2027-11-04T08:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "New York",
+    "state": "NY",
+    "region": "northeast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A one-day in-person summit in New York that connects senior security leaders with leading cyber solution providers. Pack your questions and your walking shoes."
   }
 ]
