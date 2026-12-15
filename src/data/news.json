@@ -1,5 +1,148 @@
 [
   {
+    "slug": "worm-auto-exploits-asp-net-rce-on-iis-servers-2026-12-15",
+    "title": "Worm auto-exploits ASP.NET RCE on IIS servers",
+    "originalTitle": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "summary": "Patch CVE-2026-142748 now, block internet access to vulnerable endpoints, hunt for webshells and anomalous worker processes as automated worming campaigns spread.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      },
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-15T08:55:30.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "microsoft-ships-emergency-fix-for-windows-startup-failures-2026-12-15",
+    "title": "Microsoft ships emergency fix for Windows startup failures",
+    "originalTitle": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "summary": "Deploy the out-of-band hotpatch to systems with December hotpatch updates KB5135659, KB5143587 or KB5143900 to fix boot failures and stabilize fleets.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-15T08:47:51.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "cert-eu-releases-vigilo-ai-agents-that-pentest-your-apps-2026-12-15",
+    "title": "CERT-EU releases Vigilo, AI agents that pentest your apps",
+    "originalTitle": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+    "summary": "Try Vigilo to augment app assessments, it uses AI agents to find and prove bugs in white box or black box modes and outputs actionable reports and fixes.",
+    "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-15T06:30:23.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "wordpress-popup-maker-feed-hijacked-to-inject-malware-2026-12-14",
+    "title": "WordPress Popup Maker feed hijacked to inject malware",
+    "originalTitle": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "summary": "If you run Popup Maker, disable the plugin or block its notification feed and audit site files and admin accounts for injected JavaScript and unexpected changes.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-14T21:56:54.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "mailbird-windows-installer-hijacked-to-deliver-malware-2026-12-14",
+    "title": "Mailbird Windows installer hijacked to deliver malware",
+    "originalTitle": "Official Windows Mailbird installer compromised to push malware",
+    "summary": "Validate Mailbird installers against trusted hashes and EDR alerts, quarantine systems that installed 4.38.2 and reset any credentials used on those endpoints.",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-14T20:59:49.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "m365-flaw-let-phishers-bypass-email-authentication-at-scale-2026-12-14",
+    "title": "M365 flaw let phishers bypass email authentication at scale",
+    "originalTitle": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "summary": "Tighten mail filtering and brand impersonation rules, monitor for SoftSeal-style messages from trusted brands and review secure mail gateways while Microsoft addresses the issue.",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-14T14:04:56.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "windows-server-2016-hits-end-of-support-next-month-2026-12-14",
+    "title": "Windows Server 2016 hits end of support next month",
+    "originalTitle": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "summary": "Plan immediate upgrades or Extended Security Updates, inventory any 2016 instances in client environments and budget for migration before patches stop.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "industry",
+    "publishedAt": "2026-12-14T12:53:26.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
+    "slug": "mitel-issues-hardening-script-as-micollab-flaws-are-exploite-2026-12-14",
+    "title": "Mitel issues hardening script as MiCollab flaws are exploited",
+    "originalTitle": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "summary": "Apply Mitel's revised hardening script immediately, restrict exposure of MiCollab and MiVB SVI from untrusted networks, and prepare to patch as soon as updates land.",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-14T07:48:35.000Z",
+    "fetchedAt": "2026-12-15T10:01:20.147Z"
+  },
+  {
     "slug": "aisoc-open-source-ai-soc-to-auto-triage-alerts-2026-12-14",
     "title": "AiSOC: open-source AI SOC to auto-triage alerts",
     "originalTitle": "AiSOC: Open-source AI security operations center",
@@ -1887,150 +2030,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-01T10:59:57.000Z",
     "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "cisa-flags-hfs-and-typo3-bugs-under-attack-patch-or-isolate-2026-12-01",
-    "title": "CISA flags HFS and TYPO3 bugs under attack, patch or isolate",
-    "originalTitle": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-    "summary": "Find and remediate Rejetto HFS and TYPO3 installs fast, both were added to CISA KEV after active exploitation, signaling real compromise risk and urgent patching needs.",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-01T05:10:24.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "google-authenticator-update-breaks-ios-27-don-t-update-yet-2026-11-30",
-    "title": "Google Authenticator update breaks iOS 27, don’t update yet",
-    "originalTitle": "New Google Authenticator update locks iOS 27 users out of accounts",
-    "summary": "Pause Authenticator updates on iOS 27, ensure users have backup 2FA methods and recovery codes, and prepare support workflows to recover locked accounts.",
-    "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-11-30T23:16:29.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "next-js-react2shell-exploited-mass-credential-theft-2026-11-30",
-    "title": "Next.js React2Shell exploited, mass credential theft",
-    "originalTitle": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-    "summary": "Patch affected Next.js apps immediately, revoke and rotate cloud, CI/CD and AI service credentials, and hunt for automated React2Shell exploitation across logs and endpoints.",
-    "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-30T19:36:32.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "cacti-4http2shell-exploited-to-run-commands-patch-now-2026-11-30",
-    "title": "Cacti '4HTTP2SHELL' exploited to run commands, patch now",
-    "originalTitle": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-    "summary": "Apply the latest Cacti update, disable public access to monitoring servers, and check for command execution artifacts like miners, cron jobs, and suspicious admin accounts.",
-    "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-30T18:38:45.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "wordpress-wp-rocket-flaw-actively-exploited-patch-now-2026-11-30",
-    "title": "WordPress WP Rocket flaw actively exploited, patch now",
-    "originalTitle": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-    "summary": "Update WP Rocket to the latest fixed release, remove any unauthorized admin users or webshells, and audit logs for arbitrary PHP execution on your WordPress site.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-30T16:20:14.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "critical-rabbitmq-oauth2-bug-allows-admin-access-update-asap-2026-11-30",
-    "title": "Critical RabbitMQ OAuth2 bug allows admin access, update ASAP",
-    "originalTitle": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-    "summary": "If RabbitMQ’s management plugin uses OAuth2, upgrade to 4.4.1 or 4.3.8, restrict the management port, and rotate tokens created since disclosure.",
-    "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-11-30T12:23:02.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "cisa-warns-on-ai-offensive-frameworks-offers-countermeasures-2026-11-30",
-    "title": "CISA warns on AI offensive frameworks, offers countermeasures",
-    "originalTitle": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-    "summary": "Limit AI agent permissions and tool access, log and review agent activity, and deploy detections to block ARTEX, Cairn, PentAGI, HexStrike and similar frameworks.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-11-30T12:00:00.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "new-m365-phishing-kit-steals-access-via-device-code-flow-2026-11-30",
-    "title": "New M365 phishing kit steals access via Device Code flow",
-    "originalTitle": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
-    "summary": "Block or harden device code auth with Conditional Access, monitor token issuance, and enforce MFA and sign-in risk policies to stop passwordless hijacks.",
-    "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-11-30T09:52:24.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
-  },
-  {
-    "slug": "easydns-breach-exposed-customer-aws-keys-rotate-immediately-2026-11-30",
-    "title": "easyDNS breach exposed customer AWS keys, rotate immediately",
-    "originalTitle": "easyDNS data breach exposes customer personal info, AWS keys",
-    "summary": "If you stored AWS keys with easyDNS, revoke and rotate them now, audit cloud activity for misuse, and reset easyMail passwords while enforcing MFA.",
-    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-11-30T08:53:56.000Z",
-    "fetchedAt": "2026-12-01T01:53:57.490Z"
   }
 ]
