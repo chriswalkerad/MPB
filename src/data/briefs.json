@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-15",
+    "date": "2026-12-15",
+    "title": "Worms, boot fixes, and phish: triage time",
+    "intro": "Active exploitation on IIS, an emergency Windows boot fix, and a mail auth slip in M365. Plus plugin and installer hijacks, Mitel hardening, Server 2016 deadlines, and a new AI pentest helper.",
+    "items": [
+      {
+        "heading": "IIS worm abusing ASP.NET RCE",
+        "body": "Automated worming campaigns are hitting IIS servers via CVE-2026-142748, dropping webshells and riding compromised worker processes. If you host ASP.NET, patch immediately, cut direct internet exposure where possible, and hunt for odd w3wp activity or unexpected files. Assume creds and content may be touched, so review logs and restore from clean backups if you find signs of compromise.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "worm-auto-exploits-asp-net-rce-on-iis-servers-2026-12-15"
+      },
+      {
+        "heading": "Emergency fix for Windows startup failures",
+        "body": "Microsoft pushed an out-of-band hotpatch to address boot issues tied to December hotpatch updates KB5135659, KB5143587, and KB5143900. Identify systems with those updates and deploy the hotpatch to stabilize endpoints before the morning call surge. Stage, test on a subset, then roll fleet-wide and confirm recovery telemetry.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "microsoft-ships-emergency-fix-for-windows-startup-failures-2026-12-15"
+      },
+      {
+        "heading": "M365 auth bypass fuels brand phishing",
+        "body": "A Microsoft 365 weakness let phishers slip past email authentication at scale, mimicking trusted brands with SoftSeal-style messages. Tighten filtering and brand impersonation rules now, and review secure mail gateway policies while Microsoft works the fix. Monitor user reports and quarantine lookalike domains until you are confident controls are catching these.",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "m365-flaw-let-phishers-bypass-email-authentication-at-scale-2026-12-14"
+      },
+      {
+        "heading": "Mailbird installer hijacked, version 4.38.2",
+        "body": "The Windows installer for Mailbird was tampered with to deliver malware, with version 4.38.2 called out. Validate any Mailbird downloads against known-good hashes and EDR findings, quarantine machines that installed 4.38.2, and reset any credentials used on those endpoints. Consider reimaging if indicators persist.",
+        "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "mailbird-windows-installer-hijacked-to-deliver-malware-2026-12-14"
+      },
+      {
+        "heading": "Mitel hardening amid MiCollab exploitation",
+        "body": "Mitel released a revised hardening script as flaws in MiCollab are being actively exploited. Apply the script right away, keep MiCollab and MiVB SVI off untrusted networks, and prep to patch when updates land. If these services are internet-facing, bring them behind VPN or reverse proxy until fixed.",
+        "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "mitel-issues-hardening-script-as-micollab-flaws-are-exploite-2026-12-14"
+      },
+      {
+        "heading": "Popup Maker feed hijacked, malware injected",
+        "body": "The notification feed for the WordPress Popup Maker plugin was hijacked to push malicious JavaScript. If you use it, disable the plugin or block its feed, then audit site files and admin accounts for unexpected changes. Restore clean versions and rotate credentials before re-enabling anything.",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "wordpress-popup-maker-feed-hijacked-to-inject-malware-2026-12-14"
+      },
+      {
+        "heading": "Windows Server 2016 support ends next month",
+        "body": "Windows Server 2016 loses support next month, which means no more patches. Inventory client environments for 2016 instances, plan upgrades or enroll in Extended Security Updates, and secure budget and timelines now. Do not let critical workloads roll into a patchless January.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+        "source": "BleepingComputer",
+        "category": "industry",
+        "storySlug": "windows-server-2016-hits-end-of-support-next-month-2026-12-14"
+      },
+      {
+        "heading": "CERT-EU’s Vigilo brings AI pentesting",
+        "body": "CERT-EU released Vigilo, a set of AI agents that can probe applications in white box or black box modes and produce actionable reports and fixes. Worth a trial to augment app assessments, especially for overworked teams. Pilot it in staging, compare findings against your SAST/DAST outputs, and tune before including in standard reviews.",
+        "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "cert-eu-releases-vigilo-ai-agents-that-pentest-your-apps-2026-12-15"
+      }
+    ],
+    "signOff": "Patch, reboot, filter, repeat. Coffee optional but recommended.",
+    "generatedAt": "2026-12-15T10:51:44.916Z"
+  },
+  {
     "slug": "2026-12-13",
     "date": "2026-12-13",
     "title": "Rotate keys, lock pipelines, update wallets",
@@ -2032,79 +2106,5 @@
     ],
     "signOff": "Patch first, tickets later.",
     "generatedAt": "2026-11-12T20:52:03.594Z"
-  },
-  {
-    "slug": "2026-11-11",
-    "date": "2026-11-11",
-    "title": "Patch Sprint: Critical fixes, active exploits and AI gotchas",
-    "intro": "Vendors dropped a mountain of patches and a few bugs are already getting worked in the wild. If it has a login page or runs your stack, it probably needs attention today.",
-    "items": [
-      {
-        "heading": "Patch Tuesday: 1,259 fixes and an exploited Outlook bug",
-        "body": "Microsoft shipped fixes across Windows and Office, including an Outlook flaw that can expose NTLMv2 hashes. This is a fast track item for any environment with Outlook in play. Get the updates rolled out, prioritize Outlook endpoints, and keep an eye on auth logs for oddities.",
-        "url": "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "microsoft-patch-tuesday-fixes-1-259-bugs-exploited-outlook-f-2026-11-11"
-      },
-      {
-        "heading": "N-central zero-days, hotfix now",
-        "body": "Zero-day bugs in N-central were publicly disclosed and N-able took hosted environments offline as a precaution. MSP tooling is high value, so assume interest from attackers. Apply the hotfixes immediately and review N-central logs for any signs of access or changes.",
-        "url": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "n-able-ships-hotfixes-for-n-central-zero-day-flaws-2026-11-11"
-      },
-      {
-        "heading": "Citrix and Ivanti critical fixes",
-        "body": "Critical flaws in Citrix and Ivanti products allow remote code execution and certificate tampering that can undermine hosts and trust chains. These are not patch-when-ready issues. Update now, audit certificate stores, and review admin activity for anything unexpected.",
-        "url": "https://www.securityweek.com/citrix-ivanti-patch-critical-and-high-severity-vulnerabilities/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "citrix-and-ivanti-push-critical-fixes-rce-and-tampering-risk-2026-11-11"
-      },
-      {
-        "heading": "Cisco BroadWorks actively exploited",
-        "body": "CISA says a Cisco BroadWorks flaw is under active exploitation. If BroadWorks is in your stack, move patching and mitigations to the front of the line, and update Openwave Webtop if present. Lock down exposure and comb access logs for anomalies.",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-cisco-broadworks-flaw-as-actively-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "cisa-cisco-broadworks-bug-is-under-attack-patch-now-2026-11-11"
-      },
-      {
-        "heading": "Barracuda exploits yield root",
-        "body": "Recently patched Barracuda appliance bugs are being exploited to bypass authorization and gain root. If you have affected devices, update without delay. After patching, audit for unauthorized accounts, configs, or persistence and be ready to escalate if anything looks off.",
-        "url": "https://www.securityweek.com/recently-patched-barracuda-vulnerabilities-exploited-in-attacks/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "barracuda-bugs-now-exploited-attackers-can-get-root-2026-11-11"
-      },
-      {
-        "heading": "Fortinet pushes nearly 100 fixes",
-        "body": "Fortinet released nearly 100 fixes across FortiOS and multiple appliances, including high severity issues. Do not let this linger on the backlog. Schedule maintenance windows, prioritize internet facing gear, and get clusters updated in orderly fashion.",
-        "url": "https://www.securityweek.com/fortinet-patches-nearly-100-vulnerabilities/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "fortinet-drops-nearly-100-security-fixes-across-products-2026-11-11"
-      },
-      {
-        "heading": "Railway breach burned AI API keys",
-        "body": "A breach at Railway exposed customer AI provider keys that were abused for about $740,000 in unauthorized spend. If you stored AI keys there, rotate them immediately and audit usage. Add spend alerts, move secrets out of project configs, and prune permissions to least privilege.",
-        "url": "https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "railway-breach-leaked-customer-ai-keys-740k-in-bogus-spend-2026-11-11"
-      },
-      {
-        "heading": "AI agents can be backdoored post deployment",
-        "body": "Microsoft demonstrated that small weight edits can implant hidden triggers in AI agents to execute attacker commands without retraining. Treat models like code with a supply chain. Enforce model signing and integrity checks, restrict access to model artifacts, and verify hashes at deploy time.",
-        "url": "https://www.helpnetsecurity.com/2026/11/11/microsoft-hidden-ai-backdoors-lazarus/",
-        "source": "Help Net Security",
-        "category": "ai-security",
-        "storySlug": "microsoft-shows-ai-agents-can-be-backdoored-without-retraini-2026-11-11"
-      }
-    ],
-    "signOff": "Ship the patches, rotate the keys, pour the coffee.",
-    "generatedAt": "2026-11-11T20:14:04.122Z"
   }
 ]
