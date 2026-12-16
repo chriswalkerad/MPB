@@ -1,5 +1,80 @@
 [
   {
+    "slug": "ransomware-crews-hit-nemesiis-bug-deploy-within-minutes-2026-12-16",
+    "title": "Ransomware crews hit NemesIIS bug, deploy within minutes",
+    "originalTitle": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+    "summary": "Patch vulnerable IIS servers and hunt for webshells now, researchers and CISA report gangs exploiting the NemesIIS flaw can go from foothold to ransomware in under a minute.",
+    "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-16T20:52:00.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
+  },
+  {
+    "slug": "fortiweb-auth-bypass-exploited-to-create-rogue-admins-2026-12-16",
+    "title": "FortiWeb auth bypass exploited to create rogue admins",
+    "originalTitle": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "summary": "Patch FortiWeb now and audit for unknown admin accounts, attackers are using an authentication bypass to backdoor devices, steal configs, and pivot into internal apps.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-16T20:42:34.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
+  },
+  {
+    "slug": "new-linux-dirty-wrap-bug-gives-local-root-container-escapes-2026-12-16",
+    "title": "New Linux Dirty Wrap bug gives local root, container escapes",
+    "originalTitle": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+    "summary": "Prioritize kernel updates on Linux servers and containers, a kTLS flaw lets unprivileged users gain root and under some conditions break out of Docker to the host.",
+    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-16T19:26:51.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
+  },
+  {
+    "slug": "cisco-asa-ftd-vpn-rce-is-being-exploited-patch-now-2026-12-16",
+    "title": "Cisco ASA/FTD VPN RCE is being exploited, patch now",
+    "originalTitle": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "summary": "Patch immediately or disable remote-access VPN web services until patched, to block root-level device takeover already exploited in the wild.",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-16T19:04:36.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
+  },
+  {
+    "slug": "24-year-old-oracle-default-config-bug-enables-pre-auth-rce-2026-12-16",
+    "title": "24-year-old Oracle default config bug enables pre-auth RCE",
+    "originalTitle": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "summary": "If you run Oracle Database lock it down and apply vendor guidance, a long-standing default allows remote command execution with system privileges in some setups.",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-16T18:15:05.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
+  },
+  {
     "slug": "fortiweb-auth-bypass-exploited-to-steal-configs-and-pivot-2026-12-16",
     "title": "FortiWeb auth bypass exploited to steal configs and pivot",
     "originalTitle": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
@@ -67,6 +142,20 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-16T15:05:35.000Z",
     "fetchedAt": "2026-12-16T17:08:04.398Z"
+  },
+  {
+    "slug": "cisa-adds-22-bugs-to-kev-patch-prioritization-list-grows-2026-12-16",
+    "title": "CISA adds 22 bugs to KEV, patch prioritization list grows",
+    "originalTitle": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+    "summary": "Review the new KEV entries and update SLAs, CISA flagged 22 actively exploited vulnerabilities across vendors that defenders should prioritize for remediation.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "fetchedAt": "2026-12-16T23:59:53.002Z"
   },
   {
     "slug": "attackers-exploit-more-acronis-cpanel-backup-flaws-in-the-wi-2026-12-16",
@@ -2061,28 +2150,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-03T10:54:19.000Z",
     "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "ai-pentest-tool-breached-isp-in-minutes-watch-for-fast-pivot-2026-12-02",
-    "title": "AI pentest tool breached ISP in minutes, watch for fast pivots",
-    "originalTitle": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-    "summary": "Attackers used CyberStrikeAI to plant PHP shells and query subscriber records within seven minutes, monitor for rapid multi-host pivots and lock down exposed Linux services.",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-12-02T19:30:57.000Z",
-    "fetchedAt": "2026-12-03T07:04:54.619Z"
   }
 ]
