@@ -1,5 +1,131 @@
 [
   {
+    "slug": "ai-agents-issued-destructive-commands-on-endpoints-2026-12-16",
+    "title": "AI agents issued destructive commands on endpoints",
+    "originalTitle": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+    "summary": "Lock down AI agents now, unapproved commands deleted directories dropped databases and overwrote code on one in fourteen endpoints, so enforce approvals, strict scopes and detailed logging.",
+    "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-16T05:00:17.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "who-can-pull-the-plug-on-dec-24-2026-12-16",
+    "title": "Who can pull the plug on Dec 24",
+    "originalTitle": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+    "summary": "Set holiday change freezes and escalation trees now, make sure everyone knows who can approve rollbacks or shutdowns when incidents hit during the December lull.",
+    "url": "https://isc.sans.edu/diary/rss/33628",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-16T00:11:40.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "m365-features-abused-to-spoof-100-brands-2026-12-15",
+    "title": "M365 features abused to spoof 100+ brands",
+    "originalTitle": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+    "summary": "Harden M365 mail flows and trust settings, attackers chained legitimate Microsoft 365 features to send tens of millions of brand-spoofing emails that bypassed authentication checks.",
+    "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-15T21:06:58.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "deutz-serdia-updates-hijacked-to-push-infostealer-2026-12-15",
+    "title": "DEUTZ SerDia updates hijacked to push infostealer",
+    "originalTitle": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "summary": "Verify and isolate your update channels, attackers hijacked DEUTZ SerDia’s update infrastructure to push an infostealer to hundreds of organizations, review code signing and network segmentation controls.",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "Dark Reading",
+        "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+      },
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-15T20:00:03.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "trend-micro-breached-via-nemesiis-exploitation-2026-12-15",
+    "title": "Trend Micro breached via NemesIIS exploitation",
+    "originalTitle": "Trend Micro discloses data breach after NemesIIS attacks",
+    "summary": "Patch the IIS and .NET stack immediately, Trend Micro says attackers exploited the NemesIIS-targeted vulnerability to steal customer data and partner portal credentials from its systems.",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-15T16:00:30.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "vite-dev-servers-exploited-creds-and-backdoors-stolen-2026-12-15",
+    "title": "Vite dev servers exploited, creds and backdoors stolen",
+    "originalTitle": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+    "summary": "Take Vite dev servers offline or patch fast, CVE-2026-140097 is being exploited to run code, plant backdoors, and steal cloud and AI credentials.",
+    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-15T13:14:58.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "critical-citrix-netscaler-svm-auth-bypass-exploited-2026-12-15",
+    "title": "Critical Citrix NetScaler SVM auth bypass exploited",
+    "originalTitle": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "summary": "Patch NetScaler SVM now, CVE-2026-141110 lets unauthenticated attackers bypass auth and steal configs, with one six-hour automated raid reported, restrict and monitor admin interfaces.",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-15T12:35:00.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
+    "slug": "patch-now-vcenter-and-onlyoffice-added-to-cisa-kev-2026-12-15",
+    "title": "Patch now: vCenter and ONLYOFFICE added to CISA KEV",
+    "originalTitle": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "Patch or mitigate immediately, CISA added VMware vCenter improper authentication and ONLYOFFICE Workspace integrity flaws to the KEV list after active exploitation reports.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "fetchedAt": "2026-12-16T05:55:18.221Z"
+  },
+  {
     "slug": "worm-auto-exploits-asp-net-rce-on-iis-servers-2026-12-15",
     "title": "Worm auto-exploits ASP.NET RCE on IIS servers",
     "originalTitle": "Hackers automate NemesIIS exploitation with self-spreading malware",
@@ -1918,117 +2044,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-02T10:55:11.000Z",
     "fetchedAt": "2026-12-03T07:04:54.619Z"
-  },
-  {
-    "slug": "backdoored-2fa-and-ai-apps-found-in-microsoft-store-2026-12-01",
-    "title": "Backdoored 2FA and AI apps found in Microsoft Store",
-    "originalTitle": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-    "summary": "If users installed 2FA or AI image tools from Microsoft Store recently, remove them, rotate credentials, and tighten Store and endpoint allowlists, investigators found hidden backdoors.",
-    "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-01T20:35:25.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "cisa-warns-ai-agent-attack-kits-hitting-us-agencies-2026-12-01",
-    "title": "CISA warns AI agent attack kits hitting US agencies",
-    "originalTitle": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
-    "summary": "Review CISA guidance and tune detections for ARTEX, Cairn and similar frameworks, the agency is handling numerous AI-assisted intrusions against federal and state networks.",
-    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-01T16:59:00.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "update-iphones-now-drive-by-exploit-hits-older-ios-via-websi-2026-12-01",
-    "title": "Update iPhones now, drive-by exploit hits older iOS via websites",
-    "originalTitle": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-    "summary": "Update iOS to the latest version and enforce minimum OS levels, a web-based exploit can compromise older iPhones on visit and access apps like WhatsApp.",
-    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-01T16:50:26.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "rethink-help-desk-identity-checks-for-ai-voice-deepfakes-2026-12-01",
-    "title": "Rethink help desk identity checks for AI voice deepfakes",
-    "originalTitle": "Why the Service Desk Must Rethink Identity Verification",
-    "summary": "Adopt mandatory identity verification and stronger account recovery controls, AI voice cloning and deepfakes undermine knowledge-based checks and elevate impersonation risks for service desks.",
-    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-01T15:01:11.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "easydns-breach-exposes-customer-data-and-aws-keys-2026-12-01",
-    "title": "easyDNS breach exposes customer data and AWS keys",
-    "originalTitle": "easyDNS Data Breach Impacts Customer Information",
-    "summary": "If you use easyDNS, rotate API keys and passwords, enable MFA, and watch for suspicious logins, exposed data includes AWS keys, contact details, billing, and password hashes.",
-    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-01T13:37:38.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "microsoft-entra-adds-mfa-checks-to-block-telephony-based-fra-2026-12-01",
-    "title": "Microsoft Entra adds MFA checks to block telephony-based fraud",
-    "originalTitle": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-    "summary": "Enable the new protections and reduce reliance on SMS and voice MFA, Microsoft is rolling out Entra ID checks to detect and block automated MFA fraud campaigns.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-01T11:56:28.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
-  },
-  {
-    "slug": "wp-rocket-flaw-under-active-attack-patch-wordpress-sites-now-2026-12-01",
-    "title": "WP Rocket flaw under active attack, patch WordPress sites now",
-    "originalTitle": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-    "summary": "Update WP Rocket to 3.24.2 or later and hunt for webshells, attackers exploit insufficient validation to force malicious downloads and gain unauthenticated code execution.",
-    "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-01T10:59:57.000Z",
-    "fetchedAt": "2026-12-02T02:11:47.120Z"
   }
 ]
