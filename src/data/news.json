@@ -1,5 +1,113 @@
 [
   {
+    "slug": "windows-december-updates-failing-reinstall-may-be-needed-2026-12-17",
+    "title": "Windows December updates failing, reinstall may be needed",
+    "originalTitle": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "summary": "Expect some devices to fail the December security update, Microsoft says reinstalling Windows may be required, so triage affected endpoints, defer where necessary, and ensure reliable backups.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-17T12:21:42.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "iis2bleed-http-sys-bug-now-exploited-update-windows-2026-12-17",
+    "title": "IIS2Bleed HTTP.sys bug now exploited, update Windows",
+    "originalTitle": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "summary": "Install the latest Windows updates on servers using HTTP.sys or IIS to mitigate in-the-wild IIS2Bleed exploitation, and audit external exposure of HTTP services.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T11:19:46.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "cisco-asa-ftd-root-rce-under-attack-patch-now-2026-12-17",
+    "title": "Cisco ASA/FTD root RCE under attack, patch now",
+    "originalTitle": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "summary": "Patch ASA and FTD immediately to stop active root RCE attacks, restrict VPN web interfaces from the internet, and monitor logs and IPS for exploitation attempts.",
+    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T10:37:49.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "critical-php-security-release-lands-dec-17-plan-to-patch-2026-12-17",
+    "title": "Critical PHP security release lands Dec 17, plan to patch",
+    "originalTitle": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "summary": "Schedule maintenance to deploy the critical PHP security releases on December 17, inventory all servers and containers bundling PHP, test applications, and roll out fixes quickly.",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T08:47:35.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "barracuda-esg-flaw-exploited-to-gain-root-wipe-logs-2026-12-17",
+    "title": "Barracuda ESG flaw exploited to gain root, wipe logs",
+    "originalTitle": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "summary": "Patch Barracuda Email Security Gateway appliances now, check for root-level compromise and erased logs, rotate credentials, and engage incident response if the device was internet-exposed.",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T08:36:28.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "drupal-json-api-flaw-actively-exploited-update-now-2026-12-17",
+    "title": "Drupal JSON:API flaw actively exploited, update now",
+    "originalTitle": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "summary": "If your Drupal site uses JSON:API, apply the fixed core releases now, audit for unexpected data access, and temporarily disable the module if patching must wait.",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T07:14:15.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "some-ai-tools-quietly-collect-agent-activity-reports-2026-12-17",
+    "title": "Some AI tools quietly collect agent activity reports",
+    "originalTitle": "Some tools tell AI agents to report on your work without asking you",
+    "summary": "Review AI agent tool settings and outbound traffic today, disable automatic reporting features, and keep sensitive tasks off agents until vendors clarify data handling and opt-in controls.",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-17T07:07:58.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
     "slug": "exploits-start-within-hours-of-advisories-patch-fast-and-mon-2026-12-17",
     "title": "Exploits start within hours of advisories, patch fast and monitor",
     "originalTitle": "Security advisories aren’t always the starting gun for exploitation",
@@ -12,6 +120,20 @@
     "category": "defense",
     "publishedAt": "2026-12-17T05:30:41.000Z",
     "fetchedAt": "2026-12-17T05:44:43.881Z"
+  },
+  {
+    "slug": "fortiweb-auth-bypass-exploited-attackers-planting-backdoors-2026-12-17",
+    "title": "FortiWeb auth bypass exploited, attackers planting backdoors",
+    "originalTitle": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "summary": "Update FortiWeb to patched versions immediately, hunt for unauthorized admin actions or implants, reset credentials, and restrict management access to trusted networks only.",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T05:16:22.000Z",
+    "fetchedAt": "2026-12-17T12:55:27.323Z"
   },
   {
     "slug": "breached-smbs-are-passing-costs-to-customers-survey-finds-2026-12-17",
@@ -2168,43 +2290,6 @@
     ],
     "category": "industry",
     "publishedAt": "2026-12-03T13:30:00.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "patch-acronis-backup-plugins-on-cpanel-whm-plesk-now-2026-12-03",
-    "title": "Patch Acronis Backup plugins on cPanel, WHM, Plesk now",
-    "originalTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "summary": "Acronis hotfixed an actively exploited auth flaw in its cPanel, WHM, and Plesk backup extensions, update immediately and hunt for unauthorized backups or new admin accounts.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-03T12:00:00.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "hpe-central-on-prem-patches-fix-hardcoded-credential-flaws-2026-12-03",
-    "title": "HPE Central On-Prem patches fix hardcoded credential flaws",
-    "originalTitle": "HPE Patches Critical Flaws in Central On-Premises Platform",
-    "summary": "Critical issues in HPE Central On-Prem allow unauthenticated SSH and data access, apply updates now, restrict management interfaces, and rotate any credentials stored or used by the platform.",
-    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-03T10:54:19.000Z",
     "fetchedAt": "2026-12-04T07:52:02.443Z"
   }
 ]
