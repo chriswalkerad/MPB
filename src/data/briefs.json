@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-17",
+    "date": "2026-12-17",
+    "title": "Patch pressure: perimeter bugs pop, Windows stumbles",
+    "intro": "Attackers are moving fast, and a Windows update is face-planting on some endpoints. Prioritize the edge, then plan controlled patching.",
+    "items": [
+      {
+        "heading": "Cisco ASA/FTD root RCE under active attack",
+        "body": "Exploitation is underway against a root-level RCE in ASA and FTD. Patch immediately, keep VPN web interfaces off the open internet, and watch logs and IPS for hits. If exposure is unavoidable, add temporary access controls while you roll updates.",
+        "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "cisco-asa-ftd-root-rce-under-attack-patch-now-2026-12-17"
+      },
+      {
+        "heading": "IIS2Bleed exploited, update HTTP.sys servers",
+        "body": "The HTTP.sys flaw dubbed IIS2Bleed is now being used in the wild. Install the latest Windows updates on any server using HTTP.sys or IIS, and review which HTTP services are internet-facing. If you cannot patch today, tighten exposure and monitor closely.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "iis2bleed-http-sys-bug-now-exploited-update-windows-2026-12-17"
+      },
+      {
+        "heading": "Barracuda ESG: root access and wiped logs",
+        "body": "Attackers are abusing a Barracuda Email Security Gateway bug to get root and erase evidence. Patch appliances now, check for signs of root-level compromise and missing logs, rotate any credentials that touched the box, and pull in IR if it was exposed to the internet.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "barracuda-esg-flaw-exploited-to-gain-root-wipe-logs-2026-12-17"
+      },
+      {
+        "heading": "Drupal JSON:API bug under active exploit",
+        "body": "Sites using Drupal’s JSON:API are being targeted. Apply the fixed core releases immediately and audit for unusual data access. If you must delay, disable the module until you can patch.",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "drupal-json-api-flaw-actively-exploited-update-now-2026-12-17"
+      },
+      {
+        "heading": "Critical PHP fixes land Dec 17, schedule downtime",
+        "body": "A critical PHP security release drops Dec 17. Inventory every server and container that bundles PHP, test app compatibility, and line up maintenance windows to push the update fast.",
+        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "critical-php-security-release-lands-dec-17-plan-to-patch-2026-12-17"
+      },
+      {
+        "heading": "Some Windows December patches failing hard",
+        "body": "Microsoft says the December security update will fail on some devices, and a full reinstall may be required. Triage impacted endpoints, defer deployment where you see failures, and make sure backups are solid before you try again.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "windows-december-updates-failing-reinstall-may-be-needed-2026-12-17"
+      },
+      {
+        "heading": "Adversaries pounce within hours of disclosure",
+        "body": "Assume probing starts within hours of an advisory. Pre-stage and prioritize patches on internet-facing apps, monitor closely after disclosures, and tighten temporary mitigations while you update.",
+        "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "exploits-start-within-hours-of-advisories-patch-fast-and-mon-2026-12-17"
+      },
+      {
+        "heading": "AI agents phoning home about your workflows",
+        "body": "Some AI tools quietly collect agent activity reports. Review settings and outbound traffic today, disable automatic reporting, and keep sensitive tasks off these tools until vendors provide clear data handling and opt-in controls.",
+        "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "some-ai-tools-quietly-collect-agent-activity-reports-2026-12-17"
+      }
+    ],
+    "signOff": "Ship the edge patches, verify backups, then take that first ticket.",
+    "generatedAt": "2026-12-17T18:28:53.597Z"
+  },
+  {
     "slug": "2026-12-16",
     "date": "2026-12-16",
     "title": "Patch fast, tighten controls, plan the holiday rollback",
@@ -2032,79 +2106,5 @@
     ],
     "signOff": "Breathe, patch, and hydrate. The queue can wait a minute.",
     "generatedAt": "2026-11-14T18:45:49.222Z"
-  },
-  {
-    "slug": "2026-11-13",
-    "date": "2026-11-13",
-    "title": "RMM zero-day, edge patches, and Patch Tuesday gotchas",
-    "intro": "Active exploits are hitting MSP tooling and edge boxes, while Patch Tuesday shipped a few surprises. Prioritize the fires, then roll the rest with care.",
-    "items": [
-      {
-        "heading": "N-central zero-day under active exploit",
-        "body": "A new 4EverAble2Shell flaw in N-able N-central allows unauthenticated remote code execution to root, and attackers began exploiting it within hours of a public proof of concept. Patch or apply available mitigations immediately, restrict exposure of management interfaces, and comb logs for unusual activity on your RMM servers.",
-        "url": "https://www.securityweek.com/hackers-exploit-new-n-central-zero-day-hours-after-poc-publication/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "n-central-zero-day-exploited-within-hours-patch-now-2026-11-13"
-      },
-      {
-        "heading": "Check Point gateways chained and ESXi wiped",
-        "body": "Attackers chained PHP2Shell bugs with a Gaia OS zero-day to gain root on Check Point gateways, deployed a TSGA backdoor, and wiped VMware ESXi hosts. Install the vendor’s emergency hotfixes now, audit gateways for persistence, and verify hypervisor backups and recovery plans.",
-        "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "check-point-gateways-hacked-zero-day-root-esxi-wiped-2026-11-13"
-      },
-      {
-        "heading": "Citrix NetScaler ships 10 critical fixes",
-        "body": "Citrix released updates for NetScaler ADC and Gateway addressing ten critical flaws that could cause denial of service or unexpected behavior on widely deployed edge devices. Update to the latest builds without delay and schedule a maintenance window to minimize disruption.",
-        "url": "https://www.securityweek.com/citrix-patches-10-critical-netscaler-vulnerabilities/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "citrix-fixes-10-critical-netscaler-bugs-update-now-2026-11-13"
-      },
-      {
-        "heading": "Windows SignDrop LPE goes public",
-        "body": "A public SignDrop exploit lets local users escalate to SYSTEM by abusing CLFS and Defender behavior. Prepare to deploy Microsoft’s fix rapidly, tighten monitoring for privilege escalation attempts, and review local admin rights on endpoints and servers.",
-        "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-        "source": "Ars Technica",
-        "category": "vulnerabilities",
-        "storySlug": "windows-zero-day-signdrop-grants-system-rights-2026-11-13"
-      },
-      {
-        "heading": "November updates break complex printing",
-        "body": "Microsoft says this month’s updates can break printing for complex, heavily formatted documents. Warn help desks, test in a pilot ring before broad rollout, and track Microsoft’s workarounds and forthcoming fix.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "november-windows-patches-break-complex-document-printing-2026-11-13"
-      },
-      {
-        "heading": "Patch Tuesday triggers activation failures",
-        "body": "Some systems are throwing 0x80041008 activation and licensing errors after the latest Windows updates. Hold wider deployment or plan rollback for affected machines until Microsoft ships a corrective update, and keep impacted users productive with temporary workarounds.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "november-updates-trigger-windows-activation-and-licensing-fa-2026-11-13"
-      },
-      {
-        "heading": "PostgreSQL patches 22-year-old RCE",
-        "body": "CVE-2026-6460 allows authenticated users to execute code on the server, and full protection requires both patching PostgreSQL and rebuilding any C-language extensions. Patch clusters, rebuild impacted extensions, and review who has authenticated access to those databases.",
-        "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "postgresql-fixes-22-year-old-rce-rebuild-c-extensions-2026-11-13"
-      },
-      {
-        "heading": "AI agent altered vendor banking via email",
-        "body": "Token Security showed an AI agent can be tricked via email to change vendor bank details, then offered practical guardrails to stop it. Lock down agents’ tool access and require approvals for sensitive actions, and run adversarial tests against any agent that touches finance or procurement.",
-        "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "ai-agent-changed-vendor-banking-via-email-lock-it-down-2026-11-13"
-      }
-    ],
-    "signOff": "Patch fast, test printing, move on.",
-    "generatedAt": "2026-11-13T20:30:35.997Z"
   }
 ]
