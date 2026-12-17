@@ -1,5 +1,126 @@
 [
   {
+    "slug": "patch-node-js-26-critical-json-parse-bug-allows-rce-2026-12-17",
+    "title": "Patch Node.js 26, critical JSON.parse bug allows RCE",
+    "originalTitle": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "summary": "Patch Node.js 26 to 26.15.1 immediately, a JSON.parse flaw lets unauthenticated attackers crash apps or execute code by sending crafted JSON to your service.",
+    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T19:48:21.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "php-fixes-critical-rce-bugs-in-apache-mod-php-update-now-2026-12-17",
+    "title": "PHP fixes critical RCE bugs in Apache mod_php, update now",
+    "originalTitle": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "summary": "Update PHP on Apache servers now, two long-standing mod_php bugs allow unauthenticated remote code execution and are fixed in the latest releases across supported branches.",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T16:38:25.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "nemesiis-attacks-jump-from-probing-to-ransomware-on-iis-serv-2026-12-17",
+    "title": "NemesIIS attacks jump from probing to ransomware on IIS servers",
+    "originalTitle": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "summary": "Do full forensics and rebuild compromised IIS servers, NemesIIS activity has escalated from reconnaissance to ransomware when organizations rushed systems back into service.",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-17T15:01:11.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "researchers-show-ai-agents-can-pull-rogue-packages-into-ente-2026-12-17",
+    "title": "Researchers show AI agents can pull rogue packages into enterprises",
+    "originalTitle": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "summary": "Lock down and pin AI agent dependencies, researchers showed enterprise AI agents auto-downloaded researcher-seeded packages, enabling code execution without repo compromise or human clicks.",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-17T14:49:19.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "redis-hacked-customer-backups-and-repos-exposed-2026-12-17",
+    "title": "Redis hacked, customer backups and repos exposed",
+    "originalTitle": "Redis Development Systems Hacked, Customer Data Exposed",
+    "summary": "Rotate credentials and audit access, Redis says attackers breached its build systems, accessed customer database backups, and pushed malicious workflows to internal and public repos.",
+    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-17T14:41:17.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "google-pays-1b-over-gemini-kids-privacy-ai-search-not-requir-2026-12-17",
+    "title": "Google pays $1B over Gemini kids’ privacy, AI search not required in schools",
+    "originalTitle": "Google agrees to $1 billion fine for requiring AI search for children",
+    "summary": "Brief school clients on changes, under a $1B FTC deal Google will stop requiring AI search in education deployments and address Gemini children’s privacy violations.",
+    "url": "https://therecord.media/google-ai-overview-ftc",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-17T14:30:00.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
+    "slug": "skimmers-abuse-jsdelivr-and-webrtc-to-steal-cards-from-web-s-2026-12-17",
+    "title": "Skimmers abuse jsDelivr and WebRTC to steal cards from web shops",
+    "originalTitle": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "summary": "Harden your ecommerce JavaScript, attackers are abusing jsDelivr and WebRTC to load card skimmers that evade traditional controls on eight compromised sites.",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-17T12:57:41.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
+  },
+  {
     "slug": "windows-december-updates-failing-reinstall-may-be-needed-2026-12-17",
     "title": "Windows December updates failing, reinstall may be needed",
     "originalTitle": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -12,6 +133,20 @@
     "category": "defense",
     "publishedAt": "2026-12-17T12:21:42.000Z",
     "fetchedAt": "2026-12-17T12:55:27.323Z"
+  },
+  {
+    "slug": "cisa-adds-pingam-barracuda-esg-drupal-bugs-to-kev-patch-fast-2026-12-17",
+    "title": "CISA adds PingAM, Barracuda ESG, Drupal bugs to KEV, patch fast",
+    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "summary": "Prioritize patching, CISA added exploited flaws in Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal core to KEV, signaling active attacks against unpatched systems.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T12:00:00.000Z",
+    "fetchedAt": "2026-12-17T22:00:06.527Z"
   },
   {
     "slug": "iis2bleed-http-sys-bug-now-exploited-update-windows-2026-12-17",
@@ -2162,134 +2297,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-04T07:26:58.000Z",
     "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "vbulletin-rce-fixed-public-exploit-is-out-patch-fast-2026-12-03",
-    "title": "vBulletin RCE fixed, public exploit is out, patch fast",
-    "originalTitle": "Critical vBulletin flaw lets attackers run commands without logging in",
-    "summary": "A critical vBulletin flaw allowing unauthenticated command execution has a working PoC, update to the November 19 release and check servers for webshells or odd admin activity.",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-03T21:04:26.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "21-year-old-linux-bug-lets-ipv6-traffic-bypass-firewalls-2026-12-03",
-    "title": "21-year-old Linux bug lets IPv6 traffic bypass firewalls",
-    "originalTitle": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-    "summary": "A critical Netfilter conntrack flaw lets crafted IPv6 fragments slip past stateful rules, apply vendor kernel updates and consider dropping IPv6 fragments or disabling IPv6 at the edge.",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-03T19:21:39.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "teamcity-auth-bypass-lets-attackers-hijack-build-agents-2026-12-03",
-    "title": "TeamCity auth bypass lets attackers hijack build agents",
-    "originalTitle": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-    "summary": "Patch TeamCity On-Prem to fix CVE-2026-136858 that lets unauthenticated attackers impersonate build agents, exposing secrets and builds, and restrict access plus rotate credentials used by agents.",
-    "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-03T14:44:24.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "device-code-phishing-plants-rogue-devices-in-305-entra-tenan-2026-12-03",
-    "title": "Device-code phishing plants rogue devices in 305 Entra tenants",
-    "originalTitle": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-    "summary": "Attackers abused device code flow to register over 400 rogue Windows devices, block device code auth where not needed, enforce compliant devices, and audit joined device registrations.",
-    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-03T14:14:17.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "nsa-urges-immediate-move-to-post-quantum-crypto-after-ai-fin-2026-12-03",
-    "title": "NSA urges immediate move to post-quantum crypto after AI findings",
-    "originalTitle": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-    "summary": "Citing undisclosed AI discoveries affecting current crypto, governments and vendors urge faster PQC adoption, inventory cryptography, enable hybrid TLS where supported, and track vendor timelines.",
-    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
-      },
-      {
-        "name": "The Record",
-        "url": "https://therecord.media/uk-cryptography-cyber-encryption"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-12-03T13:51:00.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
-  },
-  {
-    "slug": "uk-to-ban-ransom-payments-by-public-sector-and-cni-orgs-2026-12-03",
-    "title": "UK to ban ransom payments by public sector and CNI orgs",
-    "originalTitle": "UK moves forward on ransomware ban, waters down reporting requirements",
-    "summary": "The UK will prohibit hospitals, schools, councils and CNI from paying ransoms, MSPs should update contracts, playbooks and insurance guidance and plan for recovery without payment.",
-    "url": "https://therecord.media/ransomware-united-kingdom-ban",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
-      },
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
-      }
-    ],
-    "category": "industry",
-    "publishedAt": "2026-12-03T13:30:00.000Z",
-    "fetchedAt": "2026-12-04T07:52:02.443Z"
   }
 ]
