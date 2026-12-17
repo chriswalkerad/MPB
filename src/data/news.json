@@ -1,5 +1,61 @@
 [
   {
+    "slug": "exploits-start-within-hours-of-advisories-patch-fast-and-mon-2026-12-17",
+    "title": "Exploits start within hours of advisories, patch fast and monitor",
+    "originalTitle": "Security advisories aren’t always the starting gun for exploitation",
+    "summary": "Assume attackers hit within hours of advisories, pre-stage and prioritize patches on Internet-facing apps, monitor for probing after disclosure, and tighten temporary mitigations while patching.",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-17T05:30:41.000Z",
+    "fetchedAt": "2026-12-17T05:44:43.881Z"
+  },
+  {
+    "slug": "breached-smbs-are-passing-costs-to-customers-survey-finds-2026-12-17",
+    "title": "Breached SMBs are passing costs to customers, survey finds",
+    "originalTitle": "You may be paying for a small business’s last hack",
+    "summary": "Use this in budget talks, 44% of breached SMBs raised prices to cover incident costs, so prevention and rapid response save money and customers.",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "industry",
+    "publishedAt": "2026-12-17T05:00:26.000Z",
+    "fetchedAt": "2026-12-17T05:44:43.881Z"
+  },
+  {
+    "slug": "google-adds-sandboxing-and-audit-trails-for-gemini-ai-agents-2026-12-17",
+    "title": "Google adds sandboxing and audit trails for Gemini AI agents",
+    "originalTitle": "Google’s new test for AI agents: Don’t take their word for it",
+    "summary": "Pilot AI agents only with guardrails, Google's Gemini now supports sandboxed runs with traceable artifacts, making it easier to audit actions, contain mistakes, and meet compliance.",
+    "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-17T04:40:24.000Z",
+    "fetchedAt": "2026-12-17T05:44:43.881Z"
+  },
+  {
+    "slug": "doj-breach-shows-nemesiis-exploit-is-active-patch-iis-now-2026-12-17",
+    "title": "DOJ breach shows NemesIIS exploit is active, patch IIS now",
+    "originalTitle": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "summary": "Patch vulnerable IIS servers now, NemesIIS is being exploited in the wild and a DOJ system was breached, so update, monitor logs for exploitation, and tighten WAF rules.",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-17T01:34:34.000Z",
+    "fetchedAt": "2026-12-17T05:44:43.881Z"
+  },
+  {
     "slug": "ransomware-crews-hit-nemesiis-bug-deploy-within-minutes-2026-12-16",
     "title": "Ransomware crews hit NemesIIS bug, deploy within minutes",
     "originalTitle": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
