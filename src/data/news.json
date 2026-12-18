@@ -1,5 +1,122 @@
 [
   {
+    "slug": "patch-exploited-pingam-bug-on-self-hosted-servers-2026-12-18",
+    "title": "Patch exploited PingAM bug on self-hosted servers",
+    "originalTitle": "Critical Ping Identity Vulnerability Exploited in Attacks",
+    "summary": "Attackers are exploiting a critical input validation flaw in default, unhardened self-hosted PingAM, patch immediately, harden configurations, and consider isolating affected instances.",
+    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T11:41:57.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "new-barracuda-esg-zero-day-exploited-patch-now-2026-12-18",
+    "title": "New Barracuda ESG zero day exploited, patch now",
+    "originalTitle": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "summary": "If you still run Barracuda Email Security Gateway, a newly exploited command injection bug grants root access, update to the fixed release and hunt for persistence or rogue files.",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T11:24:48.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "drupal-json-api-bug-exploited-to-leak-data-patch-fast-2026-12-18",
+    "title": "Drupal JSON:API bug exploited to leak data, patch fast",
+    "originalTitle": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+    "summary": "Unauthenticated attackers are abusing CVE-2026-154269 in Drupal’s JSON:API to read restricted data, update promptly and disable JSON:API where unused to reduce exposure.",
+    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T11:04:15.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "sonicwall-sma1000-auth-bypass-under-attack-update-now-2026-12-18",
+    "title": "SonicWall SMA1000 auth bypass under attack, update now",
+    "originalTitle": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "summary": "Attackers are targeting a critical authentication bypass in SMA 1000 management APIs, apply Thursday’s patches, restrict management access, and review logs for configuration reads and OS-level tampering.",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T09:16:32.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "1password-breach-tied-to-fake-job-interview-malware-2026-12-18",
+    "title": "1Password breach tied to fake job interview malware",
+    "originalTitle": "1Password links November security breach to fake job interview",
+    "summary": "Malware from a fake job interview let attackers push unreviewed code and steal customer account records, enforce secure interview workflows, strict code review, and monitor vendor communications.",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-18T08:13:51.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "servicenow-ai-platform-flaw-allows-unauth-code-exec-fix-now-2026-12-18",
+    "title": "ServiceNow AI Platform flaw allows unauth code exec, fix now",
+    "originalTitle": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+    "summary": "A critical sandbox escape, CVE-2026-138442, enables unauthenticated code execution in ServiceNow AI Platform, apply available updates now and audit scripts and integrations for abuse.",
+    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T05:21:43.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
+    "slug": "vmware-patches-critical-bugs-enabling-vm-escape-and-host-rce-2026-12-18",
+    "title": "VMware patches critical bugs enabling VM escape and host RCE",
+    "originalTitle": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+    "summary": "Broadcom patched 13 VMware flaws, including critical bugs enabling VM escape and host code execution, update ESXi, vCenter, Workstation and Fusion urgently and restrict risky device features.",
+    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T05:18:19.000Z",
+    "fetchedAt": "2026-12-18T12:35:32.948Z"
+  },
+  {
     "slug": "ztna-that-trusts-a-stolen-session-is-just-a-fancy-vpn-2026-12-18",
     "title": "ZTNA that trusts a stolen session is just a fancy VPN",
     "originalTitle": "Steal a session and many ZTNA setups won’t ask who you are again",
@@ -2277,67 +2394,6 @@
     "altSources": [],
     "category": "threats",
     "publishedAt": "2026-12-04T12:41:06.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "cisa-adds-pingidm-and-azure-api-management-bugs-to-kev-2026-12-04",
-    "title": "CISA adds PingIDM and Azure API Management bugs to KEV",
-    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "summary": "Prioritize patching Ping Identity PingIDM and Microsoft Azure API Management, CISA says both are under active exploitation and should be remediated on deadline.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T12:00:00.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "acronis-cpanel-whm-plesk-plugin-zero-day-exploited-2026-12-04",
-    "title": "Acronis cPanel/WHM/Plesk plugin zero-day exploited",
-    "originalTitle": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
-    "summary": "Disable or update Acronis Backup plugins for cPanel, WHM, and Plesk, CVE-2026-87887 is being exploited to bypass authorization and access backup data in targeted attacks.",
-    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T10:56:23.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "attackers-now-exploiting-august-veeam-critical-bugs-2026-12-04",
-    "title": "Attackers now exploiting August Veeam critical bugs",
-    "originalTitle": "Hackers now exploiting critical Veeam flaws patched in August",
-    "summary": "If you run Veeam, apply August patches and restrict management interfaces, Canadian cyber agency warns active exploitation of two critical flaws is underway.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T10:50:25.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "new-zimbra-flaws-let-attackers-persist-after-password-resets-2026-12-04",
-    "title": "New Zimbra flaws let attackers persist after password resets",
-    "originalTitle": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-    "summary": "Patch to 10.1.22 and review token and delegated access settings, multiple Zimbra bugs let mailbox takeovers persist even after the user changes their password.",
-    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T07:26:58.000Z",
     "fetchedAt": "2026-12-04T20:45:03.851Z"
   }
 ]
