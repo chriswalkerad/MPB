@@ -1,5 +1,94 @@
 [
   {
+    "slug": "freshbooks-takes-accounting-platform-offline-after-security-2026-12-18",
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "originalTitle": "FreshBooks takes accounting platform offline after security threat",
+    "summary": "If your clients use FreshBooks, expect extended downtime, set up backup invoicing workflows, monitor FreshBooks notices, and be ready for password resets or MFA prompts when service returns.",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-18T21:11:31.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
+    "slug": "1password-browser-bug-can-leak-emails-and-card-data-when-unl-2026-12-18",
+    "title": "1Password browser bug can leak emails and card data when unlocked",
+    "originalTitle": "Side-channel attack could leak 1Password vault data to any site",
+    "summary": "Disable autofill on page load, keep vaults locked while browsing, and update extensions, the default setup could expose personal and payment data to any site when the vault is unlocked.",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T19:54:51.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
+    "slug": "stealthier-web-skimmers-hit-100-sites-in-recent-weeks-2026-12-18",
+    "title": "Stealthier web skimmers hit 100+ sites in recent weeks",
+    "originalTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "summary": "For ecommerce clients, audit and harden checkout code, update CMS and plugins, deploy CSP and SRI, and monitor for Magecart indicators as card thieves evolve to avoid detection.",
+    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "source": {
+      "name": "Ars Technica"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-18T17:23:52.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
+    "slug": "barracuda-esg-flaw-exploited-for-root-access-log-deletion-2026-12-18",
+    "title": "Barracuda ESG flaw exploited for root access, log deletion",
+    "originalTitle": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+    "summary": "Patch Barracuda Email Security Gateway appliances immediately, hunt for compromise and tampered logs, restrict internet exposure, and rotate mail credentials as attackers are actively abusing CVE-2026-151754.",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T13:02:58.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
+    "slug": "litellm-proxy-flaws-enable-admin-takeover-and-key-theft-2026-12-18",
+    "title": "LiteLLM proxy flaws enable admin takeover and key theft",
+    "originalTitle": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+    "summary": "Update to patched LiteLLM releases, rotate all stored AI provider and master keys, and tightly restrict who can call the proxy since any valid key could seize administrative control.",
+    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-18T12:02:23.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
+    "slug": "cisa-adds-actively-exploited-mitel-micollab-and-mivoice-bugs-2026-12-18",
+    "title": "CISA adds actively exploited Mitel MiCollab and MiVoice bugs",
+    "originalTitle": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+    "summary": "Apply Mitel hardening scripts and fixes now, restrict management interfaces, and investigate exposed systems for compromise after CISA confirmed active exploitation of multiple MiCollab and MiVoice flaws.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-18T12:00:00.000Z",
+    "fetchedAt": "2026-12-18T21:54:57.039Z"
+  },
+  {
     "slug": "patch-exploited-pingam-bug-on-self-hosted-servers-2026-12-18",
     "title": "Patch exploited PingAM bug on self-hosted servers",
     "originalTitle": "Critical Ping Identity Vulnerability Exploited in Attacks",
@@ -2293,107 +2382,5 @@
     "category": "threats",
     "publishedAt": "2026-12-04T21:56:42.000Z",
     "fetchedAt": "2026-12-05T07:37:45.796Z"
-  },
-  {
-    "slug": "aba-website-down-10-days-under-ai-driven-malicious-traffic-2026-12-04",
-    "title": "ABA website down 10 days under AI-driven malicious traffic",
-    "originalTitle": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-    "summary": "Expect more automated attacks and plan DDoS, WAF, and bot mitigation, the American Bar Association says AI-powered malicious activity has kept its site offline.",
-    "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-04T21:00:00.000Z",
-    "fetchedAt": "2026-12-05T07:37:45.796Z"
-  },
-  {
-    "slug": "40-codesys-plc-bugs-put-industrial-gear-at-risk-2026-12-04",
-    "title": "40 CODESYS PLC bugs put industrial gear at risk",
-    "originalTitle": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-    "summary": "If you support manufacturing or OT, segment PLC networks and restrict remote access, patching CODESYS across millions of devices is complex and attackers are probing.",
-    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T20:39:25.000Z",
-    "fetchedAt": "2026-12-05T07:37:45.796Z"
-  },
-  {
-    "slug": "teamcity-flaw-exploited-to-hijack-build-agents-patch-now-2026-12-04",
-    "title": "TeamCity flaw exploited to hijack build agents, patch now",
-    "originalTitle": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-    "summary": "Patch TeamCity On-Prem immediately, attackers are exploiting CVE-2026-136858 to impersonate build agents and intercept builds, risking supply chain compromise.",
-    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T19:18:19.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "chrome-will-distrust-p-256-ca-keys-in-march-2027-2026-12-04",
-    "title": "Chrome will distrust P-256 CA keys in March 2027",
-    "originalTitle": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-    "summary": "Inventory your TLS chains and coordinate with CAs now, Chrome will stop trusting certificates chaining to ECDSA P-256 CA keys in 2027 amid crypto concerns.",
-    "url": "https://therecord.media/cryptography-google-chrome-security",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-      }
-    ],
-    "category": "industry",
-    "publishedAt": "2026-12-04T14:00:00.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "openemr-flaws-exploited-within-a-day-patch-fast-2026-12-04",
-    "title": "OpenEMR flaws exploited within a day, patch fast",
-    "originalTitle": "OpenEMR healthcare software bugs exploited for credential theft",
-    "summary": "Update OpenEMR immediately and rotate credentials, attackers began exploiting newly disclosed bugs within 24 hours to steal login data from healthcare systems.",
-    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-04T13:05:24.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
-  },
-  {
-    "slug": "rogue-devices-planted-in-entra-id-via-device-code-phishing-2026-12-04",
-    "title": "Rogue devices planted in Entra ID via device code phishing",
-    "originalTitle": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
-    "summary": "Audit and purge rogue device registrations and restrict device code flow, Huntress saw 468 attacker-controlled Windows devices added across 305 tenants via device code phishing.",
-    "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-04T12:41:06.000Z",
-    "fetchedAt": "2026-12-04T20:45:03.851Z"
   }
 ]
