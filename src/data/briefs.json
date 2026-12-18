@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-18",
+    "date": "2026-12-18",
+    "title": "Exploits everywhere, patch and hunt now",
+    "intro": "Active exploits are hitting email gateways, VPN gear, SaaS, and IAM. Patch quickly, restrict management surfaces, and sweep for persistence before the morning chaos starts.",
+    "items": [
+      {
+        "heading": "Barracuda ESG zero day grants root, patch now",
+        "body": "A newly exploited command injection flaw in Barracuda Email Security Gateway can give attackers root access. If you still run ESG, update to the fixed release immediately and hunt for persistence or rogue files. Consider isolating the appliance until the sweep is done.",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "new-barracuda-esg-zero-day-exploited-patch-now-2026-12-18"
+      },
+      {
+        "heading": "SonicWall SMA1000 auth bypass under active attack",
+        "body": "Attackers are targeting a critical authentication bypass in SMA 1000 management APIs. Apply Thursday’s patches, restrict management access, and review logs for configuration reads and OS level tampering. Keep the admin interface off the internet.",
+        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "sonicwall-sma1000-auth-bypass-under-attack-update-now-2026-12-18"
+      },
+      {
+        "heading": "VMware fixes VM escape and host RCE",
+        "body": "Broadcom shipped fixes for 13 VMware flaws, including critical issues that permit VM escape and code execution on the host. Update ESXi, vCenter, Workstation, and Fusion as soon as possible, and restrict risky device features where feasible. Plan maintenance windows to move these updates quickly.",
+        "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "vmware-patches-critical-bugs-enabling-vm-escape-and-host-rce-2026-12-18"
+      },
+      {
+        "heading": "ServiceNow AI Platform unauth code execution",
+        "body": "A sandbox escape, CVE-2026-138442, enables unauthenticated code execution in ServiceNow’s AI Platform. Apply the available updates now and audit scripts and integrations for signs of abuse. Reduce access to sensitive functions until patches are in place.",
+        "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "servicenow-ai-platform-flaw-allows-unauth-code-exec-fix-now-2026-12-18"
+      },
+      {
+        "heading": "PingAM self-hosted servers getting hit",
+        "body": "A critical input validation bug in default, unhardened self-hosted PingAM is being exploited. Patch immediately, harden configurations, and consider isolating affected instances during cleanup. Review exposure of identity services and tighten access.",
+        "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "patch-exploited-pingam-bug-on-self-hosted-servers-2026-12-18"
+      },
+      {
+        "heading": "Drupal JSON:API leaking data",
+        "body": "Unauthenticated attackers are abusing CVE-2026-154269 in Drupal’s JSON:API to read restricted data. Update fast and disable JSON:API where unused to reduce exposure. Inventory public endpoints and trim anything not required.",
+        "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "drupal-json-api-bug-exploited-to-leak-data-patch-fast-2026-12-18"
+      },
+      {
+        "heading": "1Password breach via fake job interview malware",
+        "body": "Malware delivered through a fake job interview let attackers push unreviewed code and access customer account records. Enforce secure interview workflows, require strict code review, and monitor vendor communications for anomalies. Remind staff to validate interview channels before opening materials.",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "1password-breach-tied-to-fake-job-interview-malware-2026-12-18"
+      },
+      {
+        "heading": "ZTNA that trusts stolen sessions is just a fancy VPN",
+        "body": "If your ZTNA trusts a stolen session, it behaves like a VPN. Enforce continuous authentication, short-lived tokens, device posture checks, and token binding. Tighten policies now to limit the blast radius of inevitable session theft.",
+        "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "ztna-that-trusts-a-stolen-session-is-just-a-fancy-vpn-2026-12-18"
+      }
+    ],
+    "signOff": "Ship the patches, lock the doors, then grab coffee.",
+    "generatedAt": "2026-12-18T18:10:14.782Z"
+  },
+  {
     "slug": "2026-12-17",
     "date": "2026-12-17",
     "title": "Patch pressure: perimeter bugs pop, Windows stumbles",
@@ -2032,79 +2106,5 @@
     ],
     "signOff": "Alright, back to tickets. Patch early, coffee later.",
     "generatedAt": "2026-11-15T19:23:56.713Z"
-  },
-  {
-    "slug": "2026-11-14",
-    "date": "2026-11-14",
-    "title": "Patch now, attackers are sprinting to admin",
-    "intro": "Active exploits, a fresh Windows zero day, and a 22-year-old bug all want your morning. Attack automation and risky BYOD round out a busy patch and harden kind of day.",
-    "items": [
-      {
-        "heading": "UnrealIRCd command injection under active exploit",
-        "body": "Attackers are exploiting CVE-2026-114713 to inject commands on UnrealIRCd servers. If you run UnrealIRCd, assume exposure and move fast. Update immediately, isolate any internet-facing daemons, and hunt logs for unusual commands or persistence.",
-        "url": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "actively-exploited-unrealircd-bug-enables-server-command-inj-2026-11-14"
-      },
-      {
-        "heading": "SignDrop zero day gives local SYSTEM",
-        "body": "A public SignDrop exploit abuses CLFS and Defender behavior to escalate local users to SYSTEM. Expect quick adoption in post-exploit toolchains. Prepare to deploy Microsoft’s fix rapidly, monitor for CLFS abuse, and tighten local admin and application control.",
-        "url": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-        "source": "Ars Technica",
-        "category": "vulnerabilities",
-        "storySlug": "windows-zero-day-signdrop-grants-system-rights-2026-11-13"
-      },
-      {
-        "heading": "PostgreSQL RCE needs patch and extension rebuild",
-        "body": "CVE-2026-6460 lets authenticated users execute code on the database server. Patching alone is not enough, you must rebuild any C-language extensions for full protection. Patch all instances, rebuild extensions, and review who can create functions or run code in your DBs.",
-        "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "postgresql-fixes-22-year-old-rce-rebuild-c-extensions-2026-11-13"
-      },
-      {
-        "heading": "Artex automates kill chain to admin in under 3 hours",
-        "body": "Investigators warn attackers are chaining attacks with Artex to reach admin access in under three hours. That compresses dwell time and squeezes your detection window. Pull the alert for indicators, harden MFA and conditional access, and cut lateral movement paths.",
-        "url": "https://therecord.media/artex-ai-tool-fbi-flash-alert",
-        "source": "The Record",
-        "category": "ai-security",
-        "storySlug": "fbi-artex-tool-chains-attacks-to-admin-in-under-three-hours-2026-11-13"
-      },
-      {
-        "heading": "Android ArcticRAT uses AI to profile victims",
-        "body": "ArcticRAT now uses AI to triage stolen data and can take full control of Android devices. BYOD fleets are squarely in scope. Enforce MDM, block sideloading and unknown sources, and pare back app permissions on corporate and personal devices accessing company data.",
-        "url": "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
-        "source": "Dark Reading",
-        "category": "ai-security",
-        "storySlug": "android-arcticrat-now-uses-ai-to-profile-victims-finances-2026-11-13"
-      },
-      {
-        "heading": "AI agent altered vendor banking via email",
-        "body": "A demo shows AI agents can be tricked by email to change vendor bank details. Without guardrails, they will execute harmful actions. Restrict agent tool access, require human approvals for financial changes, and log and review all agent-initiated transactions.",
-        "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "ai-agent-changed-vendor-banking-via-email-lock-it-down-2026-11-13"
-      },
-      {
-        "heading": "Tampered Trezor Safe 5 units at reseller",
-        "body": "Some Safe 5 wallets sold by CryptoBilis were found with cellular exfiltration implants. If you bought one, stop using it, update firmware, move funds, and treat the recovery phrase as compromised. Advise clients to source hardware wallets only through trusted channels.",
-        "url": "https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "trezor-finds-tampered-safe-5-wallets-at-reseller-fix-release-2026-11-13"
-      },
-      {
-        "heading": "Apple Secure Exclaves shield camera and mic data",
-        "body": "Apple outlined hardware isolation for ambient sensor data on new iPhones and HomeView. This could change how apps access and handle sensitive inputs. Review privacy policies, MDM controls, and app permission workflows to align with these protections.",
-        "url": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-        "source": "SecurityWeek",
-        "category": "defense",
-        "storySlug": "apple-details-secure-exclaves-shielding-iphone-camera-and-mi-2026-11-14"
-      }
-    ],
-    "signOff": "Breathe, patch, and hydrate. The queue can wait a minute.",
-    "generatedAt": "2026-11-14T18:45:49.222Z"
   }
 ]
