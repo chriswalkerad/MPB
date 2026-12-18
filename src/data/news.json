@@ -1,5 +1,47 @@
 [
   {
+    "slug": "ztna-that-trusts-a-stolen-session-is-just-a-fancy-vpn-2026-12-18",
+    "title": "ZTNA that trusts a stolen session is just a fancy VPN",
+    "originalTitle": "Steal a session and many ZTNA setups won’t ask who you are again",
+    "summary": "Lock down ZTNA by enforcing continuous auth, short-lived tokens, device posture checks and token binding, or a stolen session can roam your apps unchecked.",
+    "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-18T05:00:58.000Z",
+    "fetchedAt": "2026-12-18T05:12:50.507Z"
+  },
+  {
+    "slug": "stop-ir-chaos-communicate-early-simply-on-a-set-cadence-2026-12-18",
+    "title": "Stop IR chaos: communicate early, simply, on a set cadence",
+    "originalTitle": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+    "summary": "During incidents, send brief regular leadership updates with facts, status, next steps and clear asks, using preapproved templates to reduce noise and protect responders' time.",
+    "url": "https://isc.sans.edu/diary/rss/33636",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-18T01:04:20.000Z",
+    "fetchedAt": "2026-12-18T05:12:50.507Z"
+  },
+  {
+    "slug": "abbott-breach-hits-14m-separate-class-1-device-recall-2026-12-17",
+    "title": "Abbott breach hits 14M, separate Class 1 device recall",
+    "originalTitle": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+    "summary": "Healthcare MSPs, prep client comms and possible device actions as Abbott discloses a 14M-plus data breach and a separate Class 1 recall affecting different divisions.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-17T22:35:32.000Z",
+    "fetchedAt": "2026-12-18T05:12:50.507Z"
+  },
+  {
     "slug": "patch-node-js-26-critical-json-parse-bug-allows-rce-2026-12-17",
     "title": "Patch Node.js 26, critical JSON.parse bug allows RCE",
     "originalTitle": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
