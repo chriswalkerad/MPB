@@ -1,5 +1,33 @@
 [
   {
+    "slug": "cloud-provider-ghosted-pbs-50tb-out-of-reach-2026-12-18",
+    "title": "Cloud provider ghosted PBS, 50TB out of reach",
+    "originalTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
+    "summary": "Audit backup SLAs, test restores, and keep independent copies, after a PBS station lost access to 50TB when its cloud provider stopped responding.",
+    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+    "source": {
+      "name": "Ars Technica"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-18T22:55:08.000Z",
+    "fetchedAt": "2026-12-19T05:01:44.568Z"
+  },
+  {
+    "slug": "quest-diagnostics-breach-hits-2-45m-patients-2026-12-18",
+    "title": "Quest Diagnostics breach hits 2.45M patients",
+    "originalTitle": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "summary": "Healthcare MSPs should prep client comms and monitor for fraud, as Quest confirmed personal and medical data for 2.45 million patients was exposed in an October breach.",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-18T22:41:27.000Z",
+    "fetchedAt": "2026-12-19T05:01:44.568Z"
+  },
+  {
     "slug": "freshbooks-takes-accounting-platform-offline-after-security-2026-12-18",
     "title": "FreshBooks takes accounting platform offline after security threat",
     "originalTitle": "FreshBooks takes accounting platform offline after security threat",
@@ -2367,20 +2395,6 @@
     "altSources": [],
     "category": "vulnerabilities",
     "publishedAt": "2026-12-05T05:51:09.000Z",
-    "fetchedAt": "2026-12-05T07:37:45.796Z"
-  },
-  {
-    "slug": "g-skill-site-hacked-to-push-backdoored-windows-downloads-2026-12-04",
-    "title": "G.SKILL site hacked to push backdoored Windows downloads",
-    "originalTitle": "G.SKILL website hacked to distribute malware in software downloads",
-    "summary": "Avoid G.SKILL downloads and reimage any systems that ran them, attackers swapped official tools with a Windows backdoor, verify file hashes and trusted sources before installing.",
-    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-04T21:56:42.000Z",
     "fetchedAt": "2026-12-05T07:37:45.796Z"
   }
 ]
