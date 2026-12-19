@@ -1,22 +1,4 @@
 {
-  "https://www.helpnetsecurity.com/2026/11/19/slipping-past-ot-network-segmentation/": "2026-11-19T07:18:07.445Z",
-  "https://www.helpnetsecurity.com/2026/11/19/ai-agents-employee-credentials-nudge-security-report/": "2026-11-19T07:18:07.445Z",
-  "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html": "2026-11-19T07:18:07.445Z",
-  "https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/": "2026-11-19T07:18:07.445Z",
-  "https://isc.sans.edu/diary/rss/33536": "2026-11-19T07:18:07.445Z",
-  "https://isc.sans.edu/diary/rss/33534": "2026-11-19T07:18:07.445Z",
-  "https://www.helpnetsecurity.com/2026/11/19/nist-quantum-position-verification/": "2026-11-19T07:18:07.445Z",
-  "https://simonwillison.net/2026/Nov/18/llm-gemini/": "2026-11-19T07:18:07.445Z",
-  "https://www.helpnetsecurity.com/2026/11/19/ransomware-access-brokers-cybercrime/": "2026-11-19T07:18:07.445Z",
-  "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/": "2026-11-19T07:18:07.445Z",
-  "https://www.helpnetsecurity.com/2026/11/19/microsoft-azure-linux-4/": "2026-11-19T07:18:07.445Z",
-  "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another": "2026-11-19T07:18:07.445Z",
-  "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/": "2026-11-19T07:18:07.445Z",
-  "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool": "2026-11-19T07:18:07.445Z",
-  "https://therecord.media/judge-signs-off-google-purchase-spirit-airlines-data": "2026-11-19T07:18:07.445Z",
-  "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups": "2026-11-19T07:18:07.445Z",
-  "https://simonwillison.net/2026/Nov/18/datasette-arrows/": "2026-11-19T07:18:07.445Z",
-  "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog": "2026-11-19T07:18:07.445Z",
   "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era": "2026-11-19T20:30:35.540Z",
   "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/": "2026-11-19T20:30:35.540Z",
   "https://thehackernews.com/2026/11/threatsday-gpt-62-jailbreak-flaws.html": "2026-11-19T20:30:35.540Z",
@@ -1407,5 +1389,8 @@
   "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/": "2026-12-19T05:01:44.568Z",
   "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/": "2026-12-19T05:01:44.568Z",
   "https://simonwillison.net/2026/Dec/18/ijson-pyodide/": "2026-12-19T05:01:44.568Z",
-  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/": "2026-12-19T05:01:44.568Z"
+  "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/": "2026-12-19T05:01:44.568Z",
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": "2026-12-19T11:56:47.503Z",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": "2026-12-19T11:56:47.503Z",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": "2026-12-19T11:56:47.503Z"
 }
