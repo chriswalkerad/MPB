@@ -1,5 +1,33 @@
 [
   {
+    "slug": "attackers-post-fake-github-fixes-that-install-malware-2026-12-19",
+    "title": "Attackers post fake GitHub fixes that install malware",
+    "originalTitle": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "summary": "Do not run commands from GitHub issue comments, attackers are posting tailored 'fixes' that trigger PowerShell and install malware, including on OpenAI and Anthropic code repos.",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-19T15:26:32.000Z",
+    "fetchedAt": "2026-12-19T16:58:22.052Z"
+  },
+  {
+    "slug": "acronis-cpanel-backup-plugin-flaws-exploited-patch-now-2026-12-19",
+    "title": "Acronis cPanel Backup plugin flaws exploited, patch now",
+    "originalTitle": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "summary": "Patch Acronis cPanel Backup plugin now, two high severity local privilege escalation bugs are being exploited in targeted attacks against hosting environments.",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-19T12:58:06.000Z",
+    "fetchedAt": "2026-12-19T16:58:22.052Z"
+  },
+  {
     "slug": "linux-tcp-bug-exploitable-without-mptcp-patch-now-2026-12-19",
     "title": "Linux TCP bug exploitable without MPTCP, patch now",
     "originalTitle": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -2381,20 +2409,6 @@
     "altSources": [],
     "category": "ai-security",
     "publishedAt": "2026-12-05T17:28:53.000Z",
-    "fetchedAt": "2026-12-05T20:24:18.702Z"
-  },
-  {
-    "slug": "gl-inet-used-reverse-shells-to-access-customer-routers-2026-12-05",
-    "title": "GL.iNet used reverse shells to access customer routers",
-    "originalTitle": "GL.iNet admits using reverse shells on routers during breach response",
-    "summary": "Audit GL.iNet routers for unexpected reverse-shell connections, disable remote admin, update firmware, rotate credentials, and reassess whether vendor-initiated access fits client policy.",
-    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-05T15:05:15.000Z",
     "fetchedAt": "2026-12-05T20:24:18.702Z"
   }
 ]
