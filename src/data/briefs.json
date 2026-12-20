@@ -1,5 +1,55 @@
 [
   {
+    "slug": "2026-12-20",
+    "date": "2026-12-20",
+    "title": "Patch Now: Mitel and Acronis hit, Linux TCP flaw, GitHub lures",
+    "intro": "Exploit activity is spiking across comms, kernels, and hosting. Prioritize Mitel MiCollab, Linux kernels, and Acronis cPanel, then brief your devs and users.",
+    "items": [
+      {
+        "heading": "Mitel MiCollab flaws added to KEV, actively exploited",
+        "body": "CISA added eight actively exploited flaws to its KEV list, and Mitel MiCollab is in the batch. If you run MiCollab, apply Mitel updates immediately, reduce or remove internet exposure where possible, and hunt logs for suspicious access or admin actions.",
+        "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "patch-now-actively-exploited-mitel-micollab-flaws-in-kev-2026-12-20"
+      },
+      {
+        "heading": "Linux TCP bug triggers even without MPTCP, update to October fix",
+        "body": "Google showed a critical TCP bug can be triggered over a single normal connection even with Multipath TCP disabled, so the blast radius is larger than many assumed. Update kernels to the October fix across fleets and schedule reboots, starting with internet facing systems.",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "linux-tcp-bug-exploitable-without-mptcp-patch-now-2026-12-19"
+      },
+      {
+        "heading": "Acronis cPanel Backup plugin under active exploit",
+        "body": "CISA says two high severity bugs in the Acronis Backup plugin for cPanel and WHM on Linux are being exploited against hosting servers right now. Patch or disable the plugin immediately and audit for privilege escalation signs on affected hosts.",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-acronis-cpanel-backup-plugin-flaws-under-active-exploit-2026-12-19"
+      },
+      {
+        "heading": "Malicious GitHub issue “fixes” drop malware",
+        "body": "Attackers are posting tailored issue comments that look like fixes but spin up PowerShell and install malware, seen even on repos for OpenAI and Anthropic. Do not run commands from comments, require maintainer reviewed PRs, and execute untrusted steps in an isolated environment.",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "attackers-post-fake-github-fixes-that-install-malware-2026-12-19"
+      },
+      {
+        "heading": "Fake “Meta Muse” iOS apps steal Facebook accounts",
+        "body": "Lookalike apps on the App Store are hijacking Facebook accounts despite 2FA. Warn users, MDM remove any Meta Muse lookalikes, rotate credentials, and review ad account activity for abuse.",
+        "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "fake-meta-muse-apps-on-app-store-steal-facebook-accounts-2026-12-19"
+      }
+    ],
+    "signOff": "Coffee helps, but patching helps more. See you after the reboot.",
+    "generatedAt": "2026-12-20T17:49:30.424Z"
+  },
+  {
     "slug": "2026-12-19",
     "date": "2026-12-19",
     "title": "Patch Priority: Linux TCP, cPanel plugin, and fake fixes",
@@ -2048,79 +2098,5 @@
     ],
     "signOff": "Patch first, caffeinate second.",
     "generatedAt": "2026-11-17T21:48:19.782Z"
-  },
-  {
-    "slug": "2026-11-16",
-    "date": "2026-11-16",
-    "title": "AI speeds offense, patch windows shrink, fix the fires",
-    "intro": "Two internet-facing bugs are getting hammered, AI is shortening your patch runway, and Microsoft dropped both a fix and a deadline. Triage fast and keep an eye on anything exposed.",
-    "items": [
-      {
-        "heading": "Unauth RCE in LiteLLM and Starlette probed",
-        "body": "Scans for CVE-2026-42271 and CVE-2026-48710 are active, and the bugs can be chained into unauthenticated remote code execution. If you expose LiteLLM or Starlette to the internet, patch immediately or take them off the public web. Review logs for probing and lock down any admin interfaces.",
-        "url": "https://isc.sans.edu/diary/rss/33522",
-        "source": "SANS ISC",
-        "category": "vulnerabilities",
-        "storySlug": "litellm-starlette-cves-probed-unauth-rce-chain-exists-2026-11-16"
-      },
-      {
-        "heading": "NoisyTCP can crash Linux web and SSH servers",
-        "body": "An 11-year-old Linux TCP bug lets remote attackers crash services like Nginx, Apache, and SSH on default configs across most distributions. Expect stability hits if you delay, so prioritize kernel updates or vendor mitigations. Reduce exposure where you can until patched.",
-        "url": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "noisytcp-bug-can-crash-linux-web-and-ssh-servers-2026-11-16"
-      },
-      {
-        "heading": "Barracuda cloud breach involves stolen key and AI tooling",
-        "body": "Barracuda reports a cloud breach where attackers used a stolen key and AI tooling to gain access. If you run Barracuda services, follow the incident guidance, rotate cloud keys, and audit access logs for suspicious activity. Treat credentials as compromised until proven otherwise.",
-        "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "barracuda-cloud-breach-tied-to-artex-ai-attack-2026-11-16"
-      },
-      {
-        "heading": "Deploy OOB fixes for Windows activation issues",
-        "body": "Recent Patch Tuesday changes broke some Windows licensing and activation. Microsoft has issued out-of-band updates to restore activation and prevent service disruption. Push these updates now to clean up endpoints before users start filing tickets.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/",
-        "source": "BleepingComputer",
-        "category": "defense",
-        "storySlug": "install-microsoft-s-oob-updates-to-fix-windows-activation-bu-2026-11-16"
-      },
-      {
-        "heading": "M365 outage phish pushes message deletion scare",
-        "body": "Attackers are sending Microsoft 365 outage-themed emails that threaten message deletion to lure clicks. Warn users to ignore the bait, block and report these messages, and verify service status only via the admin portal. Tune filters for the current lures.",
-        "url": "https://www.securityweek.com/microsoft-rules-out-cyberattack-in-outage-warns-of-phishing-campaign/",
-        "source": "SecurityWeek",
-        "category": "threats",
-        "storySlug": "phishers-piggybacked-the-global-m365-outage-to-steal-mail-2026-11-16"
-      },
-      {
-        "heading": "Project Zero cuts disclosure window to 60 then 30 days",
-        "body": "Google Project Zero will move from 90 plus 30 days to a fixed 60-day window in 2027 and 30 days in 2028. The shift responds to AI-accelerated exploitation, meaning vendors and customers must move faster. Tighten patch SLAs and line up maintenance windows ahead of the change.",
-        "url": "https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "project-zero-shrinking-disclosure-window-to-30-days-2026-11-16"
-      },
-      {
-        "heading": "Google says autonomous AI attacks are arriving",
-        "body": "Google warns that autonomous agentic AI frameworks can find and exploit bugs fast. Expect more automation in recon and exploitation, and adjust defenses accordingly. Speed up patching, watch for automation patterns in telemetry, and lock down exposed developer and AI tooling.",
-        "url": "https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "google-autonomous-ai-attacks-are-here-speed-up-defenses-2026-11-16"
-      },
-      {
-        "heading": "Windows Server 2016 loses support in 60 days",
-        "body": "Windows Server 2016 reaches end of support in 60 days, after which security updates stop. That leaves workloads exposed and can push you out of compliance. Schedule migrations and upgrades now while you still have runway.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "windows-server-2016-hits-end-of-support-in-60-days-2026-11-16"
-      }
-    ],
-    "signOff": "Back to the queue. Patch early, breathe often.",
-    "generatedAt": "2026-11-16T22:55:36.503Z"
   }
 ]
