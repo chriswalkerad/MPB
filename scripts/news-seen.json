@@ -1,22 +1,4 @@
 {
-  "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html": "2026-11-20T07:06:59.094Z",
-  "https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/": "2026-11-20T07:06:59.094Z",
-  "https://www.helpnetsecurity.com/2026/11/20/security-dashboards-tips-video/": "2026-11-20T07:06:59.094Z",
-  "https://www.helpnetsecurity.com/2026/11/20/ai-agent-api-security-production/": "2026-11-20T07:06:59.094Z",
-  "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html": "2026-11-20T07:06:59.094Z",
-  "https://www.helpnetsecurity.com/2026/11/20/network-outage-recovery-resilience/": "2026-11-20T07:06:59.094Z",
-  "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/": "2026-11-20T07:06:59.094Z",
-  "https://isc.sans.edu/diary/rss/33538": "2026-11-20T07:06:59.094Z",
-  "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/": "2026-11-20T07:06:59.094Z",
-  "https://www.helpnetsecurity.com/2026/11/20/android-developer-verification-power-users/": "2026-11-20T07:06:59.094Z",
-  "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering": "2026-11-20T07:06:59.094Z",
-  "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/": "2026-11-20T07:06:59.094Z",
-  "https://therecord.media/lawmakers-launch-new-ai-safety-caucus": "2026-11-20T07:06:59.094Z",
-  "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/": "2026-11-20T07:06:59.094Z",
-  "https://simonwillison.net/2026/Nov/19/postgresql-19/": "2026-11-20T07:06:59.094Z",
-  "https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/": "2026-11-20T07:06:59.094Z",
-  "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached": "2026-11-20T07:06:59.094Z",
-  "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell": "2026-11-20T07:06:59.094Z",
   "https://therecord.media/container-store-restores-systems-cyberattack": "2026-11-20T20:08:04.450Z",
   "https://simonwillison.net/2026/Nov/20/ravi-vakil/": "2026-11-20T20:08:04.450Z",
   "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/": "2026-11-20T20:08:04.450Z",
@@ -1348,5 +1330,7 @@
   "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/": "2026-12-19T16:58:22.052Z",
   "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/": "2026-12-19T16:58:22.052Z",
   "https://simonwillison.net/2026/Dec/19/datasette-io/": "2026-12-20T04:52:35.532Z",
-  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": "2026-12-20T04:52:35.532Z"
+  "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": "2026-12-20T04:52:35.532Z",
+  "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/": "2026-12-20T12:03:14.627Z",
+  "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/": "2026-12-20T12:03:14.627Z"
 }

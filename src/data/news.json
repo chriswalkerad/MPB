@@ -1,5 +1,19 @@
 [
   {
+    "slug": "patch-now-actively-exploited-mitel-micollab-flaws-in-kev-2026-12-20",
+    "title": "Patch now: actively exploited Mitel MiCollab flaws in KEV",
+    "originalTitle": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "summary": "Run Mitel MiCollab, patch immediately, CISA added eight actively exploited flaws to KEV, apply Mitel updates, restrict internet exposure, and hunt for suspicious access.",
+    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-20T11:00:00.000Z",
+    "fetchedAt": "2026-12-20T12:03:14.627Z"
+  },
+  {
     "slug": "attackers-post-fake-github-fixes-that-install-malware-2026-12-19",
     "title": "Attackers post fake GitHub fixes that install malware",
     "originalTitle": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
