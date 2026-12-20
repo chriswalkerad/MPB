@@ -2359,56 +2359,5 @@
     "category": "threats",
     "publishedAt": "2026-12-06T15:13:25.000Z",
     "fetchedAt": "2026-12-06T20:25:37.720Z"
-  },
-  {
-    "slug": "mixpanel-breach-via-third-party-flaw-rotate-keys-now-2026-12-05",
-    "title": "Mixpanel breach via third-party flaw, rotate keys now",
-    "originalTitle": "Mixpanel discloses new security breach impacting customers",
-    "summary": "Mixpanel says attackers exploited a third-party vulnerability to access its systems, so rotate Mixpanel tokens and secrets, review audit logs, and watch for suspicious project or webhook activity.",
-    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-05T20:33:30.000Z",
-    "fetchedAt": "2026-12-06T07:24:37.953Z"
-  },
-  {
-    "slug": "ai-labs-flag-weaknesses-in-widely-used-internet-cryptography-2026-12-05",
-    "title": "AI labs flag weaknesses in widely used internet cryptography",
-    "originalTitle": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-    "summary": "Monitor vendor and CISA guidance, prefer modern TLS suites, disable obsolete ciphers, and plan rapid updates as affected cryptographic components are evaluated and deprecated.",
-    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-      },
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-12-05T19:29:11.000Z",
-    "fetchedAt": "2026-12-05T20:24:18.702Z"
-  },
-  {
-    "slug": "fbi-attackers-using-autonomous-ai-to-speed-intrusions-2026-12-05",
-    "title": "FBI: Attackers using autonomous AI to speed intrusions",
-    "originalTitle": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "summary": "Expect faster, more automated intrusion campaigns, tighten rate limits, logging and MFA, and review protections against automated recon and credential stuffing on internet-facing services.",
-    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-05T17:28:53.000Z",
-    "fetchedAt": "2026-12-05T20:24:18.702Z"
   }
 ]
