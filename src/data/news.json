@@ -126,6 +126,20 @@
     "fetchedAt": "2026-12-18T21:54:57.039Z"
   },
   {
+    "slug": "plan-your-post-quantum-crypto-migration-now-2026-12-18",
+    "title": "Plan your post-quantum crypto migration now",
+    "originalTitle": "How CISOs Are Compressing Post-Quantum Migration Plans",
+    "summary": "Inventory where cryptography is used, engage vendors on PQC timelines, pilot NIST algorithms, and set phased migrations to avoid breakage as clients ask about quantum risk.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-18T20:11:56.000Z",
+    "fetchedAt": "2026-12-20T17:16:09.979Z"
+  },
+  {
     "slug": "1password-browser-bug-can-leak-emails-and-card-data-when-unl-2026-12-18",
     "title": "1Password browser bug can leak emails and card data when unlocked",
     "originalTitle": "Side-channel attack could leak 1Password vault data to any site",
@@ -2358,20 +2372,6 @@
     "altSources": [],
     "category": "ai-security",
     "publishedAt": "2026-12-06T17:23:14.000Z",
-    "fetchedAt": "2026-12-06T20:25:37.720Z"
-  },
-  {
-    "slug": "monash-ivf-breach-exposes-sensitive-patient-and-treatment-da-2026-12-06",
-    "title": "Monash IVF breach exposes sensitive patient and treatment data",
-    "originalTitle": "Monash IVF data breach exposes fertility, patient data",
-    "summary": "Australian fertility provider reports data theft affecting patient health and treatment info, so healthcare MSPs should check client exposure, update incident comms and tighten access and backup protections.",
-    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-06T15:13:25.000Z",
     "fetchedAt": "2026-12-06T20:25:37.720Z"
   }
 ]
