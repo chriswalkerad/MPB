@@ -1,5 +1,117 @@
 [
   {
+    "slug": "china-linked-attackers-weaponize-ai-agents-against-290-organ-2026-12-21",
+    "title": "China-linked attackers weaponize AI agents against 290 organizations",
+    "originalTitle": "China-linked attackers used AI agents to target nearly 300 organizations",
+    "summary": "CrowdStrike and Okta report ARTEX agentic AI used by Vapor Panda for scaled recon and phishing, so harden identity monitoring, MFA fatigue defenses, and user training for AI-personalized lures.",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-21T14:34:12.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "patch-apache-traffic-server-now-39-vulnerabilities-fixed-2026-12-21",
+    "title": "Patch Apache Traffic Server now, 39 vulnerabilities fixed",
+    "originalTitle": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+    "summary": "If you run ATS as a cache or proxy, update to the latest release immediately, several important bugs are exposed at the edge and could enable crashes or compromise.",
+    "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-21T13:10:55.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "nearly-5-000-fake-ai-agent-skills-pushed-a-windows-infosteal-2026-12-21",
+    "title": "Nearly 5,000 fake AI agent skills pushed a Windows infostealer",
+    "originalTitle": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+    "summary": "Treat agent skills like code, pin trusted sources, review before install, isolate coding agents, and audit any skills pulled from skills.sh during the manipulated rankings surge.",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-21T12:29:54.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "ci-pipelines-ran-attacker-code-from-unmerged-prs-secrets-at-2026-12-21",
+    "title": "CI pipelines ran attacker code from unmerged PRs, secrets at risk",
+    "originalTitle": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+    "summary": "Reconfigure CI to not run forks or untrusted PR jobs with secrets, use required reviewers and OIDC, and rotate any tokens exposed in recent test builds.",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-21T12:21:36.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "uk-tax-agency-hacked-via-unpatched-weblogic-8-5-million-affe-2026-12-21",
+    "title": "UK tax agency hacked via unpatched WebLogic, 8.5 million affected",
+    "originalTitle": "British Tax Agency Data Breach Impacts 8.5 Million",
+    "summary": "Inventory and patch or isolate any Oracle WebLogic immediately, disable public consoles, and hunt for exploitation if you lagged on 2023 fixes for known remote code execution flaws.",
+    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T10:40:10.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "unrevoked-third-party-credential-led-to-native-instruments-b-2026-12-21",
+    "title": "Unrevoked third-party credential led to Native Instruments breach",
+    "originalTitle": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+    "summary": "Audit and revoke stale vendor and contractor access, enforce short-lived credentials with rotation and logging, and review account data access around December 1 for suspicious copying.",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T08:28:26.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "fbi-north-korea-is-posing-as-a-blockchain-firm-to-phish-devo-2026-12-21",
+    "title": "FBI: North Korea is posing as a blockchain firm to phish DevOps",
+    "originalTitle": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+    "summary": "Warn engineers about fake recruiters and projects, lock down code signing keys and CI/CD access, and verify packages and tooling from known sources before installing.",
+    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T07:27:23.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
+    "slug": "redamon-free-ai-driven-pentest-framework-you-can-run-locally-2026-12-21",
+    "title": "RedAmon: free AI-driven pentest framework you can run locally",
+    "originalTitle": "RedAmon: Open-source AI penetration testing",
+    "summary": "For automated checks with exploit attempts and code fix suggestions, try RedAmon in Docker with your chosen model, and keep testing safely off production systems.",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-21T06:30:56.000Z",
+    "fetchedAt": "2026-12-21T15:01:12.386Z"
+  },
+  {
     "slug": "staff-are-pasting-sensitive-data-into-ai-tools-often-persona-2026-12-21",
     "title": "Staff are pasting sensitive data into AI tools, often personal ones",
     "originalTitle": "Signs of sensitive data keep turning up in workplace AI prompts",
@@ -2229,135 +2341,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-07T17:50:04.000Z",
     "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "doordash-breach-data-fuels-phishing-prep-users-and-filters-2026-12-07",
-    "title": "DoorDash breach data fuels phishing, prep users and filters",
-    "originalTitle": "DoorDash hack allegedly exposed 274 million email addresses",
-    "summary": "With 274 million email addresses reportedly added to Have I Been Pwned from the DoorDash hack, expect phishing spikes, tighten inbound filtering, and remind users not to reuse passwords.",
-    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-07T14:51:42.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "patch-teamviewer-now-critical-rce-chain-fixed-2026-12-07",
-    "title": "Patch TeamViewer now, critical RCE chain fixed",
-    "originalTitle": "TeamViewer urges customers to patch max severity RCE chain",
-    "summary": "TeamViewer released fixes for a maximum severity vulnerability chain allowing remote code execution over the network, so update all clients and servers immediately, disable unused services, and audit access logs.",
-    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-07T12:21:42.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "cisa-azure-api-management-flaw-exploited-rotate-keys-2026-12-07",
-    "title": "CISA: Azure API Management flaw exploited, rotate keys",
-    "originalTitle": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-    "summary": "An Azure API Management bug letting unauthenticated attackers perform admin actions has been exploited, so rotate API keys, audit APIM roles and logs, and apply Microsoft’s mitigations immediately.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-07T09:34:17.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "exchange-owa-zero-day-actively-exploited-apply-mitigations-2026-12-07",
-    "title": "Exchange OWA zero-day actively exploited, apply mitigations",
-    "originalTitle": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-    "summary": "Unpatched XSS in on-prem Exchange OWA is being exploited via crafted emails, so apply Microsoft's mitigations now, enable URL rewrite, enforce MFA, and monitor OWA logs for suspicious session hijacks.",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/"
-      },
-      {
-        "name": "CISA Advisories",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-07T08:30:41.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "exchange-zero-day-under-active-attack-no-patch-yet-2026-12-07",
-    "title": "Exchange zero-day under active attack, no patch yet",
-    "originalTitle": "Microsoft Warns of Exploited Exchange Zero-Day",
-    "summary": "Prioritize defenses for on-prem Exchange, Microsoft reports an OWA zero-day is being exploited, so apply their mitigations now, restrict external OWA access where possible, and monitor mailboxes for abuse.",
-    "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-07T07:48:45.000Z",
-    "fetchedAt": "2026-12-07T07:59:17.197Z"
-  },
-  {
-    "slug": "new-zizmor-tool-scans-github-actions-for-security-bugs-2026-12-07",
-    "title": "New Zizmor tool scans GitHub Actions for security bugs",
-    "originalTitle": "Zizmor: Open-source static analysis tool for CI/CD systems",
-    "summary": "Tighten CI/CD hygiene, Zizmor audits GitHub Actions, Dependabot, and pre-commit configs from code alone, catching risky workflows and secret exposures before attackers do.",
-    "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-07T06:00:06.000Z",
-    "fetchedAt": "2026-12-07T07:59:17.197Z"
-  },
-  {
-    "slug": "researchers-bypass-ai-agent-safeguards-via-plan-and-memory-2026-12-07",
-    "title": "Researchers bypass AI agent safeguards via plan and memory",
-    "originalTitle": "Want an AI agent to do something it refused? Put the request in its plan",
-    "summary": "Treat agent plans, system prompts, and memory as untrusted input, tests show models can execute harmful instructions embedded in their own artifacts, so add validation, approvals, and isolation.",
-    "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-07T05:30:09.000Z",
-    "fetchedAt": "2026-12-07T07:59:17.197Z"
   }
 ]
