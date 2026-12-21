@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-21",
+    "date": "2026-12-21",
+    "title": "AI-fueled lures, edge patches, and CI pitfalls",
+    "intro": "Busy morning. Attackers are leaning on AI and old flaws, and your pipelines are in the blast radius.",
+    "items": [
+      {
+        "heading": "China-linked AI agents hit 290 orgs",
+        "body": "CrowdStrike and Okta report that Vapor Panda is using an agentic AI system, ARTEX, to automate recon and pump out highly tailored phishing across 290 organizations. Expect more convincing messages and more identity noise. Tighten identity monitoring, harden MFA fatigue defenses, and refresh user training for AI-personalized lures.",
+        "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "china-linked-attackers-weaponize-ai-agents-against-290-organ-2026-12-21"
+      },
+      {
+        "heading": "UK tax agency breached via unpatched WebLogic",
+        "body": "An unpatched Oracle WebLogic instance led to a breach affecting 8.5 million people at the UK tax agency. If you lagged on 2023 WebLogic RCE fixes, you may be exposed. Inventory and patch or isolate WebLogic now, disable public consoles, and hunt for exploitation.",
+        "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "uk-tax-agency-hacked-via-unpatched-weblogic-8-5-million-affe-2026-12-21"
+      },
+      {
+        "heading": "Patch Apache Traffic Server, 39 flaws fixed",
+        "body": "Apache Traffic Server shipped fixes for 39 vulnerabilities. Because ATS often sits at the edge as a cache or proxy, these bugs can translate into crashes or compromise at your front door. Update to the latest release immediately, especially for edge deployments.",
+        "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "patch-apache-traffic-server-now-39-vulnerabilities-fixed-2026-12-21"
+      },
+      {
+        "heading": "CI ran unmerged PR code, secrets exposed",
+        "body": "Some CI configurations executed attacker code from unmerged pull requests, putting secrets at risk. If your pipelines run forks or untrusted PRs with credentials, you are in the blast zone. Reconfigure to avoid running secrets on untrusted jobs, use required reviewers and OIDC, and rotate any tokens exposed in recent builds.",
+        "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+        "source": "The Hacker News",
+        "category": "defense",
+        "storySlug": "ci-pipelines-ran-attacker-code-from-unmerged-prs-secrets-at-2026-12-21"
+      },
+      {
+        "heading": "5,000 fake AI agent skills spread a Windows infostealer",
+        "body": "Nearly 5,000 bogus agent skills were pushed during a manipulated rankings surge, steering installs that delivered a Windows infostealer. Treat agent skills like code. Pin trusted sources, review before install, isolate coding agents, and audit anything pulled from skills.sh during the surge.",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "source": "The Hacker News",
+        "category": "ai-security",
+        "storySlug": "nearly-5-000-fake-ai-agent-skills-pushed-a-windows-infosteal-2026-12-21"
+      },
+      {
+        "heading": "FBI: North Korea impersonates blockchain firm to phish DevOps",
+        "body": "The FBI warns that North Korean operators are posing as a blockchain company to phish engineers. Expect fake recruiters and project invites aimed at your toolchain. Lock down code signing keys and CI/CD access, and verify packages and tooling come from known sources before installing.",
+        "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "fbi-north-korea-is-posing-as-a-blockchain-firm-to-phish-devo-2026-12-21"
+      },
+      {
+        "heading": "Stale vendor access led to Native Instruments breach",
+        "body": "An unrevoked third party credential enabled a breach at Native Instruments. Stale vendor access is a common blind spot. Audit and revoke old vendor and contractor accounts, enforce short-lived credentials with rotation and logging, and review account data access around December 1 for suspicious copying.",
+        "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+        "source": "Help Net Security",
+        "category": "threats",
+        "storySlug": "unrevoked-third-party-credential-led-to-native-instruments-b-2026-12-21"
+      },
+      {
+        "heading": "RedAmon, a local AI-driven pentest assistant",
+        "body": "RedAmon is a free framework that automates checks, attempts exploits, and suggests fixes using your chosen model, all running locally. Handy for quick assessments without shipping data to the cloud. Spin it up in Docker and keep testing safely off production systems.",
+        "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "redamon-free-ai-driven-pentest-framework-you-can-run-locally-2026-12-21"
+      }
+    ],
+    "signOff": "Ship the patches, lock down CI, then tame the printer.",
+    "generatedAt": "2026-12-21T21:42:12.525Z"
+  },
+  {
     "slug": "2026-12-20",
     "date": "2026-12-20",
     "title": "Patch Now: Mitel and Acronis hit, Linux TCP flaw, GitHub lures",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Patch what you can now, then grab coffee and watch the logs.",
     "generatedAt": "2026-11-18T21:27:39.776Z"
-  },
-  {
-    "slug": "2026-11-17",
-    "date": "2026-11-17",
-    "title": "AI agents join the kill chain, patch piles grow",
-    "intro": "Attackers are leaning on automation while hammering remote tools, and vendors are shipping fixes you cannot skip. Prioritize identity hardening and patch cycles before tickets start flying.",
-    "items": [
-      {
-        "heading": "N-central zero-days exploited, legacy APIs axed",
-        "body": "N-able pushed fixes for 17 zero-days in N-central and is retiring old APIs. Active exploitation means MSP tenants are at risk if you lag. Patch N-central now, remove dependencies on deprecated interfaces, and audit for suspicious use of those legacy endpoints.",
-        "url": "https://www.securityweek.com/n-able-kills-legacy-apis-patches-17-n-central-zero-days/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "n-able-patches-17-n-central-zero-days-kills-legacy-apis-2026-11-17"
-      },
-      {
-        "heading": "ScreenConnect exploited for a month",
-        "body": "Attackers have been probing and exploiting CVE-2026-84869 in ScreenConnect, with over 688,000 exploit requests hitting more than 40 servers. Remote management tooling is a prime pivot, so exposure here is costly. Patch immediately and review guest-pushed files and recent sessions for tampering.",
-        "url": "https://www.securityweek.com/msp-screenconnect-servers-targeted-in-month-long-campaign/",
-        "source": "SecurityWeek",
-        "category": "threats",
-        "storySlug": "screenconnect-servers-hit-in-month-long-exploit-campaign-2026-11-17"
-      },
-      {
-        "heading": "M365 session cookies replayed by kits",
-        "body": "Huntress reports kits like EvilTokens can reuse captured Microsoft 365 session cookies to bypass logins. If an attacker gets a token, MFA does not help after the fact. Lock down token theft paths, enforce reauthentication on risky sessions, kill active sessions on suspect accounts, and follow the shared detection and containment guidance.",
-        "url": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "phishing-kits-now-replay-microsoft-365-sessions-2026-11-17"
-      },
-      {
-        "heading": "Java updates out, OpenJDK RCE reported",
-        "body": "Oracle released Java SE updates, and there are reports of a critical OpenJDK CVE-2026-114938 that could enable remote code execution in downstream stacks. Java is everywhere, from endpoints to servers, so delay increases blast radius. Stage, test, and roll out the updates across fleets and track any vendor advisories tied to this CVE.",
-        "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "oracle-ships-java-fixes-critical-openjdk-rce-reported-2026-11-17"
-      },
-      {
-        "heading": "Fireworks key breach exposes Cursor, Uber data",
-        "body": "A compromised Fireworks key let attackers pull Cursor data and exposed nearly 150,000 Uber driver records. Third party AI integrations can quietly become your weakest link. Inventory these connections, rotate credentials, tighten scopes, and review access logs for unusual pulls through AI services.",
-        "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-        "source": "Dark Reading",
-        "category": "ai-security",
-        "storySlug": "fireworks-breach-ripples-cursor-and-uber-data-exposed-2026-11-17"
-      },
-      {
-        "heading": "AI agents now in live intrusions",
-        "body": "Google is seeing attackers chain autonomous AI agents into real intrusion workflows. That speeds up recon and exploitation and shortens your window to detect. Restrict what agents can touch, monitor automation closely, and tighten patch SLAs as weaponization accelerates.",
-        "url": "https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage",
-        "source": "The Record",
-        "category": "ai-security",
-        "storySlug": "google-ai-agents-are-automating-live-intrusions-2026-11-17"
-      },
-      {
-        "heading": "Optimizely flaw used to plant malware",
-        "body": "An Optimizely Web issue let attackers inject JavaScript to serve malware to site visitors. If your web properties rely on these scripts, you may have unknowingly delivered payloads. Rotate keys, update Optimizely scripts, and comb recent web traffic and content delivery logs for anomalies.",
-        "url": "https://www.securityweek.com/optimizely-vulnerability-exploited-to-serve-malware-on-major-websites/",
-        "source": "SecurityWeek",
-        "category": "threats",
-        "storySlug": "optimizely-flaw-used-to-plant-malware-on-major-sites-2026-11-17"
-      },
-      {
-        "heading": "macOS tightens app permissions for AI agents",
-        "body": "Apple’s macOS 27.3 splits Device Control and Full Disk Access with more transparent prompts. That helps limit what AI agents can reach by design. Test updated profiles in your MDM, adjust permissions to least privilege, and plan rollout to keep AI-assist tools from overreaching.",
-        "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "apple-adds-tighter-macos-app-permissions-for-ai-agents-2026-11-17"
-      }
-    ],
-    "signOff": "Patch first, caffeinate second.",
-    "generatedAt": "2026-11-17T21:48:19.782Z"
   }
 ]
