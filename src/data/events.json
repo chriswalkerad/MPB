@@ -23127,5 +23127,77 @@
     "url": "https://cybersecuritysummit.com/summits/",
     "source": "Cybersecurity Summit",
     "description": "A one-day in-person summit in New York that connects senior security leaders with leading cyber solution providers. Pack your questions and your walking shoes."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Salt Lake City 2027",
+    "slug": "the-official-cybersecurity-summit-salt-lake-city-2027",
+    "date": "2027-06-01T09:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Salt Lake City",
+    "state": "UT",
+    "region": "southwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "One-day in-person summit connecting security leaders with leading cyber solution providers in Salt Lake City. If you want practical sessions and peer networking, this one runs a full day."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: San Diego 2027",
+    "slug": "the-official-cybersecurity-summit-san-diego-2027-2",
+    "date": "2027-08-01T09:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "San Diego",
+    "state": "CA",
+    "region": "west-coast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "The Official Cybersecurity Summit brings its one-day program to San Diego. Expect a packed agenda and plenty of chances to swap tactics with peers."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Detroit 2027",
+    "slug": "the-official-cybersecurity-summit-detroit-2027",
+    "date": "2027-08-17T09:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Detroit",
+    "state": "MI",
+    "region": "midwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "A full-day cybersecurity summit at the Detroit Marriott focused on real-world strategies and solutions. Good fit for practitioners who like substance over fluff."
+  },
+  {
+    "name": "The Official Cybersecurity Summit: Silicon Valley 2027",
+    "slug": "the-official-cybersecurity-summit-silicon-valley-2027-2",
+    "date": "2027-08-19T09:00:00",
+    "type": "conference",
+    "format": "in-person",
+    "city": "Santa Clara",
+    "state": "CA",
+    "region": "west-coast",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://cybersecuritysummit.com/summits/",
+    "source": "Cybersecurity Summit",
+    "description": "This one-day summit lands at the Santa Clara Marriott for a concentrated dose of security talks and vendor insights. Show up ready to learn and compare notes with your Bay Area peers."
   }
 ]
