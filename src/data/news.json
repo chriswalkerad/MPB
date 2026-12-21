@@ -1,5 +1,47 @@
 [
   {
+    "slug": "staff-are-pasting-sensitive-data-into-ai-tools-often-persona-2026-12-21",
+    "title": "Staff are pasting sensitive data into AI tools, often personal ones",
+    "originalTitle": "Signs of sensitive data keep turning up in workplace AI prompts",
+    "summary": "Lock down AI use with SSO, DLP, logging, and clear policy, many employees are feeding sensitive files into chatbots and a quarter use free or personal accounts.",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-21T05:00:17.000Z",
+    "fetchedAt": "2026-12-21T05:28:01.705Z"
+  },
+  {
+    "slug": "patch-keycloak-now-exploited-auth-bypass-hijacks-accounts-2026-12-21",
+    "title": "Patch Keycloak now, exploited auth bypass hijacks accounts",
+    "originalTitle": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "summary": "Update or mitigate Keycloak immediately, an active authentication bypass lets attackers take over accounts, including admins, without passwords or MFA, and you should audit access logs.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-21T03:53:54.000Z",
+    "fetchedAt": "2026-12-21T05:28:01.705Z"
+  },
+  {
+    "slug": "github-code-scanning-now-flags-weak-crypto-by-default-2026-12-21",
+    "title": "GitHub code scanning now flags weak crypto by default",
+    "originalTitle": "GitHub AI Scan now flags weak cryptography by default",
+    "summary": "Turn on GitHub code scanning and review new AI Scan alerts, it now highlights weak algorithms and misconfigurations so you can replace legacy crypto and tighten settings.",
+    "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-21T03:34:26.000Z",
+    "fetchedAt": "2026-12-21T05:28:01.705Z"
+  },
+  {
     "slug": "patch-now-actively-exploited-mitel-micollab-flaws-in-kev-2026-12-20",
     "title": "Patch now: actively exploited Mitel MiCollab flaws in KEV",
     "originalTitle": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -2317,61 +2359,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-07T05:30:09.000Z",
     "fetchedAt": "2026-12-07T07:59:17.197Z"
-  },
-  {
-    "slug": "wireshark-5-0-ships-update-your-packet-sniffers-2026-12-06",
-    "title": "Wireshark 5.0 ships, update your packet sniffers",
-    "originalTitle": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-    "summary": "Update analyst workstations, Wireshark 5.0 is a major release with fixes and changes, so review notes, test plugin compatibility, and update lab images and toolchains.",
-    "url": "https://isc.sans.edu/diary/rss/33578",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-06T21:21:01.000Z",
-    "fetchedAt": "2026-12-07T07:59:17.197Z"
-  },
-  {
-    "slug": "liberty-mutual-probes-vendor-breach-after-hackers-email-cust-2026-12-06",
-    "title": "Liberty Mutual probes vendor breach after hackers email customers",
-    "originalTitle": "Liberty Mutual investigates data breach after hackers email customers",
-    "summary": "Warn clients about targeted phishing, a third-party breach led to customer data extortion emails from Redwire, so validate messages, reset exposed credentials, and enable account monitoring.",
-    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-06T21:01:30.000Z",
-    "fetchedAt": "2026-12-07T07:59:17.197Z"
-  },
-  {
-    "slug": "principal-financial-group-takes-systems-offline-after-cybera-2026-12-06",
-    "title": "Principal Financial Group takes systems offline after cyberattack",
-    "originalTitle": "Principal Financial Group hit by cyberattack, takes systems offline",
-    "summary": "Expect customer-facing outages as Principal investigates a breach, so prepare to field client questions and review exposure if your services or funds run through Principal.",
-    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-06T18:36:49.000Z",
-    "fetchedAt": "2026-12-06T20:25:37.720Z"
-  },
-  {
-    "slug": "fbi-automate-defenses-to-counter-ai-driven-attacks-2026-12-06",
-    "title": "FBI: Automate defenses to counter AI-driven attacks",
-    "originalTitle": "FBI urges automated defenses against AI-powered cyberattacks",
-    "summary": "FBI warns attackers are using AI to speed phishing, credential attacks and intrusion, urging orgs to automate detection and response and harden MFA, logging and phishing controls.",
-    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-06T17:23:14.000Z",
-    "fetchedAt": "2026-12-06T20:25:37.720Z"
   }
 ]
