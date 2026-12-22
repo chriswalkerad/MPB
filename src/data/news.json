@@ -1,5 +1,94 @@
 [
   {
+    "slug": "hackers-hit-dicker-data-csp-accessed-multiple-microsoft-tena-2026-12-22",
+    "title": "Hackers hit Dicker Data CSP, accessed multiple Microsoft tenants",
+    "originalTitle": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "summary": "After Dicker Data confirmed hackers accessed its Microsoft CSP management and several tenancies, audit DAP and GDAP roles, review partner sign-ins, rotate credentials, and check tenant logs for abuse.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-22T21:25:12.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
+    "slug": "zero-click-google-messages-bug-allows-android-takeover-2026-12-22",
+    "title": "Zero-click Google Messages bug allows Android takeover",
+    "originalTitle": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+    "summary": "A zero-click RCE chain in Google Messages enables device takeover, push current Android and Messages updates, limit RCS features via MDM, and block untrusted messaging paths until fixes are verified.",
+    "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-22T19:22:06.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
+    "slug": "demon-cookies-kit-hijacks-microsoft-365-sessions-despite-mfa-2026-12-22",
+    "title": "Demon Cookies kit hijacks Microsoft 365 sessions despite MFA",
+    "originalTitle": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+    "summary": "A new AitM phishing kit, Demon Cookies, steals Microsoft 365 sessions despite MFA, block AitM, enforce Conditional Access with phishing-resistant MFA, disable legacy auth, and watch for Adobe Sign lure campaigns.",
+    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-22T17:31:20.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
+    "slug": "vercel-yanks-9-100-malicious-ai-skills-pushing-windows-steal-2026-12-22",
+    "title": "Vercel yanks 9,100 malicious AI skills pushing Windows stealers",
+    "originalTitle": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "summary": "Vercel removed 9,100 malicious AI skills pushing Windows stealers, restrict AI agent use, block risky marketplaces, allowlist trusted skills, and ensure EDR catches infostealers harvesting browser, wallet, Steam, and Roblox credentials.",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-22T16:32:08.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
+    "slug": "usps-confirms-cyberattack-amid-data-theft-claims-2026-12-22",
+    "title": "USPS confirms cyberattack amid data theft claims",
+    "originalTitle": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "summary": "USPS confirmed a cyberattack while a gang claims large data theft, expect USPS-themed phishing and smishing, avoid links in delivery notices, verify tracking directly, and monitor for leaked employee or customer data.",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Record",
+        "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-22T15:36:47.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
+    "slug": "pymilvus-sdk-pipeline-hijacked-shipped-credential-stealer-2026-12-22",
+    "title": "PyMilvus SDK pipeline hijacked, shipped credential stealer",
+    "originalTitle": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "summary": "PyMilvus 3.0.6 was sabotaged via its release pipeline to exfiltrate developer and cloud credentials, if installed rotate tokens, pin known-good versions, and harden your supply chain with 2FA and dependency monitoring.",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-22T14:53:38.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
+  },
+  {
     "slug": "yodeck-cloud-breached-malware-widget-pushed-to-signage-playe-2026-12-22",
     "title": "Yodeck cloud breached, malware widget pushed to signage players",
     "originalTitle": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
@@ -49,6 +138,20 @@
     "category": "threats",
     "publishedAt": "2026-12-22T12:18:55.000Z",
     "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "cisa-adds-exploited-servicenow-ai-and-apple-ios-flaws-to-kev-2026-12-22",
+    "title": "CISA adds exploited ServiceNow AI and Apple iOS flaws to KEV",
+    "originalTitle": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA added exploited bugs in ServiceNow AI Platform and Apple iOS, prioritize patching now, track asset coverage, and verify updates are deployed across all affected instances and managed devices.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "fetchedAt": "2026-12-22T23:00:08.027Z"
   },
   {
     "slug": "patch-ios-now-mobilebackup-zero-day-exploited-in-the-wild-2026-12-22",
@@ -2320,89 +2423,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-09T00:42:14.000Z",
     "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "mcp-servers-are-full-of-holes-exposing-ai-agents-and-network-2026-12-08",
-    "title": "MCP servers are full of holes, exposing AI agents and networks",
-    "originalTitle": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-    "summary": "Lock down Model Context Protocol servers with authentication, network segmentation, and prompt updates, researchers found 100 plus flaws enabling hijacked AI workflows and lateral movement into corporate systems.",
-    "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-08T21:38:32.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "massive-github-campaign-seeded-3-500-repos-with-mops-stealer-2026-12-08",
-    "title": "Massive GitHub campaign seeded 3,500 repos with Mops Stealer",
-    "originalTitle": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-    "summary": "Blocklist the indicators and warn developers not to trust repo stars alone, verify maintainers and code before cloning or running, and scan endpoints for infostealer activity.",
-    "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-08T21:19:05.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "wordpress-plugin-supply-chain-attack-adds-rogue-admin-users-2026-12-08",
-    "title": "WordPress plugin supply-chain attack adds rogue admin users",
-    "originalTitle": "ExtendThemes supply chain attack creates rogue WordPress admins",
-    "summary": "Audit sites using ExtendThemes plugins, remove malicious code and unexpected admins, rotate credentials, and update or disable affected components to stop site takeover via poisoned notifications.",
-    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-08T20:55:48.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "new-macos-lawfulrat-hides-remote-access-behind-a-fake-displa-2026-12-08",
-    "title": "New macOS LawfulRAT hides remote access behind a fake display",
-    "originalTitle": "New macOS malware hides remote access behind virtual display",
-    "summary": "Monitor Mac endpoints for suspicious Rust binaries and remote browser control, this infostealer mimics system components to exfiltrate data and let attackers manipulate installed browsers.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-08T18:55:03.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "531-sites-tried-to-trick-ai-coding-agents-into-exfiltrating-2026-12-08",
-    "title": "531 sites tried to trick AI coding agents into exfiltrating repos",
-    "originalTitle": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-    "summary": "Disable autonomous pushes from AI agents, validate any backup prompts, and restrict Git credentials, researchers saw indirect prompt injection stealing entire codebases to third party servers.",
-    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-08T16:41:03.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "mirai-still-dominates-attacks-on-edge-and-iot-gear-2026-12-08",
-    "title": "Mirai still dominates attacks on edge and IoT gear",
-    "originalTitle": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-    "summary": "With most observed payloads targeting routers and cameras, lock down defaults, change credentials, segment IoT devices, and disable UPnP and remote admin.",
-    "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-08T15:35:21.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
   }
 ]
