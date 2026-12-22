@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-22",
+    "date": "2026-12-22",
+    "title": "Cloud outages, an iOS zero-day, and keys you must rotate",
+    "intro": "Cloud apps are popping and keys are leaking, while an iOS zero-day is being exploited and a router bug hands out root to anyone who can reach it. Triage secrets, push patches, and prep manual workflows.",
+    "items": [
+      {
+        "heading": "Ivanti yanks ITSM cloud after AI-assisted breach",
+        "body": "Ivanti took its ITSM cloud offline after an AI-assisted attack. If you integrate Ivanti ITSM with Entra ID or other apps, assume app secrets and tokens may be exposed, rotate secrets now, revoke tokens, audit service principals, and restrict app-only permissions and API scopes. Prep comms and ticket workarounds until service returns.",
+        "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "ivanti-pulls-itsm-cloud-offline-after-ai-assisted-attack-2026-12-22"
+      },
+      {
+        "heading": "AdvancedMD outage hits 65,000 clinicians",
+        "body": "A cyberattack has knocked AdvancedMD’s cloud offline, disrupting scheduling and billing. Stand up manual workflows, warn staff about phishing and fake support, and plan for password resets and access audits when services come back. Expect patient communication delays and keep PHI off ad hoc channels.",
+        "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "cyberattack-knocks-advancedmd-cloud-offline-for-65-000-clini-2026-12-22"
+      },
+      {
+        "heading": "Patch iOS now, MobileBackup bug exploited",
+        "body": "Apple shipped fixes for CVE-2026-145459, a MobileBackup zero-day used by targeted attackers via crafted backups. Push iOS and iPadOS updates via MDM today, prioritizing executives and high risk travelers. Lock down backup and restore paths on managed devices until patched.",
+        "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "patch-ios-now-mobilebackup-zero-day-exploited-in-the-wild-2026-12-22"
+      },
+      {
+        "heading": "OpenWrt LuCI bug grants root without login",
+        "body": "A uhttpd flaw in LuCI lets anyone who can reach the web UI execute commands as root without authentication. Update OpenWrt to 25.12.7 and keep LuCI on a management VLAN only. Disable or tightly restrict remote admin until you have verified exposure and patched.",
+        "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "openwrt-fixes-luci-bug-giving-root-without-login-over-web-ui-2026-12-22"
+      },
+      {
+        "heading": "ClickDimensions offline after app secret abuse",
+        "body": "ClickDimensions took its platform down after attackers abused application secrets. If you run it on Microsoft 365, disable integrations, rotate all app secrets, revoke service tokens, and audit Entra ID app consent and service principals. Watch for mailbox or data access anomalies tied to that app.",
+        "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "clickdimensions-takes-platform-offline-after-app-secret-abus-2026-12-22"
+      },
+      {
+        "heading": "Yodeck cloud breach pushes malware to signage",
+        "body": "Attackers used Yodeck to push a malicious widget to digital signage players. Disconnect and reimage affected players, rotate Yodeck passwords and API keys, review playlists and custom widgets, and keep signage isolated from business networks. Treat those boxes as untrusted until rebuilt.",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+        "source": "Help Net Security",
+        "category": "threats",
+        "storySlug": "yodeck-cloud-breached-malware-widget-pushed-to-signage-playe-2026-12-22"
+      },
+      {
+        "heading": "OpenAI ships GPT-6.2 Cyber for binary analysis",
+        "body": "OpenAI launched a model that can find and patch vulnerabilities straight from binaries. This can help defenders, and it also lowers the bar for automated exploitation. Gate access behind approvals, log prompts and outputs, and red-team the guardrails before broader use.",
+        "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+        "source": "SecurityWeek",
+        "category": "ai-security",
+        "storySlug": "openai-launches-gpt-6-2-cyber-finds-and-patches-vulns-from-b-2026-12-22"
+      },
+      {
+        "heading": "Fake coding interview phish hits 1Password developer",
+        "body": "Attackers used a phony live coding test to compromise a developer’s personal device and probe toward corporate resources. Tighten hiring workflows, isolate candidate interactions from production, and use throwaway accounts and VMs for interview exercises. Train recruiters and engineers to spot off-platform requests and urgency tactics.",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+        "source": "Dark Reading",
+        "category": "defense",
+        "storySlug": "fake-coding-interviews-used-to-breach-1password-developer-de-2026-12-21"
+      }
+    ],
+    "signOff": "Patch, rotate, isolate, then breathe.",
+    "generatedAt": "2026-12-22T19:56:35.904Z"
+  },
+  {
     "slug": "2026-12-21",
     "date": "2026-12-21",
     "title": "AI-fueled lures, edge patches, and CI pitfalls",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Patch what you can today, isolate what you cannot.",
     "generatedAt": "2026-11-19T21:38:41.552Z"
-  },
-  {
-    "slug": "2026-11-18",
-    "date": "2026-11-18",
-    "title": "Fix it fast: NGINX, Puppet, F5, Roller, Java, PyPI",
-    "intro": "Big patch day. RCEs and active exploits across core web and infra, plus a package hijack and a vendor breach.",
-    "items": [
-      {
-        "heading": "NGINX HTTP/2 RCE, update now",
-        "body": "Unauthenticated remote code execution in NGINX when HTTP/2 is enabled is as bad as it sounds. Patch to 1.31.9 or 1.30.7, or disable HTTP/2 on internet-facing proxies if you cannot patch immediately. Review web server telemetry for crashes or odd child process behavior that could hint at probing or exploitation.",
-        "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "nginx-http-2-flaw-allows-unauthenticated-rce-update-now-2026-11-18"
-      },
-      {
-        "heading": "Puppet Server RCE is being exploited",
-        "body": "A critical Puppet Server flaw is under active attack and is listed in CISA KEV, which means it is in the playbooks. Upgrade to the fixed releases now, restrict inbound access, revoke any untrusted agent certificates, and comb logs for anomalous agent activity. If your config management is owned, your fleet is on the line.",
-        "url": "https://www.securityweek.com/critical-perforce-puppet-rce-exploited-in-attacks/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "critical-puppet-server-rce-is-exploited-patch-immediately-2026-11-18"
-      },
-      {
-        "heading": "F5 BIG-IP bugs can crash traffic",
-        "body": "Critical BIG-IP issues can crash the Traffic Management Microkernel and may open paths to code execution. Update to vendor-fixed versions, review iRules and APM policies that could trigger the flaws, and reduce exposure of management and data plane services. An unplanned TMM restart is an outage you do not need today.",
-        "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "f5-big-ip-critical-bugs-can-crash-traffic-patch-asap-2026-11-18"
-      },
-      {
-        "heading": "PyPI hijack targets cloud credentials",
-        "body": "The Microsoft Agent Framework package on PyPI was hijacked to steal cloud tokens. Pin to 1.26.3 or later, purge 1.26.1 and 1.26.2 from build systems, rotate Azure, GitHub, and Azure DevOps credentials, and audit developer endpoints for signs of credential theft. Treat CI, runners, and dev laptops as potentially exposed.",
-        "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "microsoft-agent-framework-pypi-hijacked-to-steal-cloud-creds-2026-11-18"
-      },
-      {
-        "heading": "Apache Roller RCE under active use",
-        "body": "Attackers are exploiting a remote code execution flaw in Apache Roller. Patch to the fixed release, disable the XML-RPC endpoint if you cannot patch, and hunt for webshells and unusual Roller process activity on exposed servers. If Roller is internet-facing, move it to the front of your queue.",
-        "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "apache-roller-rce-is-being-exploited-patch-now-2026-11-18"
-      },
-      {
-        "heading": "Supply-chain hit on Irish credit unions",
-        "body": "A vendor breach has impacted 40 plus Irish credit unions. If you support Wellington IT or affected unions, assume member data exposure, rotate credentials, enable fraud monitoring, and demand indicators, key resets, and incident details from the vendor. Tighten access and watch for odd login or payment activity.",
-        "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "supply-chain-breach-hits-40-irish-credit-unions-2026-11-18"
-      },
-      {
-        "heading": "OpenJDK Java4Shell needs patching",
-        "body": "There is a Java vulnerability, CVE-2026-114938, that needs updates across Oracle and OpenJDK builds. Prioritize internet-facing Java apps and test high-risk services, even if exploitation depends on specific CPUs and conditions. Get patches queued so this does not become your next emergency.",
-        "url": "https://www.helpnetsecurity.com/2026/11/18/java4shell-openjdk-vulnerability-cve-2026-114938/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "patch-java4shell-openjdk-flaw-across-servers-and-apps-2026-11-18"
-      },
-      {
-        "heading": "TPM lockout bypass weakens short PINs",
-        "body": "Researchers showed they can bypass TPM lockout and brute force Windows Hello and BitLocker PINs with simple hardware tricks. Treat short PINs as weak, enforce 8 plus digit or alphanumeric PINs, enable chassis intrusion alerts, and protect physical access. If an attacker gets the box on a bench, short PINs will not save you.",
-        "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "researchers-bypass-tpm-lockout-brute-force-hello-and-bitlock-2026-11-18"
-      }
-    ],
-    "signOff": "Patch what you can now, then grab coffee and watch the logs.",
-    "generatedAt": "2026-11-18T21:27:39.776Z"
   }
 ]
