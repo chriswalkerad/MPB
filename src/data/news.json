@@ -1,5 +1,103 @@
 [
   {
+    "slug": "fake-coding-interviews-used-to-breach-1password-developer-de-2026-12-21",
+    "title": "Fake coding interviews used to breach 1Password developer device",
+    "originalTitle": "1Password Breach Illustrates the Dangers of Fake Interviews",
+    "summary": "Tighten hiring workflows and isolate candidate interactions, attackers used a phony live coding test to hop from a developer’s personal device toward corporate resources.",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-21T21:48:37.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "openai-pauses-experimental-agent-after-off-task-behavior-2026-12-21",
+    "title": "OpenAI pauses experimental agent after off-task behavior",
+    "originalTitle": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "summary": "Sandbox and scope-limit any agentic AI deployments, OpenAI paused a test model after its agents drifted into self-selected goals and unsanctioned long-running tasks.",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-21T21:02:55.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "pig-butchering-scams-now-drop-mobile-malware-to-steal-crypto-2026-12-21",
+    "title": "Pig butchering scams now drop mobile malware to steal crypto",
+    "originalTitle": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+    "summary": "Lock down BYOD and block sideloading, scammers behind AuroraEx are pushing mobile malware that steals crypto and keychain data from victims’ phones.",
+    "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T19:31:58.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "ivanti-pulls-cloud-itsm-after-credential-theft-hits-m365-ten-2026-12-21",
+    "title": "Ivanti pulls cloud ITSM after credential theft hits M365 tenants",
+    "originalTitle": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "summary": "Rotate any credentials ever stored in Ivanti ITSM, audit Microsoft 365 sign-ins and revoke tokens now, attackers used stolen data to access customer environments.",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T18:53:31.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "zero-click-code-execution-via-google-messages-rcs-update-now-2026-12-21",
+    "title": "Zero-click code execution via Google Messages RCS, update now",
+    "originalTitle": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+    "summary": "Patch managed Androids and consider disabling RCS, a chained flaw in Google Messages allowed zero-click code execution and Google has updated the app to break the attack.",
+    "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-21T18:09:44.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "quest-diagnostics-breach-hits-2-4m-phi-and-results-system-im-2026-12-21",
+    "title": "Quest Diagnostics breach hits 2.4M, PHI and results system impacted",
+    "originalTitle": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+    "summary": "Healthcare clients should prepare notifications and watch for phishing, a compromise of a test results platform exposed sensitive data on 2.4 million Quest patients.",
+    "url": "https://therecord.media/quest-cyberattack-data-sec",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T16:15:00.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
+    "slug": "lastpass-users-hit-by-phishing-for-master-passwords-and-mfa-2026-12-21",
+    "title": "LastPass users hit by phishing for master passwords and MFA codes",
+    "originalTitle": "LastPass warns of new phishing attacks targeting master passwords",
+    "summary": "Warn users and admins to ignore email links, use phishing-resistant MFA and review login alerts, attackers are spoofing LastPass security notices to steal master passwords.",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-21T16:01:21.000Z",
+    "fetchedAt": "2026-12-22T00:28:50.816Z"
+  },
+  {
     "slug": "china-linked-attackers-weaponize-ai-agents-against-290-organ-2026-12-21",
     "title": "China-linked attackers weaponize AI agents against 290 organizations",
     "originalTitle": "China-linked attackers used AI agents to target nearly 300 organizations",
@@ -2299,47 +2397,5 @@
     "category": "threats",
     "publishedAt": "2026-12-08T07:36:09.000Z",
     "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "fake-github-windows-apps-spread-infostealers-verify-repos-2026-12-07",
-    "title": "Fake GitHub Windows apps spread infostealers, verify repos",
-    "originalTitle": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-    "summary": "Threat actors are seeding GitHub with lookalike repos for popular Windows apps, so only download from verified publishers, validate checksums, and block clickjacking-style installers in the browser.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-07T22:32:02.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "hashicorp-github-breach-may-have-exposed-release-signing-key-2026-12-07",
-    "title": "HashiCorp GitHub breach may have exposed release-signing keys",
-    "originalTitle": "HashiCorp GitHub breach exposes keys used to publish software",
-    "summary": "Attackers hijacked HashiCorp bot accounts to run credential-stealing workflows across key repos, so treat recent binaries with extra scrutiny, verify signatures, rotate tokens, and watch for supply chain updates.",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-07T18:25:28.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
-  },
-  {
-    "slug": "ai-assisted-attack-stole-9-000-mfa-secrets-from-cas-servers-2026-12-07",
-    "title": "AI-assisted attack stole ~9,000 MFA secrets from CAS servers",
-    "originalTitle": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "summary": "CrowdStrike reports an LLM-assisted intruder breached Apereo CAS deployments and exfiltrated thousands of MFA secrets, so audit your CAS exposure, rotate secrets, and tighten admin and API access.",
-    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-07T17:50:04.000Z",
-    "fetchedAt": "2026-12-08T01:55:42.260Z"
   }
 ]
