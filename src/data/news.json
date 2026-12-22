@@ -1,5 +1,130 @@
 [
   {
+    "slug": "yodeck-cloud-breached-malware-widget-pushed-to-signage-playe-2026-12-22",
+    "title": "Yodeck cloud breached, malware widget pushed to signage players",
+    "originalTitle": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+    "summary": "Disconnect and reimage affected players, rotate Yodeck passwords and API keys, review playlists and custom widgets, and segment signage gear away from business networks.",
+    "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-22T13:48:11.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "openai-launches-gpt-6-2-cyber-finds-and-patches-vulns-from-b-2026-12-22",
+    "title": "OpenAI launches GPT-6.2 Cyber, finds and patches vulns from binaries",
+    "originalTitle": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+    "summary": "Plan for questions and misuse, gate access behind approvals, log prompts and outputs, and red-team guardrails since this capability also lowers the bar for automated exploitation.",
+    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-22T13:47:29.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "cyberattack-knocks-advancedmd-cloud-offline-for-65-000-clini-2026-12-22",
+    "title": "Cyberattack knocks AdvancedMD cloud offline for 65,000 clinicians",
+    "originalTitle": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+    "summary": "Expect scheduling and billing disruptions, prepare manual workflows, warn staff about phishing and fake support, and plan password resets and access audits once services return.",
+    "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-22T12:18:55.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "patch-ios-now-mobilebackup-zero-day-exploited-in-the-wild-2026-12-22",
+    "title": "Patch iOS now, MobileBackup zero-day exploited in the wild",
+    "originalTitle": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "summary": "Push Apple’s latest iOS and iPadOS updates via MDM today, CVE-2026-145459 is exploited by targeted attackers processing crafted backups, prioritize execs and high-risk travelers.",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-22T10:05:05.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "ivanti-pulls-itsm-cloud-offline-after-ai-assisted-attack-2026-12-22",
+    "title": "Ivanti pulls ITSM cloud offline after AI-assisted attack",
+    "originalTitle": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+    "summary": "If you integrate Ivanti ITSM with Entra ID or other apps, rotate app secrets now, revoke tokens, audit service principals, and restrict app-only permissions and API scopes.",
+    "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-22T09:44:41.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "openwrt-fixes-luci-bug-giving-root-without-login-over-web-ui-2026-12-22",
+    "title": "OpenWrt fixes LuCI bug giving root without login over web UI",
+    "originalTitle": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "summary": "Update OpenWrt to 25.12.7 and limit LuCI to a management VLAN, the uhttpd flaw lets anyone who can reach the interface execute root commands without authentication.",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-22T08:51:20.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
+    "slug": "clickdimensions-takes-platform-offline-after-app-secret-abus-2026-12-22",
+    "title": "ClickDimensions takes platform offline after app secret abuse",
+    "originalTitle": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "summary": "If you run ClickDimensions on Microsoft 365, disable integrations, rotate all application secrets, revoke service tokens, and audit Entra ID app consent and service principals.",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-22T02:26:28.000Z",
+    "fetchedAt": "2026-12-22T13:54:48.087Z"
+  },
+  {
     "slug": "fake-coding-interviews-used-to-breach-1password-developer-de-2026-12-21",
     "title": "Fake coding interviews used to breach 1Password developer device",
     "originalTitle": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -2278,124 +2403,6 @@
     "altSources": [],
     "category": "threats",
     "publishedAt": "2026-12-08T15:35:21.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "fortra-revokes-all-cobalt-strike-licenses-after-security-inc-2026-12-08",
-    "title": "Fortra revokes all Cobalt Strike licenses after security incident",
-    "originalTitle": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-    "summary": "Expect downtime for red team operations and monitor for copycat tool abuse, Fortra reset every license key following an AI related event though customer data and packages were reportedly unaffected.",
-    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-12-08T13:31:48.000Z",
-    "fetchedAt": "2026-12-09T03:42:31.269Z"
-  },
-  {
-    "slug": "patch-exploited-microsoft-exchange-spoofing-bug-now-2026-12-08",
-    "title": "Patch exploited Microsoft Exchange spoofing bug now",
-    "originalTitle": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-    "summary": "An Exchange Server spoofing flaw (CVE-2026-145693) is under active attack, apply Microsoft’s mitigations immediately and review auth logs for suspicious OWA and EWS activity.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-08T11:35:20.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "update-teamviewer-now-critical-rce-chain-fixed-2026-12-08",
-    "title": "Update TeamViewer now, critical RCE chain fixed",
-    "originalTitle": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "summary": "A no click exploit chain (CVE-2026-125690) enables remote code execution on vulnerable clients, update to the fixed release and disable unattended access on any unpatched endpoints.",
-    "url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-08T09:39:44.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "prepare-for-phishing-waves-after-doordash-data-leak-claims-2026-12-08",
-    "title": "Prepare for phishing waves after DoorDash data leak claims",
-    "originalTitle": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-    "summary": "A threat actor posted a sample of millions of DoorDash records, warn users to expect convincing spam, enforce MFA, and reset any reused passwords.",
-    "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-08T08:57:35.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "hashicorp-hit-pause-automated-terraform-and-vault-upgrades-2026-12-08",
-    "title": "HashiCorp hit, pause automated Terraform and Vault upgrades",
-    "originalTitle": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-    "summary": "Attackers abused CI bot accounts to steal secrets, so temporarily stop auto updates of HashiCorp tools, verify release signatures, and pin versions until trusted builds resume.",
-    "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-08T08:48:17.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "whatsapp-adds-on-device-scam-detection-for-unknown-senders-2026-12-08",
-    "title": "WhatsApp adds on device scam detection for unknown senders",
-    "originalTitle": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-    "summary": "Advise users to enable Scam Alert, it pauses suspicious chats from non contacts and shows context so people can block or report before engaging.",
-    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/"
-      }
-    ],
-    "category": "defense",
-    "publishedAt": "2026-12-08T07:44:42.000Z",
-    "fetchedAt": "2026-12-08T18:12:57.502Z"
-  },
-  {
-    "slug": "fortra-revokes-all-cobalt-strike-licenses-after-incident-2026-12-08",
-    "title": "Fortra revokes all Cobalt Strike licenses after incident",
-    "originalTitle": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-    "summary": "Expect download interruptions and reissued keys, and meanwhile audit for unauthorized beacons and refresh detections as threat actors pivot to older or forked Cobalt Strike builds.",
-    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-08T07:36:09.000Z",
     "fetchedAt": "2026-12-08T18:12:57.502Z"
   }
 ]
