@@ -1,5 +1,127 @@
 [
   {
+    "slug": "dnssec-validation-bug-let-resolvers-authenticate-forged-answ-2026-12-23",
+    "title": "DNSSEC validation bug let resolvers authenticate forged answers",
+    "originalTitle": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "summary": "Update BIND, Knot Resolver and PowerDNS Recursor, a DNSSEC validation flaw let attackers with their own signed domains trick resolvers into accepting forged nonexistent names as authenticated.",
+    "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T12:56:04.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "stop-quick-assist-scams-make-helpdesk-verification-two-way-2026-12-23",
+    "title": "Stop Quick Assist scams, make helpdesk verification two-way",
+    "originalTitle": "Why Helpdesk Verification Has to Work Both Ways",
+    "summary": "Train staff to verify IT before remote control and enforce approved tools, attackers impersonate helpdesks on Teams to rush users into Quick Assist sessions that hand over their accounts.",
+    "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-23T11:43:04.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "news-site-watering-holes-target-iphones-with-darksword-spywa-2026-12-23",
+    "title": "News site watering holes target iPhones with DarkSword spyware",
+    "originalTitle": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "summary": "Make sure managed iPhones are fully updated and warn users, multiple news sites were hijacked to deliver iOS exploit chains stealing passwords, messages and crypto wallets.",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T11:41:17.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "scylla-cloud-attacker-reentered-using-deleted-jenkins-creden-2026-12-23",
+    "title": "Scylla Cloud attacker reentered using “deleted” Jenkins credentials",
+    "originalTitle": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+    "summary": "Revoke tokens at the issuer not just in apps, investigators say the Scylla Cloud intruder reused credentials that services still honored after Jenkins deletion, highlighting gaps in secret rotation.",
+    "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T10:00:46.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "patch-now-servicenow-ai-platform-zero-day-exploited-in-the-w-2026-12-23",
+    "title": "Patch now: ServiceNow AI Platform zero-day exploited in the wild",
+    "originalTitle": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "summary": "Patch ServiceNow AI Platform immediately, a critical sandbox escape is being exploited to let unauthenticated attackers run code on instances, and CISA has flagged it for urgent fixes.",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T09:34:17.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "wireshark-now-maps-packets-to-processes-handy-for-ir-2026-12-23",
+    "title": "Wireshark now maps packets to processes, handy for IR",
+    "originalTitle": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+    "summary": "Upgrade Wireshark to capture process metadata, letting defenders tie network traffic to local processes for faster triage and easier spotting of suspicious connections during investigations.",
+    "url": "https://isc.sans.edu/diary/rss/33650",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-23T08:24:03.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "ivanti-breach-let-attackers-plant-app-secrets-in-customer-m3-2026-12-23",
+    "title": "Ivanti breach let attackers plant app secrets in customer M365 tenants",
+    "originalTitle": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+    "summary": "Audit Entra ID for suspicious app registrations and client secrets, attackers used credentials stolen from Ivanti’s ITSM cloud to create their own secrets and persist even after passwords changed.",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [
+      {
+        "name": "Help Net Security",
+        "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-23T08:06:55.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "trellix-hx-appliance-flaws-tied-to-zero-day-attacks-patch-fa-2026-12-23",
+    "title": "Trellix HX appliance flaws tied to zero-day attacks, patch fast",
+    "originalTitle": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+    "summary": "Update Trellix Endpoint Security HX appliances now, three critical bugs were patched and at least some were exploited before fixes, exposing management servers to compromise.",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T06:47:22.000Z",
+    "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
     "slug": "ai-agents-keep-causing-incidents-assign-owners-and-guardrail-2026-12-23",
     "title": "AI agents keep causing incidents, assign owners and guardrails",
     "originalTitle": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
@@ -2356,61 +2478,6 @@
     "altSources": [],
     "category": "vulnerabilities",
     "publishedAt": "2026-12-09T14:54:01.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "wordpress-plugin-feeds-hijacked-to-add-hidden-admin-accounts-2026-12-09",
-    "title": "WordPress plugin feeds hijacked to add hidden admin accounts",
-    "originalTitle": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-    "summary": "Audit WordPress sites using ExtendThemes plugins, attackers hijacked remote notification feeds to run malicious JavaScript and create hidden admin accounts without altering plugin code.",
-    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-09T11:07:42.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "emperador-ransomware-kills-30-security-tools-with-signed-bin-2026-12-09",
-    "title": "Emperador ransomware kills 30 security tools with signed binary",
-    "originalTitle": "Emperador ransomware uses new SystemKiller tool to disable security",
-    "summary": "Prepare for defenses to be disabled, Emperador ransomware deploys a Microsoft-signed SystemKiller tool that terminates security products from 30 vendors before encrypting files.",
-    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-09T11:00:00.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "ivanti-itsm-cvss-10-rce-exploit-attempts-spotted-2026-12-09",
-    "title": "Ivanti ITSM CVSS 10 RCE, exploit attempts spotted",
-    "originalTitle": "Ivanti warns of max-severity ITSM remote code execution flaw",
-    "summary": "Patch Ivanti ITSM now, a CVSS 10 remote code execution flaw is public and exploit attempts are already hitting honeypots, making internet-exposed instances high risk.",
-    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-09T10:50:25.000Z",
     "fetchedAt": "2026-12-09T20:46:48.667Z"
   }
 ]
