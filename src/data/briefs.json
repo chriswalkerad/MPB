@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-23",
+    "date": "2026-12-23",
+    "title": "Patch fast, verify access, and warn iPhone users",
+    "intro": "Active exploits and tricky persistence today, plus mobile spyware and helpdesk scams. Patch your platforms, tighten verification, and update your IR toolbox.",
+    "items": [
+      {
+        "heading": "ServiceNow AI Platform zero day under active exploit",
+        "body": "A critical sandbox escape in ServiceNow’s AI Platform is being abused to run code on instances without authentication, and CISA says fix it now. If you run ServiceNow for clients, unauthenticated code execution is a business outage waiting to happen. Patch immediately per vendor guidance, limit exposure where possible, and review logs for odd activity around your instances.",
+        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "patch-now-servicenow-ai-platform-zero-day-exploited-in-the-w-2026-12-23"
+      },
+      {
+        "heading": "DNSSEC validators could bless forged NXDOMAIN",
+        "body": "A DNSSEC validation flaw in BIND, Knot Resolver, and PowerDNS Recursor let attackers with their own signed domains trick resolvers into accepting forged nonexistent names as authenticated. That means your resolver might confidently serve bad answers. Update affected resolvers now and consider clearing caches after patching.",
+        "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "dnssec-validation-bug-let-resolvers-authenticate-forged-answ-2026-12-23"
+      },
+      {
+        "heading": "Ivanti breach enabled malicious app secrets in customer M365",
+        "body": "Using credentials stolen from Ivanti’s ITSM cloud, attackers created their own app registrations and client secrets inside customer Microsoft 365 tenants. Those secrets survived even after passwords changed. Audit Entra ID for unknown app registrations and secrets, revoke at the issuer, and rotate anything tied to Ivanti.",
+        "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "ivanti-breach-let-attackers-plant-app-secrets-in-customer-m3-2026-12-23"
+      },
+      {
+        "heading": "Trellix HX appliances patched, some bugs exploited",
+        "body": "Trellix fixed three critical flaws in Endpoint Security HX appliances, and at least some were hit before patches landed. A compromised management server is a shortcut to fleet-wide trouble. Update now, restrict access to the console, and review logs for unusual admin actions.",
+        "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "trellix-hx-appliance-flaws-tied-to-zero-day-attacks-patch-fa-2026-12-23"
+      },
+      {
+        "heading": "iPhone watering holes deliver DarkSword spyware",
+        "body": "Multiple news sites were hijacked to push iOS exploit chains that steal passwords, messages, and crypto wallets. Managed iPhones need to be current to avoid a bad day. Push the latest iOS updates and warn users.",
+        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "news-site-watering-holes-target-iphones-with-darksword-spywa-2026-12-23"
+      },
+      {
+        "heading": "Make helpdesk checks two way to stop Quick Assist scams",
+        "body": "Attackers are posing as IT on Teams and rushing users into Quick Assist sessions that hand over their accounts. Verification is the control that matters in the moment. Train staff and users to verify the helper before any remote control, and enforce approved tools with clear allow lists.",
+        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+        "source": "The Hacker News",
+        "category": "defense",
+        "storySlug": "stop-quick-assist-scams-make-helpdesk-verification-two-way-2026-12-23"
+      },
+      {
+        "heading": "Deleted is not revoked, Jenkins creds reused in breach",
+        "body": "Investigators say the Scylla Cloud intruder reentered by reusing credentials that services still honored after Jenkins deletion. That is a classic secret rotation blind spot. Revoke tokens at the issuer, map where credentials are used, and ensure rotations propagate to every integration.",
+        "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "scylla-cloud-attacker-reentered-using-deleted-jenkins-creden-2026-12-23"
+      },
+      {
+        "heading": "Wireshark can now map packets to local processes",
+        "body": "The latest Wireshark can capture process metadata so you can tie network traffic to the processes that spawned it. That speeds triage and helps spot suspicious connections during investigations. Upgrade and enable process capture on your IR workstations.",
+        "url": "https://isc.sans.edu/diary/rss/33650",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "wireshark-now-maps-packets-to-processes-handy-for-ir-2026-12-23"
+      }
+    ],
+    "signOff": "Good luck out there, then grab that first ticket.",
+    "generatedAt": "2026-12-23T19:37:47.566Z"
+  },
+  {
     "slug": "2026-12-22",
     "date": "2026-12-22",
     "title": "Cloud outages, an iOS zero-day, and keys you must rotate",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Patch first, coffee second, then the ticket queue.",
     "generatedAt": "2026-11-20T21:11:30.504Z"
-  },
-  {
-    "slug": "2026-11-19",
-    "date": "2026-11-19",
-    "title": "Zero days and PoCs are flying, patch and isolate now",
-    "intro": "Attackers are burning new bugs and public PoCs are doing the rounds. If it faces the internet or manages fleets, patch it and pull management behind a VPN.",
-    "items": [
-      {
-        "heading": "vCenter zero day under active attack",
-        "body": "Broadcom shipped vCenter fixes after reports of an authentication bypass being exploited. Patch immediately, block external access to the vCenter UI and APIs, and comb recent logs for suspicious sessions and changes.",
-        "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "vmware-vcenter-zero-day-exploited-patch-now-2026-11-19"
-      },
-      {
-        "heading": "Puppet Enterprise RCE is in the wild",
-        "body": "CISA says a critical remote code execution flaw in Puppet Enterprise is being exploited. Update your automation servers without delay and restrict console access, because a hit here can ripple across your endpoint fleet. Audit recent runs and credentials for tampering.",
-        "url": "https://www.helpnetsecurity.com/2026/11/19/puppet-enterprise-vulnerability-cve-2026-115731-exploited/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "puppet-enterprise-rce-is-being-exploited-patch-and-restrict-2026-11-19"
-      },
-      {
-        "heading": "Cisco Expressway exploited after PoC drop",
-        "body": "A Cisco Expressway flaw is now being abused soon after proof of concept code became public. Apply the fixes and keep Expressway off the open internet, and review logs for signs attackers staged for lateral movement.",
-        "url": "https://www.securityweek.com/hackers-exploit-cisco-expressway-vulnerability-soon-after-poc-release/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "cisco-expressway-flaw-exploited-after-poc-apply-fixes-and-is-2026-11-19"
-      },
-      {
-        "heading": "F5 patches NGINX2Root, PoCs available",
-        "body": "F5 released patches for critical NGINX bugs dubbed NGINX2Root, and public exploits are already circulating. Under certain configurations unauthenticated code execution is possible, so update fast and limit exposure of admin and management paths.",
-        "url": "https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "f5-fixes-critical-nginx2root-bugs-pocs-out-update-fast-2026-11-19"
-      },
-      {
-        "heading": "PHP ships critical RCE fixes",
-        "body": "The PHP project issued new releases to close several bugs that enable unauthenticated remote code execution. Update all PHP runtimes and review session handling to mitigate phpAfterShell style abuse, including tightening session storage and cookie settings.",
-        "url": "https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "php-ships-fixes-for-critical-rces-update-and-harden-sessions-2026-11-19"
-      },
-      {
-        "heading": "Drupal fixes critical installer takeover",
-        "body": "Drupal core now patches a critical installer flaw that could let unauthenticated attackers reinstall and seize control of a site. Update immediately and disable or remove any internet facing installer scripts before exploits spread.",
-        "url": "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "drupal-patches-critical-installer-rce-update-before-exploits-2026-11-19"
-      },
-      {
-        "heading": "N-able Mail Assure management disruption",
-        "body": "N-able disabled Mail Assure management interfaces after a cloud server breach, so expect downtime for policy management. Validate email security settings and monitor for unexpected changes as access is restored.",
-        "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "n-able-cloud-breach-disrupts-mail-assure-management-for-msps-2026-11-19"
-      },
-      {
-        "heading": "CISA adds actively exploited bugs to KEV",
-        "body": "CISA added LiteLLM, Synology DSM, Apache Axis and REDCap issues to the Known Exploited Vulnerabilities list. Treat them as already exploited, patch or mitigate now, and lock down AI proxy deployments to reduce risk of LLMjacking and credential theft.",
-        "url": "https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "cisa-adds-litellm-and-other-exploited-bugs-to-kev-patch-now-2026-11-19"
-      }
-    ],
-    "signOff": "Patch what you can today, isolate what you cannot.",
-    "generatedAt": "2026-11-19T21:38:41.552Z"
   }
 ]
