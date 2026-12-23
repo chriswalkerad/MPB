@@ -1,5 +1,103 @@
 [
   {
+    "slug": "omaha-city-hit-by-ransomware-resident-data-stolen-2026-12-23",
+    "title": "Omaha city hit by ransomware, resident data stolen",
+    "originalTitle": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "summary": "Expect service disruption and data exposure, Omaha confirmed a ransomware extortion that stole resident data during a broader wave hitting U.S. state and local governments.",
+    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "credit-card-skimmer-hits-digicert-barnes-noble-via-third-par-2026-12-23",
+    "title": "Credit card skimmer hits DigiCert, Barnes & Noble via third-party scripts",
+    "originalTitle": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "summary": "Review and lock down third-party scripts on checkout pages, attackers abused a compromised script to skim payment cards on DigiCert and Barnes & Noble sites.",
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T17:40:49.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "new-syncpress-wave-hits-wordpress-admins-and-shoppers-2026-12-23",
+    "title": "New SyncPress wave hits WordPress admins and shoppers",
+    "originalTitle": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+    "summary": "Harden WordPress now, a coordinated campaign is stealing admin creds, abusing ClickFix, and skimming payments across sites to monetize compromised stores and visitors.",
+    "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T17:05:31.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "mongodb-ops-manager-bug-lets-anyone-reset-admin-password-2026-12-23",
+    "title": "MongoDB Ops Manager bug lets anyone reset admin password",
+    "originalTitle": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "summary": "Update MongoDB Ops Manager now or disable self-registration, a critical flaw lets unauthenticated attackers reset any local user password including the Global Owner on default setups.",
+    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T16:09:00.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "grafana-bug-lets-viewers-run-code-patch-now-2026-12-23",
+    "title": "Grafana bug lets viewers run code, patch now",
+    "originalTitle": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "summary": "Patch Grafana to the latest release, a critical SQL expressions bug lets even Viewer users crash servers and potentially execute arbitrary code as the Grafana process.",
+    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T15:43:25.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "report-attackers-target-network-appliances-lean-on-ai-helper-2026-12-23",
+    "title": "Report: attackers target network appliances, lean on AI helpers",
+    "originalTitle": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+    "summary": "Audit and patch edge appliances from Fortinet, F5, Cisco, and Palo Alto, Eclypsium warns active exploitation is rising as attackers deploy AI agents to automate targeting.",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-23T15:00:10.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "hackers-probe-bank-accounts-after-cegid-accounting-software-2026-12-23",
+    "title": "Hackers probe bank accounts after Cegid accounting software breach",
+    "originalTitle": "Hackers test bank accounts after cyberattack on French accounting software firm",
+    "summary": "If your clients use Cegid, reset passwords and watch accounts, attackers are probing bank details after a breach affecting the French accounting software provider’s services.",
+    "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-23T14:33:00.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
     "slug": "dnssec-validation-bug-let-resolvers-authenticate-forged-answ-2026-12-23",
     "title": "DNSSEC validation bug let resolvers authenticate forged answers",
     "originalTitle": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -12,6 +110,20 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-23T12:56:04.000Z",
     "fetchedAt": "2026-12-23T13:39:20.089Z"
+  },
+  {
+    "slug": "cisa-adds-four-exploited-bugs-patch-priority-list-grows-2026-12-23",
+    "title": "CISA adds four exploited bugs, patch priority list grows",
+    "originalTitle": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "summary": "Prioritize fixes for four newly added KEV entries, including Movable Type and Quantum CatDV flaws already exploited in the wild against unpatched systems.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-23T12:00:00.000Z",
+    "fetchedAt": "2026-12-23T22:52:34.434Z"
   },
   {
     "slug": "stop-quick-assist-scams-make-helpdesk-verification-two-way-2026-12-23",
@@ -2375,109 +2487,5 @@
     "category": "threats",
     "publishedAt": "2026-12-09T23:05:10.000Z",
     "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "patch-iis-now-nemesiis-rce-is-being-exploited-2026-12-09",
-    "title": "Patch IIS now: NemesIIS RCE is being exploited",
-    "originalTitle": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-    "summary": "Patch IIS immediately, NemesIIS allows unauthenticated one-request RCE and is already exploited, with public PoC and potential wormability hitting Exchange, SharePoint, RD Web, and more.",
-    "url": "https://isc.sans.edu/diary/rss/33592",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [
-      {
-        "name": "The Record",
-        "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-09T18:20:17.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "hunt-nemesiis-scans-with-cloudflare-graphql-analytics-2026-12-09",
-    "title": "Hunt NemesIIS scans with Cloudflare GraphQL Analytics",
-    "originalTitle": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-    "summary": "Use Cloudflare’s GraphQL Analytics API to hunt for NemesIIS probing, SANS outlines queries to spot attack patterns and prioritize patching or mitigation.",
-    "url": "https://isc.sans.edu/diary/rss/33594",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-09T18:12:08.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "hidden-ai-prompts-in-images-can-hijack-agents-meet-dolos-2026-12-09",
-    "title": "Hidden AI prompts in images can hijack agents, meet Dolos",
-    "originalTitle": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-    "summary": "Treat images as untrusted inputs, researchers show Dolos hides malicious prompts in pictures to hijack AI agents via steganographic prompt injection.",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-09T16:58:35.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "iis2bleed-leaks-asp-net-keys-can-lead-to-rce-2026-12-09",
-    "title": "IIS2Bleed leaks ASP.NET keys, can lead to RCE",
-    "originalTitle": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-    "summary": "Update Windows servers, IIS2Bleed lets unauthenticated attackers read HTTP.sys memory to recover ASP.NET keys, potentially enabling remote code execution on affected IIS configurations.",
-    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-09T15:52:58.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
-  },
-  {
-    "slug": "26-year-old-glibc-bug-enables-local-root-on-debian-ubuntu-2026-12-09",
-    "title": "26-year-old glibc bug enables local root on Debian/Ubuntu",
-    "originalTitle": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "summary": "Update Debian and Ubuntu systems, a long-standing glibc flaw in setuid contexts enables local privilege escalation to root through widely used system libraries.",
-    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-09T14:54:01.000Z",
-    "fetchedAt": "2026-12-09T20:46:48.667Z"
   }
 ]
