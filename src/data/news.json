@@ -1,5 +1,113 @@
 [
   {
+    "slug": "papercut-ng-mf-servers-targeted-via-ai-assisted-zero-days-2026-12-24",
+    "title": "PaperCut NG/MF servers targeted via AI-assisted zero-days",
+    "originalTitle": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "summary": "If PaperCut is internet-facing, take it off the edge and update fast, attackers are using AI tooling to exploit complex zero-day chains on NG and MF servers.",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-24T13:02:50.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "cisa-patch-quantum-catdv-zero-days-abused-to-make-admin-acco-2026-12-24",
+    "title": "CISA: Patch Quantum CatDV zero-days abused to make admin accounts",
+    "originalTitle": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "summary": "If you run Quantum CatDV Server, update immediately and remove any unknown admin users, attackers are exploiting zero-days to create admin accounts and write files.",
+    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T12:34:14.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "movable-type-flaws-under-attack-patch-or-isolate-now-2026-12-24",
+    "title": "Movable Type flaws under attack, patch or isolate now",
+    "originalTitle": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "summary": "Admins should patch or take Six Apart Movable Type offline, three bugs are being exploited to run OS commands and steal data on internet-facing installs.",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T12:25:47.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "scylladb-cloud-breach-exposes-customer-data-and-source-code-2026-12-24",
+    "title": "ScyllaDB Cloud breach exposes customer data and source code",
+    "originalTitle": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "summary": "Review your ScyllaDB Cloud tenant and rotate credentials, a zero-day led to access across development, CI/CD, and production, exposing customer data and internal code.",
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-24T12:19:04.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "unpatched-windows-smb-signing-bug-apply-mitigations-now-2026-12-24",
+    "title": "Unpatched Windows SMB signing bug, apply mitigations now",
+    "originalTitle": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "summary": "Apply Microsoft's mitigations, restrict SMB to trusted networks, consider enabling SMB encryption, and watch for anomalous SMB sessions until a patch arrives.",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T10:50:25.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "mongodb-ops-manager-bug-enables-admin-reset-patch-now-2026-12-24",
+    "title": "MongoDB Ops Manager bug enables admin reset, patch now",
+    "originalTitle": "MongoDB warns of critical flaw enabling admin password resets",
+    "summary": "Upgrade Ops Manager to a fixed release and audit the Global Owner account, a critical flaw allows resetting it for full control of your deployment.",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T09:49:51.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
+    "slug": "trellix-hx-appliances-hit-by-active-exploits-cvss-10-bug-inc-2026-12-24",
+    "title": "Trellix HX appliances hit by active exploits, CVSS 10 bug included",
+    "originalTitle": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "summary": "Update Trellix HX to fixed versions and restrict management access, agencies warn attackers are chaining auth bypass and command execution to take over appliances.",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T09:24:16.000Z",
+    "fetchedAt": "2026-12-24T13:44:42.759Z"
+  },
+  {
     "slug": "service-accounts-and-keys-are-blind-spots-test-identity-reco-2026-12-24",
     "title": "Service accounts and keys are blind spots, test identity recovery",
     "originalTitle": "Healthcare has the worst record on identity recovery testing",
@@ -2292,209 +2400,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-10T17:14:11.000Z",
     "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "nemesiis-flaw-is-under-attack-stolen-iis-keys-persist-after-2026-12-10",
-    "title": "NemesIIS flaw is under attack, stolen IIS keys persist after patch",
-    "originalTitle": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
-    "summary": "Patch CVE-2026-142748 immediately, rotate ASP.NET machine keys and secrets, and check IIS logs for exploitation since attackers are already stealing long-lived keys.",
-    "url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
-      },
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T12:24:19.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "patch-iis-fast-nemesiis-iis2bleed-and-cve-2026-105519-2026-12-10",
-    "title": "Patch IIS fast: NemesIIS, IIS2Bleed and CVE-2026-105519",
-    "originalTitle": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-    "summary": "Apply the latest ASP.NET/IIS updates, rotate ASP.NET machine keys, and install Microsoft’s out-of-band fix for CVE-2026-105519, attackers are actively exploiting.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33616"
-      },
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "nemesiis-asp-net-flaw-under-mass-exploit-patch-now-2026-12-10",
-    "title": "NemesIIS ASP.NET flaw under mass exploit, patch now",
-    "originalTitle": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-    "summary": "Patch all IIS servers and ASP.NET apps immediately, the NemesIIS bug enables unauthenticated remote code execution and is being widely abused against over 2,200 hosts.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-      },
-      {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
-      },
-      {
-        "name": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33600"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-      },
-      {
-        "name": "SANS ISC",
-        "url": "https://isc.sans.edu/diary/rss/33602"
-      },
-      {
-        "name": "CISA Advisories",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T12:00:00.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "microsoft-fixes-printing-bugs-from-november-security-updates-2026-12-10",
-    "title": "Microsoft fixes printing bugs from November security updates",
-    "originalTitle": "Microsoft fixes printing issues triggered by security updates",
-    "summary": "Install the latest Windows update to restore printing with complex documents, validate critical print workflows, and plan maintenance windows to avoid user disruption.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-10T10:52:26.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "f5-big-ip-apm-flaw-under-active-exploit-patch-available-2026-12-10",
-    "title": "F5 BIG-IP APM flaw under active exploit, patch available",
-    "originalTitle": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-    "summary": "Prioritize upgrading BIG-IP APM and F5 AI Guardrails or Red Team to fixes, as RCE and SSRF bugs are under exploitation that could grant code execution or internal access.",
-    "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T10:47:11.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "cisco-secure-email-gateway-zero-day-gives-root-fix-now-2026-12-10",
-    "title": "Cisco Secure Email Gateway zero-day gives root, fix now",
-    "originalTitle": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-    "summary": "Apply Cisco AsyncOS updates or mitigations for CVE-2026-131530, review mail logs for odd headers, and assume compromise on exposed SEG appliances now being exploited.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T09:44:22.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "ai-driven-attacks-disrupt-unemployment-sites-in-17-states-2026-12-10",
-    "title": "AI-driven attacks disrupt unemployment sites in 17 states",
-    "originalTitle": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-    "summary": "Expect smarter bot and account takeover campaigns, tighten identity proofing, add bot detection and rate limiting, and monitor for unusual login and claim patterns.",
-    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-12-10T08:01:11.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "apache-http-2-bug-can-lead-to-rce-update-to-2-4-72-2026-12-10",
-    "title": "Apache HTTP/2 bug can lead to RCE, update to 2.4.72",
-    "originalTitle": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "summary": "If you run Apache with HTTP/2 and reverse DNS lookups, patch to 2.4.72 now and disable reverse DNS until updated to reduce risk of crashes or RCE.",
-    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T07:27:01.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "ivanti-itsm-cvss-10-rce-probed-one-day-after-patch-2026-12-10",
-    "title": "Ivanti ITSM CVSS 10 RCE probed one day after patch",
-    "originalTitle": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "summary": "Patch Ivanti ITSM immediately, restrict external access, and monitor for crafted JSON .NET payloads as attackers are already testing the new RCE vulnerability.",
-    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T06:41:22.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
   }
 ]
