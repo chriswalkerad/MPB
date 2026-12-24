@@ -1,5 +1,33 @@
 [
   {
+    "slug": "service-accounts-and-keys-are-blind-spots-test-identity-reco-2026-12-24",
+    "title": "Service accounts and keys are blind spots, test identity recovery",
+    "originalTitle": "Healthcare has the worst record on identity recovery testing",
+    "summary": "Schedule identity recovery exercises and tighten controls for non-human identities like service accounts, API keys, and app credentials, they are hardest to monitor and often overlooked.",
+    "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-24T05:30:29.000Z",
+    "fetchedAt": "2026-12-24T05:57:44.963Z"
+  },
+  {
+    "slug": "mobile-phishing-up-380-percent-lock-down-employee-devices-2026-12-24",
+    "title": "Mobile phishing up 380 percent, lock down employee devices",
+    "originalTitle": "Mobile phishing on employee devices is up 380%",
+    "summary": "Prioritize mobile threat defense and user training, enforce MDM, SMS protection, and phishing-resistant MFA as smishing and QR lures surge across employee devices.",
+    "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-24T05:00:27.000Z",
+    "fetchedAt": "2026-12-24T05:57:44.963Z"
+  },
+  {
     "slug": "omaha-city-hit-by-ransomware-resident-data-stolen-2026-12-23",
     "title": "Omaha city hit by ransomware, resident data stolen",
     "originalTitle": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
@@ -2467,25 +2495,6 @@
     "altSources": [],
     "category": "vulnerabilities",
     "publishedAt": "2026-12-10T06:41:22.000Z",
-    "fetchedAt": "2026-12-10T14:23:35.574Z"
-  },
-  {
-    "slug": "hashicorp-suspends-terraform-cloud-after-breach-2026-12-09",
-    "title": "HashiCorp suspends Terraform Cloud after breach",
-    "originalTitle": "HashiCorp confirms Terraform cloud breach, suspends services",
-    "summary": "Assume tokens and state data may be at risk, rotate credentials, review Terraform Cloud audit logs, and be ready for service disruption during HashiCorp’s containment.",
-    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-09T23:05:10.000Z",
     "fetchedAt": "2026-12-10T14:23:35.574Z"
   }
 ]
