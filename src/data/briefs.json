@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-24",
+    "date": "2026-12-24",
+    "title": "Active exploits everywhere, patch fast and pull from the edge",
+    "intro": "Busy morning. Active attacks across Windows, appliances, and apps, plus a cloud breach. Prioritize mitigations and get exposed management UIs off the internet.",
+    "items": [
+      {
+        "heading": "Unpatched Windows SMB signing bug",
+        "body": "Microsoft has not shipped a fix yet for a flaw in SMB signing. Lock SMB to trusted networks, enable SMB encryption where it will not break things, and watch for odd SMB sessions until a patch lands.",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "unpatched-windows-smb-signing-bug-apply-mitigations-now-2026-12-24"
+      },
+      {
+        "heading": "PaperCut NG/MF zero-days hit internet-facing servers",
+        "body": "Attackers are using AI tooling to work through complex zero-day chains against PaperCut NG and MF servers. If these systems are exposed, pull them off the perimeter and update immediately.",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "papercut-ng-mf-servers-targeted-via-ai-assisted-zero-days-2026-12-24"
+      },
+      {
+        "heading": "Trellix HX appliances actively exploited",
+        "body": "Warnings say attackers are chaining an auth bypass with command execution to take over Trellix HX, including a CVSS 10 issue. Patch to fixed versions and restrict management access to VPN or allowlisted admins.",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "trellix-hx-appliances-hit-by-active-exploits-cvss-10-bug-inc-2026-12-24"
+      },
+      {
+        "heading": "ScyllaDB Cloud breach exposes data and source",
+        "body": "A zero-day let intruders reach development, CI/CD, and production at ScyllaDB Cloud, exposing customer data and internal code. Review your tenant, rotate credentials and tokens, and validate integrations that rely on ScyllaDB.",
+        "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "scylladb-cloud-breach-exposes-customer-data-and-source-code-2026-12-24"
+      },
+      {
+        "heading": "Quantum CatDV zero-days abused for admin creation",
+        "body": "Active exploits target CatDV Server to create admin users and write files. Update immediately, remove any unknown admin accounts, and audit recent file writes for tampering.",
+        "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-patch-quantum-catdv-zero-days-abused-to-make-admin-acco-2026-12-24"
+      },
+      {
+        "heading": "Movable Type under active attack",
+        "body": "Three bugs in Six Apart Movable Type are being used to run OS commands and steal data from internet-facing installs. Patch now or take it offline until you can, and treat exposed instances as potentially compromised.",
+        "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "movable-type-flaws-under-attack-patch-or-isolate-now-2026-12-24"
+      },
+      {
+        "heading": "MongoDB Ops Manager critical admin reset flaw",
+        "body": "A critical issue allows resetting the Global Owner account, granting full control of your deployment. Upgrade to a fixed release and audit that account for changes or misuse.",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "mongodb-ops-manager-bug-enables-admin-reset-patch-now-2026-12-24"
+      },
+      {
+        "heading": "Test identity recovery for service accounts",
+        "body": "Non-human identities like service accounts, API keys, and app credentials are hard to monitor and often ignored. Schedule recovery exercises and tighten controls, including scoped permissions and regular secret rotation.",
+        "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "service-accounts-and-keys-are-blind-spots-test-identity-reco-2026-12-24"
+      }
+    ],
+    "signOff": "Alright, back to the tickets.",
+    "generatedAt": "2026-12-24T19:33:13.468Z"
+  },
+  {
     "slug": "2026-12-23",
     "date": "2026-12-23",
     "title": "Patch fast, verify access, and warn iPhone users",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Patch what matters, isolate what you cannot, then grab coffee.",
     "generatedAt": "2026-11-21T20:08:11.671Z"
-  },
-  {
-    "slug": "2026-11-20",
-    "date": "2026-11-20",
-    "title": "Patch now: vCenter 0-day, BIG-IP and Cisco, plus MSP email hit",
-    "intro": "Active exploits, critical patches, and an MSP email outage all at once. Also, attackers are leaning on AI while defenders rethink their LLM playbooks.",
-    "items": [
-      {
-        "heading": "vCenter 0-day auth bypass, active since September",
-        "body": "Broadcom fixed CVE-2026-123890, a 9.8 severity auth bypass that grants unauthenticated admin access. It has been exploited since September, so treat this as incident response, not just routine patching. Patch immediately, keep vCenter off the internet, and review admin activity and changes going back to early September.",
-        "url": "https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "patch-vcenter-now-zero-day-auth-bypass-exploited-since-septe-2026-11-20"
-      },
-      {
-        "heading": "N-able Mail Assure and SpamExperts outage after breach",
-        "body": "Attackers hit an N-able server, causing global outages for Mail Assure and SpamExperts Hosted Cloud. MSPs should reset credentials tied to these services and watch for phishing while filtering may be degraded. Brief clients on the impact and follow N-able advisories for restoration steps and indicators.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/",
-        "source": "BleepingComputer",
-        "category": "msp-channel",
-        "storySlug": "n-able-breach-knocks-mail-assure-and-spamexperts-offline-2026-11-20"
-      },
-      {
-        "heading": "Emergency F5 BIG-IP patches for critical RCE and DoS",
-        "body": "F5 shipped fixes for five critical BIG-IP bugs that can enable remote code execution or denial of service, and these devices are frequent internet targets. Patch internet-facing BIG-IP immediately and lock down management access. Monitor for exploit attempts until you can confirm coverage.",
-        "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "f5-issues-emergency-patches-for-critical-big-ip-rce-flaws-2026-11-20"
-      },
-      {
-        "heading": "Cisco Expressway actively exploited, restrict exposure",
-        "body": "CVE-2026-76466 is under active exploit and public PoC code is being used to breach Expressway devices and pivot inside networks. Patch and get it off the internet now, restrict access to known IPs only. Hunt for unusual connections or lateral movement originating from Expressway hosts.",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "cisco-expressway-bug-under-active-exploit-get-it-off-the-int-2026-11-20"
-      },
-      {
-        "heading": "SonicWall Gen 6 is end of the road, retire now",
-        "body": "SonicWall says Gen 6 firewalls will not get security patches. Any internet-facing Gen 6 box is prime fodder for automated attacks, so replace immediately. If you cannot swap today, pull it from direct exposure and tighten access until you do.",
-        "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "sonicwall-gen-6-firewalls-won-t-get-fixes-retire-them-now-2026-11-20"
-      },
-      {
-        "heading": "WhatsApp Android flaw used to boost scam credibility",
-        "body": "Meta patched CVE-2026-23871 in WhatsApp and WhatsApp Business for Android, a URL validation issue abused to make scam messages look more legitimate. Push the update via MDM and remind users that formatting does not equal trust. Validate links through known, trusted channels.",
-        "url": "https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "whatsapp-fixes-android-flaw-abused-to-boost-scam-credibility-2026-11-20"
-      },
-      {
-        "heading": "AI agent Cairn used for persistent recon and zero-day hunt",
-        "body": "Researchers say a China-linked actor used the open source Cairn agent to probe universities persistently and likely discover a zero day. Expect faster recon at scale and more unknown bug exploitation. Reduce exposed services, rate limit and alert on unusual crawling, and keep patch cycles tight.",
-        "url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
-        "source": "The Record",
-        "category": "ai-security",
-        "storySlug": "attackers-use-ai-tool-cairn-to-probe-targets-and-find-zero-d-2026-11-20"
-      },
-      {
-        "heading": "More prompt-injection data, easier model hijacks",
-        "body": "Packing defenses with one flavor of prompt-injection data made models easier to hijack. If you ship LLM features, do not overfit to a single corpus, vary attack techniques and use independent red teams. Add runtime guards on tool use and outputs before models touch anything sensitive.",
-        "url": "https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/",
-        "source": "Help Net Security",
-        "category": "ai-security",
-        "storySlug": "more-prompt-injection-data-made-models-easier-to-hijack-2026-11-20"
-      }
-    ],
-    "signOff": "Patch first, coffee second, then the ticket queue.",
-    "generatedAt": "2026-11-20T21:11:30.504Z"
   }
 ]
