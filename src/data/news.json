@@ -1,5 +1,33 @@
 [
   {
+    "slug": "papercut-ng-mf-flaws-actively-exploited-patch-and-isolate-no-2026-12-24",
+    "title": "PaperCut NG/MF flaws actively exploited, patch and isolate now",
+    "originalTitle": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "summary": "If you run PaperCut NG or MF on internet-facing servers, pull them behind a firewall and patch immediately, attackers are chaining unpatched flaws with AI-generated steps.",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-24T16:02:30.000Z",
+    "fetchedAt": "2026-12-24T22:48:25.946Z"
+  },
+  {
+    "slug": "skimmer-hits-300-payment-sites-lock-down-checkout-pages-2026-12-24",
+    "title": "Skimmer hits 300+ payment sites, lock down checkout pages",
+    "originalTitle": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "summary": "A single skimmer loader is embedded on 300 plus payment pages, so audit client checkouts for injected scripts, enforce CSP and SRI, and monitor for unauthorized outbound posts.",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-24T14:09:37.000Z",
+    "fetchedAt": "2026-12-24T22:48:25.946Z"
+  },
+  {
     "slug": "papercut-ng-mf-servers-targeted-via-ai-assisted-zero-days-2026-12-24",
     "title": "PaperCut NG/MF servers targeted via AI-assisted zero-days",
     "originalTitle": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -148,6 +176,20 @@
     "category": "threats",
     "publishedAt": "2026-12-23T20:00:00.000Z",
     "fetchedAt": "2026-12-23T22:52:34.434Z"
+  },
+  {
+    "slug": "healthcare-gets-ai-security-playbooks-adopt-them-now-2026-12-23",
+    "title": "Healthcare gets AI security playbooks, adopt them now",
+    "originalTitle": "Healthcare Gets New AI-Focused Playbooks",
+    "summary": "Healthcare IT should download the Coalition for Health AI playbooks and apply their threat modeling, monitoring, and red team guidance to secure clinical AI systems and workflows.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-23T18:49:38.000Z",
+    "fetchedAt": "2026-12-24T22:48:25.946Z"
   },
   {
     "slug": "credit-card-skimmer-hits-digicert-barnes-noble-via-third-par-2026-12-23",
@@ -2338,67 +2380,6 @@
     "altSources": [],
     "category": "threats",
     "publishedAt": "2026-12-10T23:15:51.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "pan-os-saml-bug-exploited-to-disrupt-firewalls-update-fast-2026-12-10",
-    "title": "PAN-OS SAML bug exploited to disrupt firewalls, update fast",
-    "originalTitle": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-    "summary": "Upgrade PAN-OS or disable affected SAML configurations, CVE-2026-0342 is being exploited to break authentication and disrupt firewalls.",
-    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T22:37:40.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "widely-used-python-orjson-library-has-unpatched-rce-flaws-2026-12-10",
-    "title": "Widely used Python orjson library has unpatched RCE flaws",
-    "originalTitle": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-    "summary": "Restrict untrusted JSON inputs or pin to safer alternatives, orjson bugs allow code execution and data tampering with no fixed release yet.",
-    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T17:43:18.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "fortimanager-and-fortianalyzer-auth-bypass-exploited-patch-n-2026-12-10",
-    "title": "FortiManager and FortiAnalyzer auth bypass exploited, patch now",
-    "originalTitle": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-    "summary": "Update to the fixed Fortinet versions or pull admin interfaces off the internet, CVE-2026-147577 lets unauthenticated attackers take over centralized management.",
-    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-      },
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-10T17:14:11.000Z",
     "fetchedAt": "2026-12-11T09:11:24.998Z"
   }
 ]
