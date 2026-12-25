@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-25",
+    "date": "2026-12-25",
+    "title": "Patch PaperCut, squash a Linux backdoor, update iOS now",
+    "intro": "Active exploits and supply chain hiccups lead the day. If it is internet facing or auto updating, give it attention before lunch.",
+    "items": [
+      {
+        "heading": "PaperCut NG/MF under active attack",
+        "body": "Attackers are chaining unpatched PaperCut flaws and automation to hit internet exposed servers. If you run NG or MF, pull it behind a firewall or VPN and patch immediately, then review logs for unusual admin actions and data exfil. Do not leave these servers on the edge while you plan a maintenance window.",
+        "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "papercut-ng-mf-flaws-actively-exploited-patch-and-isolate-no-2026-12-24"
+      },
+      {
+        "heading": "AI assisted zero day chains target PaperCut",
+        "body": "Reports say attackers are using AI tooling to work through complex exploit chains against PaperCut servers. Treat this like a live fire drill: remove public exposure, update fast, and threat hunt for new accounts, modified configs, and unexpected outbound traffic.",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "papercut-ng-mf-servers-targeted-via-ai-assisted-zero-days-2026-12-24"
+      },
+      {
+        "heading": "Backdoored Anacron in Debian and Ubuntu",
+        "body": "Anacron 2.3-46 through 2.3-53 shipped with a backdoor capable of running root payloads. Patch your Debian and Ubuntu fleets now, then audit cron entries and system binaries for anything unfamiliar, especially in /etc/cron.* and /usr/sbin. If you image systems, refresh your golden images after updating.",
+        "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "backdoored-anacron-shipped-in-debian-and-ubuntu-patch-now-2026-12-25"
+      },
+      {
+        "heading": "iOS AirDrop bug allowed auto opened PDFs",
+        "body": "Apple fixed CVE-2026-114015 in iOS 27.3.1, a certificate issue that let nearby attackers impersonate a device owner and push PDFs that opened without a tap. Push the update via MDM, and restrict AirDrop to Contacts Only or disable it until users are patched. Remind staff not to accept unexpected shares in shared spaces.",
+        "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "update-ios-airdrop-bug-let-nearby-attackers-auto-open-pdfs-2026-12-25"
+      },
+      {
+        "heading": "wolfSSL mTLS bypasses patched",
+        "body": "Three bugs in wolfSSL could let clients slip past certificate authentication, which defeats mTLS. Update the wolfSSL library wherever you use it, and track firmware advisories for routers, IoT, and appliances that bundle it. There are no CVEs assigned yet, so map dependencies and monitor vendor feeds closely.",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "wolfssl-mtls-bypass-bugs-patched-update-libraries-and-firmwa-2026-12-25"
+      },
+      {
+        "heading": "Adoptium signing key leak nudged a Temurin listing",
+        "body": "A leaked Eclipse Adoptium signing key let a bot briefly redirect a Linux Temurin 17 marketplace download. Verify checksums and signatures for any recent JDK pulls, and expect key rotation and incident write ups. If you mirror JDKs internally, revalidate your sources and hashes.",
+        "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "leaked-adoptium-key-altered-temurin-17-listing-verify-downlo-2026-12-25"
+      },
+      {
+        "heading": "Web skimmer on 300 plus checkout pages",
+        "body": "A single skimmer loader is showing up across hundreds of payment pages. Audit client sites for injected scripts, lock down with CSP and Subresource Integrity, and watch for unexpected outbound posts from checkout flows. If you find anything, rotate payment keys and notify processors.",
+        "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "skimmer-hits-300-payment-sites-lock-down-checkout-pages-2026-12-24"
+      },
+      {
+        "heading": "Wireshark adds distribution stats for faster triage",
+        "body": "Wireshark now includes a distribution statistics view to highlight baselines and outliers in captures. Upgrade your toolkit and add this view to your triage playbooks for incident response and troubleshooting, it can cut to the weird stuff faster. Train juniors to use it so they are not drowning in packets.",
+        "url": "https://isc.sans.edu/diary/rss/33654",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "wireshark-adds-distribution-stats-to-speed-up-traffic-triage-2026-12-25"
+      }
+    ],
+    "signOff": "Coffee first, patches second. See you tomorrow.",
+    "generatedAt": "2026-12-25T19:21:04.184Z"
+  },
+  {
     "slug": "2026-12-24",
     "date": "2026-12-24",
     "title": "Active exploits everywhere, patch fast and pull from the edge",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Patch, rotate, and keep an eye on the logs before the tickets start flying.",
     "generatedAt": "2026-11-22T20:23:10.534Z"
-  },
-  {
-    "slug": "2026-11-21",
-    "date": "2026-11-21",
-    "title": "vCenter under fire, Entra leak, and AI data spills",
-    "intro": "Busy patch day with real exploits and a few hard lessons on what not to plug into your network. Triage vCenter first, then tighten identity, crypto, and AI hygiene.",
-    "items": [
-      {
-        "heading": "Active vCenter zero day, take it off the internet",
-        "body": "Reports say attackers are targeting a vCenter zero day. Treat management servers like crown jewels: remove public exposure, lock admin access, enforce MFA, watch for signs of compromise, and apply VMware’s latest fixes as soon as they land.",
-        "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-        "source": "Dark Reading",
-        "category": "vulnerabilities",
-        "storySlug": "attackers-hitting-vmware-vcenter-zero-day-take-vcenter-off-t-2026-11-20"
-      },
-      {
-        "heading": "CISA adds vCenter, Cisco Expressway, Apache Roller to KEV",
-        "body": "CISA’s Known Exploited list now includes actively attacked bugs in VMware vCenter, Cisco Expressway, and Apache Roller. Put vendor patches and mitigations for these on your urgent list and verify compensating controls where patching lags.",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "patch-now-actively-exploited-vmware-vcenter-cisco-expressway-2026-11-21"
-      },
-      {
-        "heading": "Entra Connect Health flaw exposed admin emails and configs",
-        "body": "Microsoft says attackers exploited an Entra Connect Health bug to access administrator email addresses and tenant configuration data. Audit Entra Connect Health, rotate credentials, review logs for suspicious access, and tighten who can view or export tenant metadata.",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "microsoft-entra-connect-health-bug-exposed-admin-emails-tena-2026-11-21"
-      },
-      {
-        "heading": "Critical GPGME bug leaks app data via malicious keys",
-        "body": "A memory issue in GPGME can be triggered by crafted OpenPGP keys with long user IDs, exposing data in apps that rely on GnuPG. Update to GPGME 2.3.0 and block or sandbox imports of untrusted keys until you are patched.",
-        "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "critical-gpgme-bug-could-leak-app-data-via-malicious-openpgp-2026-11-21"
-      },
-      {
-        "heading": "AI prompts are not private, canaries confirm leaks across tools",
-        "body": "A large canary test shows prompts and outputs can spread between AI vendors, breaking assumptions about privacy and compliance. Do not paste sensitive data into assistants, enforce a written AI use policy, and prefer vetted enterprise offerings with documented data handling.",
-        "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-        "source": "Ars Technica",
-        "category": "ai-security",
-        "storySlug": "ai-prompts-aren-t-private-canaries-show-secrets-leak-across-2026-11-20"
-      },
-      {
-        "heading": "AI agents popped MONAI Label zero day, gained root",
-        "body": "Amazon reports attackers used AI agents to find a zero day in default MONAI Label setups, writing outside storage and escalating to root. Patch or isolate MONAI Label instances, remove default configurations, and restrict network and filesystem access.",
-        "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-        "source": "SecurityWeek",
-        "category": "ai-security",
-        "storySlug": "attackers-ai-agents-found-zero-day-in-monai-label-gained-roo-2026-11-21"
-      },
-      {
-        "heading": "BADBOX returns via infected Android TV boxes",
-        "body": "Infected Android TV boxes are generating tens of billions of ad requests daily and dragging corporate networks into the mess. Keep unvetted TV boxes off your LAN, segment any required IoT, block outbound junk traffic, and replace questionable hardware.",
-        "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "badbox-botnet-resurges-via-infected-android-tv-boxes-2026-11-21"
-      },
-      {
-        "heading": "Ransomware recovery firm indicted for buying keys, marking up",
-        "body": "A federal indictment alleges RansomwareHelp bought decryption keys from attackers, then billed victims for fake cryptographic work. If you ever need a recovery vendor, demand transparency on methods and costs, require pass-through billing for keys, and get counsel and insurers in the loop early.",
-        "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-        "source": "Krebs on Security",
-        "category": "threats",
-        "storySlug": "ransomware-recovery-firm-indicted-for-paying-hackers-marking-2026-11-21"
-      }
-    ],
-    "signOff": "Patch what matters, isolate what you cannot, then grab coffee.",
-    "generatedAt": "2026-11-21T20:08:11.671Z"
   }
 ]
