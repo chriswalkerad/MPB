@@ -2348,38 +2348,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-11T07:06:30.000Z",
     "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "microsoft-ships-oob-fix-for-new-iis-rce-attackers-active-2026-12-11",
-    "title": "Microsoft ships OOB fix for new IIS RCE, attackers active",
-    "originalTitle": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "summary": "Install the out-of-band Windows update for CVE-2026-105519 now, active exploits achieve IIS remote code execution on applications using ASP.NET Forms Authentication.",
-    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T05:03:54.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
-  },
-  {
-    "slug": "ransomware-gang-breached-238-fortigate-firewalls-worldwide-2026-12-10",
-    "title": "Ransomware gang breached 238 FortiGate firewalls worldwide",
-    "originalTitle": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-    "summary": "Audit FortiGate appliances for unknown users and harvested credentials, an exposed staging server shows widespread compromises used to pivot into networks for ransomware.",
-    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-10T23:15:51.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
   }
 ]
