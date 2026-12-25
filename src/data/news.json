@@ -1,5 +1,47 @@
 [
   {
+    "slug": "compromised-opnsense-used-to-scan-351k-wordpress-sites-2026-12-25",
+    "title": "Compromised OPNsense used to scan 351k WordPress sites",
+    "originalTitle": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "summary": "Expect mass WordPress probing from attacker-run infrastructure, researchers saw a university OPNsense firewall scanning 351,000 sites so harden plugins, block XML-RPC and monitor WAF logs.",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-25T18:28:52.000Z",
+    "fetchedAt": "2026-12-25T22:48:58.080Z"
+  },
+  {
+    "slug": "critical-pre-auth-rce-in-adminer-docker-image-still-vulnerab-2026-12-25",
+    "title": "Critical pre-auth RCE in Adminer, Docker image still vulnerable",
+    "originalTitle": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "summary": "Update Adminer to 6.3.4 immediately, a 9.8 pre-auth RCE via the login page affects the official Docker image too so rebuild and stop exposing Adminer publicly.",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-25T15:53:47.000Z",
+    "fetchedAt": "2026-12-25T22:48:58.080Z"
+  },
+  {
+    "slug": "year-old-anacron-backdoor-hits-debian-ubuntu-kali-2026-12-25",
+    "title": "Year-old Anacron backdoor hits Debian, Ubuntu, Kali",
+    "originalTitle": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "summary": "Patch Debian, Ubuntu and Kali systems now, Google found a year-old backdoored Anacron package that lets low-privilege users escalate to root on affected Linux distributions.",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-25T15:21:32.000Z",
+    "fetchedAt": "2026-12-25T22:48:58.080Z"
+  },
+  {
     "slug": "wireshark-adds-distribution-stats-to-speed-up-traffic-triage-2026-12-25",
     "title": "Wireshark adds distribution stats to speed up traffic triage",
     "originalTitle": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -2283,28 +2325,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-12T10:10:06.000Z",
     "fetchedAt": "2026-12-12T22:00:39.059Z"
-  },
-  {
-    "slug": "police-seize-chaos-ransomware-sites-arrest-four-suspects-2026-12-11",
-    "title": "Police seize Chaos ransomware sites, arrest four suspects",
-    "originalTitle": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-    "summary": "Authorities seized Chaos ransomware infrastructure and arrested four in Ukraine, stay vigilant as affiliates may rebrand and continue targeting SMBs.",
-    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-11T17:09:20.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
   }
 ]
