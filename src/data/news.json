@@ -1,5 +1,75 @@
 [
   {
+    "slug": "wireshark-adds-distribution-stats-to-speed-up-traffic-triage-2026-12-25",
+    "title": "Wireshark adds distribution stats to speed up traffic triage",
+    "originalTitle": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+    "summary": "Wireshark's new distribution statistics view helps quickly spot outliers and baselines in captures, upgrade and use it for incident response and troubleshooting.",
+    "url": "https://isc.sans.edu/diary/rss/33654",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-25T10:15:10.000Z",
+    "fetchedAt": "2026-12-25T13:38:08.240Z"
+  },
+  {
+    "slug": "wolfssl-mtls-bypass-bugs-patched-update-libraries-and-firmwa-2026-12-25",
+    "title": "wolfSSL mTLS bypass bugs patched, update libraries and firmware",
+    "originalTitle": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "summary": "Three client certificate authentication bypasses in wolfSSL let unauthenticated requests slip through, apply available patches and track vendor firmware updates despite no assigned CVEs.",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-25T09:15:38.000Z",
+    "fetchedAt": "2026-12-25T13:38:08.240Z"
+  },
+  {
+    "slug": "update-ios-airdrop-bug-let-nearby-attackers-auto-open-pdfs-2026-12-25",
+    "title": "Update iOS, AirDrop bug let nearby attackers auto open PDFs",
+    "originalTitle": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "summary": "Apple fixed CVE-2026-114015 in iOS 27.3.1, a certificate flaw that allowed nearby attackers to impersonate the owner and push PDFs that opened without a tap.",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-25T06:53:34.000Z",
+    "fetchedAt": "2026-12-25T13:38:08.240Z"
+  },
+  {
+    "slug": "leaked-adoptium-key-altered-temurin-17-listing-verify-downlo-2026-12-25",
+    "title": "Leaked Adoptium key altered Temurin 17 listing, verify downloads",
+    "originalTitle": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "summary": "A leaked Eclipse Adoptium signing key let a bot briefly redirect a Linux Temurin 17 marketplace download, verify checksums and expect key rotation and incident disclosures.",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-25T06:09:38.000Z",
+    "fetchedAt": "2026-12-25T13:38:08.240Z"
+  },
+  {
+    "slug": "backdoored-anacron-shipped-in-debian-and-ubuntu-patch-now-2026-12-25",
+    "title": "Backdoored Anacron shipped in Debian and Ubuntu, patch now",
+    "originalTitle": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "summary": "Debian and Ubuntu shipped anacron 2.3-46 through 2.3-53 with a backdoor that can run root payloads, update immediately and hunt for suspicious cron jobs and binaries.",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-25T05:46:28.000Z",
+    "fetchedAt": "2026-12-25T13:38:08.240Z"
+  },
+  {
     "slug": "papercut-ng-mf-flaws-actively-exploited-patch-and-isolate-no-2026-12-24",
     "title": "PaperCut NG/MF flaws actively exploited, patch and isolate now",
     "originalTitle": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -2236,117 +2306,5 @@
     "category": "threats",
     "publishedAt": "2026-12-11T17:09:20.000Z",
     "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "github-breach-exposed-enterprise-customer-data-from-4-300-re-2026-12-11",
-    "title": "GitHub breach exposed enterprise customer data from 4,300 repos",
-    "originalTitle": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-    "summary": "Review your GitHub org access, rotate tokens and scrub secrets from repos, GitHub says names and account details were stolen in a May supply chain attack.",
-    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
-      },
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-11T13:32:50.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "vite-flaw-added-to-cisa-kev-exploitation-underway-update-now-2026-12-11",
-    "title": "Vite flaw added to CISA KEV, exploitation underway, update now",
-    "originalTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "summary": "Update Vite to the patched release and audit pipelines, attackers are exploiting CVE-2026-140097 to push Havoc C2 via poisoned frontend projects.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T12:00:00.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "palo-alto-firewalls-targeted-via-saml-bug-upgrade-pan-os-2026-12-11",
-    "title": "Palo Alto firewalls targeted via SAML bug, upgrade PAN-OS",
-    "originalTitle": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-    "summary": "Apply the patched PAN-OS for CVE-2026-0342, harden SAML SSO and watch for DoS attempts, attackers are probing this newly fixed flaw.",
-    "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T10:42:05.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "f5-big-ip-apm-and-ai-tools-hit-by-zero-days-patch-now-2026-12-11",
-    "title": "F5 BIG-IP APM and AI tools hit by zero-days, patch now",
-    "originalTitle": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-    "summary": "Update BIG-IP APM, AI Guardrails and AI Red Team immediately, restrict management access and monitor for compromise, F5 says attackers exploited these flaws in the wild.",
-    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T09:34:17.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "new-entra-policy-blocks-risky-identity-changes-before-they-h-2026-12-11",
-    "title": "New Entra policy blocks risky identity changes before they happen",
-    "originalTitle": "Microsoft Entra gives admins a way to block unwanted identity changes",
-    "summary": "Enable Microsoft Entra resource policies to prevent accidental deletions and enforce guardrails on identity configuration changes, the feature is in preview.",
-    "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-11T09:32:40.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "patch-sharepoint-0-day-was-exploited-months-before-fix-2026-12-11",
-    "title": "Patch SharePoint, 0-day was exploited months before fix",
-    "originalTitle": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "summary": "Install SharePoint updates and hunt for intrusion signs, researchers say the flaw was actively abused two months pre-patch.",
-    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T09:19:37.000Z",
-    "fetchedAt": "2026-12-12T05:49:21.707Z"
-  },
-  {
-    "slug": "citrix-fixes-six-critical-netscaler-flaws-including-rce-2026-12-11",
-    "title": "Citrix fixes six critical NetScaler flaws including RCE",
-    "originalTitle": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "summary": "Patch NetScaler ADC, Gateway and Console quickly, multiple critical flaws could allow remote code execution and bypass authentication on customer managed appliances.",
-    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-11T07:06:30.000Z",
-    "fetchedAt": "2026-12-11T09:11:24.998Z"
   }
 ]
