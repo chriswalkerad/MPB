@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-26",
+    "date": "2026-12-26",
+    "title": "Patch sprint: Linux backdoor, Adminer RCE, and card fraud",
+    "intro": "Busy morning: a Linux supply chain backdoor, a critical Adminer bug, and fresh card fraud. Patch fast, lock down payments, and watch your WordPress footprint.",
+    "items": [
+      {
+        "heading": "Backdoored Anacron in Debian, Ubuntu, Kali",
+        "body": "Google flagged a year-old backdoored Anacron package that lets low privilege users escalate to root on affected distros. Patch those systems now, then review cron jobs and recent privilege escalations for signs of abuse. If you manage golden images, refresh them to pull in the fixed packages.",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "year-old-anacron-backdoor-hits-debian-ubuntu-kali-2026-12-25"
+      },
+      {
+        "heading": "Adminer pre-auth RCE, Docker image vulnerable",
+        "body": "A 9.8 severity bug lets attackers hit Adminer through the login page without credentials, and the official Docker image is impacted. Upgrade to 6.3.4, rebuild any containers, and stop exposing Adminer to the internet. Lock it behind a VPN or IP allowlist until you can verify every instance is fixed.",
+        "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "critical-pre-auth-rce-in-adminer-docker-image-still-vulnerab-2026-12-25"
+      },
+      {
+        "heading": "Nexi breach exposes card data, some CVVs",
+        "body": "Card details from 42,000 transactions were exposed at payment processor Nexi, with some CVVs in the mix. If you or your clients process with Nexi, enable aggressive fraud monitoring, notify affected customers, and rotate any API keys. Also ensure tokenization and 3-D Secure are enforced to blunt follow on fraud.",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "nexi-breach-exposes-42-000-transactions-card-data-some-cvvs-2026-12-26"
+      },
+      {
+        "heading": "wolfSSL mTLS bypasses, patch libraries and firmware",
+        "body": "Three flaws allowed client certificate checks to be bypassed so unauthenticated traffic could pass as trusted. Apply the available patches and track firmware releases from any appliance or product that embeds wolfSSL. Until fully updated, minimize exposure of mTLS endpoints and increase logging on those services.",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "wolfssl-mtls-bypass-bugs-patched-update-libraries-and-firmwa-2026-12-25"
+      },
+      {
+        "heading": "Compromised OPNsense scanned 351k WordPress sites",
+        "body": "Researchers observed a university OPNsense firewall used to probe 351,000 WordPress sites. Expect more mass scanning from hijacked infrastructure, so harden your WP installs, lock down or disable XML-RPC, and watch WAF logs for brute force and plugin probing. If you host WordPress, tighten plugin updates and remove abandonware.",
+        "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "compromised-opnsense-used-to-scan-351k-wordpress-sites-2026-12-25"
+      },
+      {
+        "heading": "WebRTC skimmer hits Supre, 32k cards at risk",
+        "body": "A Magecart style checkout skimmer used WebRTC to siphon card data from Supre customers, putting 32,000 at risk. Lock down checkout pages by auditing third party scripts, enforcing CSP and Subresource Integrity, and preferring hosted payment iframes. Monitor for unexpected outbound WebRTC from browsers during checkout.",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "webrtc-skimmer-hits-supre-32k-customers-card-data-at-risk-2026-12-26"
+      },
+      {
+        "heading": "Interpol seizes $142M, fraud crews adapt",
+        "body": "Interpol disrupted online fraud rings and seized $142 million, but BEC, investment and romance scams will keep rolling. Tighten payment verification, train users to spot social engineering, and monitor for sneaky mailbox rules and MFA fatigue. Use call back verification on wire changes and quarantine risky domains.",
+        "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "interpol-busts-online-fraud-rings-142m-seized-2026-12-25"
+      },
+      {
+        "heading": "Wireshark adds distribution stats",
+        "body": "A new distribution statistics view helps quickly spot baselines and outliers in packet captures. Upgrade Wireshark and add this view to your incident response and troubleshooting workflow. It can shave minutes off triage when you are hunting noisy hosts or odd protocols.",
+        "url": "https://isc.sans.edu/diary/rss/33654",
+        "source": "SANS ISC",
+        "category": "defense",
+        "storySlug": "wireshark-adds-distribution-stats-to-speed-up-traffic-triage-2026-12-25"
+      }
+    ],
+    "signOff": "Patch, rotate keys, and grab that first ticket.",
+    "generatedAt": "2026-12-26T18:09:32.205Z"
+  },
+  {
     "slug": "2026-12-25",
     "date": "2026-12-25",
     "title": "Patch PaperCut, squash a Linux backdoor, update iOS now",
@@ -2024,79 +2098,5 @@
     ],
     "signOff": "Alright, tickets await.",
     "generatedAt": "2026-11-24T00:57:07.117Z"
-  },
-  {
-    "slug": "2026-11-22",
-    "date": "2026-11-22",
-    "title": "Backdoored routers, upload RCEs, and leaky AI",
-    "intro": "Busy patch day with active exploitation and messy fallout. Tighten network edges, harden upload paths, and treat AI like a chatty intern.",
-    "items": [
-      {
-        "heading": "Patch GL.iNet cloud flaw now",
-        "body": "Attackers are abusing a cloud-side issue to backdoor GL.iNet routers and KVM devices. If you manage these, kill cloud remote management, update firmware, rotate credentials, and sweep for persistence. This is live fire, prioritize edge gear before the workday traffic hits.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "patch-gl-inet-cloud-flaw-routers-and-kvms-backdoored-2026-11-22"
-      },
-      {
-        "heading": "Ghostscript upload bug enables sandbox escape",
-        "body": "Crafted file uploads can trigger command execution when Ghostscript or ImageMagick processes PS or PDF content. Update to patched builds and block or isolate PS/PDF handling for untrusted uploads. If your app converts user files, assume exposure and move the converters behind tight sandboxes.",
-        "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "patch-ghostscript-now-sandbox-escape-rce-via-file-uploads-2026-11-22"
-      },
-      {
-        "heading": "Rackspace Spot breach exposed K8s secrets",
-        "body": "Stolen credentials let attackers access customer clusters, exposing Kubernetes secrets and tokens. Rotate everything tied to Rackspace Spot, hunt for rogue deployments, and clamp down API keys with MFA. If you federate access, review trust relationships and audit cluster activity now.",
-        "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "rackspace-spot-breach-exposed-customer-kubernetes-secrets-2026-11-21"
-      },
-      {
-        "heading": "Entra Connect Health data exposure",
-        "body": "Microsoft reports a flaw let attackers access administrator email addresses and tenant configuration data. Audit Entra Connect Health usage, rotate credentials, and review access logs for odd pulls. Treat exposed emails as targets for phishing and tighten conditional access.",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "microsoft-entra-connect-health-bug-exposed-admin-emails-tena-2026-11-21"
-      },
-      {
-        "heading": "Cleverbridge breach: full card data stolen",
-        "body": "The e-commerce platform says card numbers and CVVs were taken. Assume any payment data processed via Cleverbridge is compromised, notify affected customers, monitor for fraud, and prep for chargebacks. Coordinate with banks and adjust fraud rules to cut losses.",
-        "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "cleverbridge-breach-exposes-card-numbers-and-cvvs-2026-11-22"
-      },
-      {
-        "heading": "Debian Ubuntu rsyslog timestamp gotchas",
-        "body": "Dropping a directive in early 2023 changed syslog timestamp formats, breaking some SIEM parsers and correlations. Review rsyslog configs and normalize formats, then test parser behavior end to end. Fixing this now beats discovering gaps during incident response.",
-        "url": "https://isc.sans.edu/diary/rss/33530",
-        "source": "SANS ISC",
-        "category": "defense",
-        "storySlug": "check-rsyslog-timestamp-formats-on-debian-and-ubuntu-2026-11-22"
-      },
-      {
-        "heading": "OpenRouter ejects hosts over prompt theft",
-        "body": "Months of prompt leakage were traced to certain AI hosting providers, and three routes were cut. Assume prompts can leak, audit which routes your apps use, and strip sensitive data from prompts. For anything confidential, prefer self-hosted or well-vetted inference.",
-        "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-        "source": "The Hacker News",
-        "category": "ai-security",
-        "storySlug": "openrouter-drops-3-ai-hosts-after-months-of-prompt-theft-2026-11-22"
-      },
-      {
-        "heading": "Signal clamps assistants from grabbing chats",
-        "body": "Signal added controls to stop Siri and Android assistants like Gemini from capturing chat content. Have privacy-minded users update, enable screenshot blocking on iOS, and tweak the new Android settings. This reduces accidental data exposure from convenience features.",
-        "url": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "signal-blocks-siri-and-android-assistants-from-capturing-cha-2026-11-22"
-      }
-    ],
-    "signOff": "Patch, rotate, and keep an eye on the logs before the tickets start flying.",
-    "generatedAt": "2026-11-22T20:23:10.534Z"
   }
 ]
