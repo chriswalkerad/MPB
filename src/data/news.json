@@ -1,5 +1,19 @@
 [
   {
+    "slug": "interpol-busts-online-fraud-rings-142m-seized-2026-12-25",
+    "title": "Interpol busts online fraud rings, $142M seized",
+    "originalTitle": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "summary": "Expect ongoing BEC, investment and romance scams, so tighten payment verification, train users, and monitor email rules and MFA as criminals adapt despite Interpol's latest crackdown.",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-25T22:10:54.000Z",
+    "fetchedAt": "2026-12-26T05:45:30.503Z"
+  },
+  {
     "slug": "compromised-opnsense-used-to-scan-351k-wordpress-sites-2026-12-25",
     "title": "Compromised OPNsense used to scan 351k WordPress sites",
     "originalTitle": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
