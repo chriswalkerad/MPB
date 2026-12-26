@@ -1,5 +1,33 @@
 [
   {
+    "slug": "orlando-health-outage-tied-to-ai-powered-artex-attack-2026-12-26",
+    "title": "Orlando Health outage tied to AI-powered ARTEX attack",
+    "originalTitle": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "summary": "Assume AI-assisted intrusion speed, increase after-hours monitoring for healthcare clients, rehearse isolation and restore, and prepare downtime communications as attackers automate phish, discovery, and lateral movement.",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-26T16:49:38.000Z",
+    "fetchedAt": "2026-12-26T21:44:17.633Z"
+  },
+  {
+    "slug": "kali-linux-2026-4-adds-five-new-tools-gnome-51-refresh-2026-12-26",
+    "title": "Kali Linux 2026.4 adds five new tools, GNOME 51 refresh",
+    "originalTitle": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "summary": "Update your lab VMs and review the new tooling so you can tune detections, train staff, and emulate what adversaries will actually download and run next.",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-26T14:31:40.000Z",
+    "fetchedAt": "2026-12-26T21:44:17.633Z"
+  },
+  {
     "slug": "nexi-breach-exposes-42-000-transactions-card-data-some-cvvs-2026-12-26",
     "title": "Nexi breach exposes 42,000 transactions' card data, some CVVs",
     "originalTitle": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
