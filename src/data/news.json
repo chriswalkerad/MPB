@@ -1,5 +1,33 @@
 [
   {
+    "slug": "vodafone-uk-breach-exposes-bank-details-of-some-customers-2026-12-27",
+    "title": "Vodafone UK breach exposes bank details of some customers",
+    "originalTitle": "Vodafone data breach exposes banking details of some UK customers",
+    "summary": "Notify UK clients using Vodafone to monitor bank and card activity and expect phishing, as a breach exposed personal data, bank details, and partial payment info for under 25,000 customers.",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-27T16:40:59.000Z",
+    "fetchedAt": "2026-12-27T22:10:36.827Z"
+  },
+  {
+    "slug": "rogers-breach-hits-internet-and-tv-customers-2026-12-27",
+    "title": "Rogers breach hits internet and TV customers",
+    "originalTitle": "Rogers warns of data breach impacting internet and TV customers",
+    "summary": "Advise Canadian clients to verify account changes and watch for scams, after attackers accessed a Rogers internal system containing customer information for internet and TV users.",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-27T15:37:46.000Z",
+    "fetchedAt": "2026-12-27T22:10:36.827Z"
+  },
+  {
     "slug": "update-wireshark-now-5-0-1-fixes-17-vulnerabilities-2026-12-27",
     "title": "Update Wireshark now: 5.0.1 fixes 17 vulnerabilities",
     "originalTitle": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -2338,34 +2366,6 @@
     "altSources": [],
     "category": "threats",
     "publishedAt": "2026-12-14T05:00:12.000Z",
-    "fetchedAt": "2026-12-14T07:47:45.682Z"
-  },
-  {
-    "slug": "cloudflare-pulls-1-1-1-1-dns-in-belgium-on-january-2-2026-12-13",
-    "title": "Cloudflare pulls 1.1.1.1 DNS in Belgium on January 2",
-    "originalTitle": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-    "summary": "Audit resolver configs and migrate Belgian clients off 1.1.1.1 before January 2, then validate content filtering and logging continue to work with the new DNS provider.",
-    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-12-13T15:26:13.000Z",
-    "fetchedAt": "2026-12-14T07:47:45.682Z"
-  },
-  {
-    "slug": "use-deception-to-catch-ai-orchestrated-intrusions-early-2026-12-13",
-    "title": "Use deception to catch AI-orchestrated intrusions early",
-    "originalTitle": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-    "summary": "Deploy instrumented decoys and honey services to watch AI-led recon and exploitation, then turn those observations into detections and blocks before attackers reach production.",
-    "url": "https://isc.sans.edu/diary/rss/33618",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-13T15:02:32.000Z",
     "fetchedAt": "2026-12-14T07:47:45.682Z"
   }
 ]
