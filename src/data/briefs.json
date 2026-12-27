@@ -1,5 +1,55 @@
 [
   {
+    "slug": "2026-12-27",
+    "date": "2026-12-27",
+    "title": "Patch Wireshark, brace for AI ops, lock down payments",
+    "intro": "Patch your sniffers, tighten payment flows, and plan for faster intrusions. Quick hits you can act on before the phone starts ringing.",
+    "items": [
+      {
+        "heading": "Wireshark 5.0.1 patches 17 flaws",
+        "body": "Packet jockeys, grab the update. Version 5.0.1 closes 17 security holes and fixes eight crash or corruption bugs, reducing risk on analysis workstations and jump boxes. Push the upgrade wherever captures are opened and scrub old builds from gold images.",
+        "url": "https://isc.sans.edu/diary/rss/33656",
+        "source": "SANS ISC",
+        "category": "vulnerabilities",
+        "storySlug": "update-wireshark-now-5-0-1-fixes-17-vulnerabilities-2026-12-27"
+      },
+      {
+        "heading": "AI-accelerated attack knocks Orlando Health",
+        "body": "Attackers are leaning on automation for phishing, discovery, and lateral movement, and it shows. Assume after hours speed, raise monitoring for healthcare clients, drill isolation and restore, and have downtime comms ready so front desks are not flying blind.",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "source": "BleepingComputer",
+        "category": "threats",
+        "storySlug": "orlando-health-outage-tied-to-ai-powered-artex-attack-2026-12-26"
+      },
+      {
+        "heading": "Nexi breach puts card data at risk",
+        "body": "A payment processor incident exposed details from 42,000 transactions, with some CVVs included. If you run through Nexi, light up fraud monitoring and chargeback workflows, alert affected customers, rotate API keys, and confirm tokenization and 3-D Secure are enabled.",
+        "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "nexi-breach-exposes-42-000-transactions-card-data-some-cvvs-2026-12-26"
+      },
+      {
+        "heading": "WebRTC skimmer hits Supre checkout",
+        "body": "A browser skimmer using WebRTC put around 32,000 customers' card data at risk. Lock down your carts: review third party scripts, enforce CSP and Subresource Integrity, prefer hosted payment iframes, and alert on odd outbound WebRTC from checkout pages.",
+        "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "webrtc-skimmer-hits-supre-32k-customers-card-data-at-risk-2026-12-26"
+      },
+      {
+        "heading": "Kali 2026.4 refreshes tools and GNOME 51",
+        "body": "The new release adds five tools and updates the desktop. Refresh your lab VMs, kick the tires on the additions, and use them to shape detections, training, and the same tradecraft your adversaries will go grab.",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "kali-linux-2026-4-adds-five-new-tools-gnome-51-refresh-2026-12-26"
+      }
+    ],
+    "signOff": "Good luck out there, and may the printers behave.",
+    "generatedAt": "2026-12-27T18:29:55.802Z"
+  },
+  {
     "slug": "2026-12-26",
     "date": "2026-12-26",
     "title": "Patch sprint: Linux backdoor, Adminer RCE, and card fraud",
@@ -2032,71 +2082,5 @@
     ],
     "signOff": "Ship the patches, ping the devs, grab a coffee.",
     "generatedAt": "2026-11-25T22:35:37.468Z"
-  },
-  {
-    "slug": "2026-11-24",
-    "date": "2026-11-24",
-    "title": "Hijacked consoles, stolen keys, and clickless RCE",
-    "intro": "Attackers are lifting secrets and riding your remote tools. Tighten up before the first coffee cools.",
-    "items": [
-      {
-        "heading": "ScreenConnect client bug let attackers hijack tech PCs",
-        "body": "A critical flaw in ScreenConnect clients is being exploited to run payloads on technicians' machines. Update both servers and all deployed clients immediately, then audit guest session activity and restrict who can initiate or elevate sessions. If you see odd tool execution or new persistence on tech endpoints, assume compromise and reimage.",
-        "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-        "source": "The Hacker News",
-        "category": "vulnerabilities",
-        "storySlug": "screenconnect-bug-let-attackers-hijack-msp-tech-pcs-2026-11-23"
-      },
-      {
-        "heading": "Azure APIM Classic exploited to steal API secrets",
-        "body": "Microsoft reports attackers abused an Azure API Management Classic bug to grab stored credentials, with impacts noted across sectors including energy. Rotate all keys and tokens tied to APIM Classic, migrate off Classic tiers, and comb logs for unusual key use. Lock down where secrets are stored and minimize long‑lived keys.",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "microsoft-azure-apim-classic-flaw-used-to-steal-api-secrets-2026-11-23"
-      },
-      {
-        "heading": "Cisco Expressway zero click RCE under active attack",
-        "body": "CVE-2026-76466 is being exploited to compromise Cisco Expressway, no user interaction required. Patch to the latest releases now, limit external exposure, and hunt for signs of lateral movement from the appliance. If patching is delayed, isolate and increase monitoring for anomalous processes and connections.",
-        "url": "https://www.helpnetsecurity.com/2026/11/23/cisco-expressway-vulnerability-exploited-cve-2026-76466/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "cisco-expressway-zero-click-rce-is-under-active-attack-2026-11-23"
-      },
-      {
-        "heading": "N-able Mail Assure SSRF exploited, patch now",
-        "body": "A critical SSRF in Mail Assure and SpamExperts was found during a breach and is on CISA's KEV list. Patch immediately, restrict API access by IP and key scope, and review recent logs for suspicious API calls. If you provide this as a service, notify customers and rotate credentials tied to the platform.",
-        "url": "https://www.securityweek.com/n-able-patches-critical-flaw-disclosed-after-mail-assure-cyberattack/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "n-able-patches-critical-mail-assure-flaw-found-during-breach-2026-11-23"
-      },
-      {
-        "heading": "GL.iNet cloud breach pushed malware via GoodCloud",
-        "body": "Attackers abused GL.iNet's GoodCloud to push malware to customer routers and KVMs. Disconnect affected devices from the cloud, flash clean firmware, and rotate all credentials. Treat the management account as compromised and validate that downstream networks did not inherit the malware.",
-        "url": "https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/",
-        "source": "Help Net Security",
-        "category": "threats",
-        "storySlug": "gl-inet-cloud-breach-pushed-malware-to-routers-and-kvms-2026-11-23"
-      },
-      {
-        "heading": "Entra Connect Health API exposed tenant contact and config data",
-        "body": "Microsoft says attackers accessed tenant technical contact emails and configuration via an Entra Connect Health API flaw. Check your tenant for unusual API access, follow Microsoft's update guidance, and rotate any exposed contacts or service credentials. Expect targeted phishing using those contacts, add extra verification on change requests.",
-        "url": "https://www.helpnetsecurity.com/2026/11/23/microsoft-entra-connect-health-vulnerability-tenant-data/",
-        "source": "Help Net Security",
-        "category": "vulnerabilities",
-        "storySlug": "entra-connect-health-api-bug-exposed-tenant-contact-and-conf-2026-11-23"
-      },
-      {
-        "heading": "OpenRouter drops AI vendors after prompt and secret leaks",
-        "body": "OpenRouter removed three model providers for mishandling data and exposing user prompts and credentials. Review any AI integrations, strip secrets from prompts, and enforce vendor data retention and redaction policies. If a model needs credentials, proxy them through your systems and log access.",
-        "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
-        "source": "BleepingComputer",
-        "category": "ai-security",
-        "storySlug": "openrouter-drops-ai-providers-after-prompt-and-secret-leaks-2026-11-23"
-      }
-    ],
-    "signOff": "Alright, tickets await.",
-    "generatedAt": "2026-11-24T00:57:07.117Z"
   }
 ]
