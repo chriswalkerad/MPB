@@ -1,5 +1,19 @@
 [
   {
+    "slug": "update-wireshark-now-5-0-1-fixes-17-vulnerabilities-2026-12-27",
+    "title": "Update Wireshark now: 5.0.1 fixes 17 vulnerabilities",
+    "originalTitle": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+    "summary": "Upgrade Wireshark to 5.0.1 immediately, it patches 17 security issues and eight bugs that could crash or corrupt captures, reducing risk on analyst and jump box systems.",
+    "url": "https://isc.sans.edu/diary/rss/33656",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-27T09:37:43.000Z",
+    "fetchedAt": "2026-12-27T13:05:38.875Z"
+  },
+  {
     "slug": "orlando-health-outage-tied-to-ai-powered-artex-attack-2026-12-26",
     "title": "Orlando Health outage tied to AI-powered ARTEX attack",
     "originalTitle": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
