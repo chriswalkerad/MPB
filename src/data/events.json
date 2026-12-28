@@ -23199,5 +23199,23 @@
     "url": "https://cybersecuritysummit.com/summits/",
     "source": "Cybersecurity Summit",
     "description": "This one-day summit lands at the Santa Clara Marriott for a concentrated dose of security talks and vendor insights. Show up ready to learn and compare notes with your Bay Area peers."
+  },
+  {
+    "name": "Dallas Hackers Association: 2027.01.06/0x0092",
+    "slug": "dallas-hackers-association-2027-01-06-0x0092",
+    "date": "2027-01-06T19:00:00",
+    "type": "meetup",
+    "format": "in-person",
+    "city": "Dallas",
+    "state": "TX",
+    "region": "southwest",
+    "cost": "",
+    "tags": [
+      "Community & General",
+      "Networking & Career"
+    ],
+    "url": "https://www.meetup.com/dallas-hackers-association/events/317940780/",
+    "source": "Dallas Hackers Association (Meetup)",
+    "description": "Monthly DHA meetup with community firetalks and show-and-tell style demos, bring something to share or just learn from the room. Grassroots vibe, real practitioner stories, zero sales fluff."
   }
 ]
