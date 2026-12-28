@@ -1,5 +1,89 @@
 [
   {
+    "slug": "many-ai-agents-have-human-level-access-few-orgs-can-trace-th-2026-12-28",
+    "title": "Many AI agents have human-level access, few orgs can trace them",
+    "originalTitle": "Companies give AI agents human-level access, often without a key security control",
+    "summary": "Scope AI agents to least privilege, give each a distinct identity with logs and secret scoping, survey shows over half lack key controls when agents get human-like permissions.",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-28T06:00:46.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
+    "slug": "critical-cacti-bug-lets-no-login-admin-creation-on-some-ngin-2026-12-28",
+    "title": "Critical Cacti bug lets no-login admin creation on some Nginx setups",
+    "originalTitle": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "summary": "Upgrade Cacti and configure Nginx to enforce file existence checks, because on 1.2.0 through 1.2.31 an unauthenticated attacker can create a persistent admin account via PHP-FPM handling.",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T05:46:55.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
+    "slug": "mistral-ai-s-vibe-sandboxes-breached-customer-code-and-secre-2026-12-28",
+    "title": "Mistral AI's Vibe sandboxes breached, customer code and secrets at risk",
+    "originalTitle": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "summary": "If your teams used Vibe for coding or office tasks, assume exposed sandboxes may hold repo code and credentials, rotate secrets, and review access logs while awaiting fuller incident details from Mistral.",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-28T04:34:56.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
+    "slug": "patch-activemq-now-unauthenticated-rce-via-websockets-2026-12-28",
+    "title": "Patch ActiveMQ now, unauthenticated RCE via WebSockets",
+    "originalTitle": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "summary": "If your ActiveMQ Classic brokers expose the WebSocket connector, upgrade to 5.19.13 or 6.4.1 immediately, or disable WebSockets, to block unauthenticated remote code execution.",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T04:16:20.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
+    "slug": "no-login-rce-exploit-hits-halopsa-hosted-service-pulled-offl-2026-12-28",
+    "title": "No-login RCE exploit hits HaloPSA, hosted service pulled offline",
+    "originalTitle": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "summary": "Disable or isolate internet-exposed HaloPSA servers now, expect Halo's hosted service downtime, and watch for vendor patches and signs of compromise after a no-login RCE exploit dropped.",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-28T03:49:24.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
+    "slug": "vim-bug-runs-commands-on-file-open-update-to-9-2-1608-2026-12-28",
+    "title": "Vim bug runs commands on file open, update to 9.2.1608",
+    "originalTitle": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "summary": "Update terminal Vim to 9.2.1608 immediately, crafted files can execute shell commands even with strict modeline enabled, and avoid opening untrusted files until patched.",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T03:04:29.000Z",
+    "fetchedAt": "2026-12-28T06:14:32.541Z"
+  },
+  {
     "slug": "vodafone-uk-breach-exposes-bank-details-of-some-customers-2026-12-27",
     "title": "Vodafone UK breach exposes bank details of some customers",
     "originalTitle": "Vodafone data breach exposes banking details of some UK customers",
@@ -2352,20 +2436,6 @@
     "altSources": [],
     "category": "threats",
     "publishedAt": "2026-12-14T06:30:32.000Z",
-    "fetchedAt": "2026-12-14T07:47:45.682Z"
-  },
-  {
-    "slug": "healthcare-ransom-median-hits-1-5m-stolen-creds-lead-attacks-2026-12-14",
-    "title": "Healthcare ransom median hits $1.5M, stolen creds lead attacks",
-    "originalTitle": "Healthcare’s median ransom payment hits $1.5 million",
-    "summary": "If you support healthcare, clamp down on identity risk now, enforce phishing-resistant MFA, monitor for credential abuse, and rehearse ransomware response playbooks as median ransoms reach $1.5M.",
-    "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-14T05:00:12.000Z",
     "fetchedAt": "2026-12-14T07:47:45.682Z"
   }
 ]
