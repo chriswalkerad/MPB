@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-28",
+    "date": "2026-12-28",
+    "title": "PaperCut zero days and poisoned packages, fix fast",
+    "intro": "Active exploits and tainted packages are in play. Patch PaperCut, clean dev environments, and rotate keys before the coffee gets cold.",
+    "items": [
+      {
+        "heading": "PaperCut NG/MF zero days are being exploited",
+        "body": "Attackers are actively hitting PaperCut NG and MF, with two zero days used to breach exposed servers. If you run PaperCut, pull it off the internet and apply the new patches immediately, then review logs and identity stores for suspicious activity. MSPs should prioritize customers with public PaperCut endpoints and rotate creds tied to print management.",
+        "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "patch-now-papercut-ng-mf-zero-days-exploited-in-the-wild-2026-12-28"
+      },
+      {
+        "heading": "Malicious PyPI adalflow steals AI and cloud secrets",
+        "body": "PyPI releases of adalflow versions 1.1.5 through 1.1.13 drop a credential stealer that sticks around even after uninstall. Remove those versions, then rotate AI API keys, cloud credentials, and SSH keys used on affected machines. Sweep developer endpoints for persistence and rebuild any projects that pulled the package from clean sources.",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "malicious-pypi-adalflow-releases-steal-ai-and-cloud-credenti-2026-12-28"
+      },
+      {
+        "heading": "NPM CryRaster hid a Windows RAT in an SVG",
+        "body": "Now-removed CryRaster packages delivered a Windows remote access tool through an SVG-embedded installer. If your environment pulled CryRaster, rebuild from clean sources and hunt for RAT activity on Windows endpoints, including unusual processes spawned via image files. Block risky SVG handling paths and audit package allowlists.",
+        "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+        "source": "The Hacker News",
+        "category": "threats",
+        "storySlug": "split-npm-packages-hide-windows-rat-in-svg-logo-trick-2026-12-28"
+      },
+      {
+        "heading": "Mistral Vibe sandboxes were accessed",
+        "body": "Attackers accessed code, files, and session histories in Mistral Vibe sandboxes in early November. If your team stored tokens or credentials there, rotate them now and review any data or secrets that may have been exposed. Lock down AI tooling with least privilege and limit what lands in shared sandboxes.",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "source": "BleepingComputer",
+        "category": "ai-security",
+        "storySlug": "mistral-ai-breach-hits-vibe-sandboxes-rotate-credentials-now-2026-12-28"
+      },
+      {
+        "heading": "Exchange Online to disable SMTP basic auth by default",
+        "body": "Microsoft will turn off SMTP basic auth by default starting late January 2027. Inventory scanners, apps, and mail flows that still use basic, then migrate to OAuth or modern alternatives and test failover before the switch. Get change windows on the calendar so you are not debugging mail queues at midnight.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "source": "BleepingComputer",
+        "category": "industry",
+        "storySlug": "exchange-online-will-disable-smtp-basic-auth-by-default-in-j-2026-12-28"
+      },
+      {
+        "heading": "Teams adds custom file type blocking",
+        "body": "You can now define tenant level file extensions to block in Microsoft Teams beyond the default list. Tighten policies to stop risky attachments, think scripts, installers, and archives, and align the block list with your endpoint controls. Roll out gradually and communicate to users so collaboration does not grind to a halt.",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "source": "BleepingComputer",
+        "category": "defense",
+        "storySlug": "teams-now-lets-admins-block-custom-file-types-2026-12-28"
+      },
+      {
+        "heading": "Free tool flags AWS IAM self escalation paths",
+        "body": "Pathbreak-audit can scan AWS accounts to find roles that can escalate to admin and suggests least privilege fixes. Run it across accounts, then apply and test the recommended policy changes to remove risky grants. Add it to CI pipelines so new roles do not reintroduce the same problems.",
+        "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+        "source": "Help Net Security",
+        "category": "defense",
+        "storySlug": "free-tool-finds-aws-iam-roles-that-can-self-escalate-to-admi-2026-12-28"
+      },
+      {
+        "heading": "AI agents often get human level access without guardrails",
+        "body": "A survey says over half of organizations lack key controls when AI agents are granted human like permissions. Scope agents to least privilege, give each a distinct identity, log their actions, and constrain secrets to what is needed. Treat agents like service accounts, not trusted coworkers.",
+        "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "many-ai-agents-have-human-level-access-few-orgs-can-trace-th-2026-12-28"
+      }
+    ],
+    "signOff": "Patch, rotate, and keep the queues moving.",
+    "generatedAt": "2026-12-28T23:24:38.465Z"
+  },
+  {
     "slug": "2026-12-27",
     "date": "2026-12-27",
     "title": "Patch Wireshark, brace for AI ops, lock down payments",
@@ -2008,79 +2082,5 @@
     ],
     "signOff": "Good hunting, and may your patches apply clean on the first try.",
     "generatedAt": "2026-11-26T22:23:31.235Z"
-  },
-  {
-    "slug": "2026-11-25",
-    "date": "2026-11-25",
-    "title": "Passwords, patches, and poisoned packages",
-    "intro": "Busy day: a 1Password breach, active RCEs, and KEV got bigger. Get the patches moving and warn your developers.",
-    "items": [
-      {
-        "heading": "1Password breach via hacked GitHub, secrets at risk",
-        "body": "1Password says an employee’s GitHub account was compromised, and malicious code hit backend systems to exfiltrate some customer data. Treat any client secrets as potentially exposed, rotate tokens and passwords, and watch for follow-on phishing against users and admins. Track the vendor’s advisories and monitor for unusual access attempts.",
-        "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "1password-breach-via-hacked-github-account-steals-customer-d-2026-11-25"
-      },
-      {
-        "heading": "Critical Drupal RCE under active exploit",
-        "body": "Attackers are hijacking unpatched Drupal sites via a Fail2Install installer flaw that allows unauthenticated code execution. Patch immediately, disable or restrict installer paths, and add a WAF rule if you cannot patch today.",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "critical-drupal-rce-under-active-attack-patch-now-2026-11-25"
-      },
-      {
-        "heading": "10 new KEV entries, including retail controllers",
-        "body": "CISA added ten actively exploited vulnerabilities to its KEV catalog, including multiple Danfoss AK-SM controller flaws used by grocers and HPE enterprise bugs. Prioritize remediation and compensating controls for anything that matches your inventory, especially internet exposed or store-facing systems.",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-        "source": "CISA Advisories",
-        "category": "vulnerabilities",
-        "storySlug": "cisa-adds-10-exploited-bugs-to-kev-retail-danfoss-controller-2026-11-25"
-      },
-      {
-        "heading": "Attackers probing GeoServer RCE chains",
-        "body": "Researchers are seeing active scans for two high severity GeoServer bugs that enable unauthenticated file reads and remote code execution. Update to the latest release now and keep GeoServer off the public internet, or lock it behind authentication and IP allowlists.",
-        "url": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-        "source": "SecurityWeek",
-        "category": "vulnerabilities",
-        "storySlug": "geoserver-flaws-probed-for-rce-chains-attackers-are-poking-n-2026-11-25"
-      },
-      {
-        "heading": "FinCEN offline after incident, deadlines extended",
-        "body": "The U.S. Treasury’s FinCEN disconnected some systems after unauthorized access and is granting extra time for impacted Bank Secrecy Act filings. If you support financial clients, confirm which reports have extensions, adjust compliance calendars, and warn staff to be cautious of spoofed notices.",
-        "url": "https://www.securityweek.com/us-treasurys-fincen-disconnects-systems-following-cyber-incident/",
-        "source": "SecurityWeek",
-        "category": "industry",
-        "storySlug": "fincen-takes-systems-offline-after-cyber-incident-filing-dea-2026-11-25"
-      },
-      {
-        "heading": "November Microsoft patches trigger auth issues",
-        "body": "Microsoft acknowledged authentication problems tied to a recent RCE fix in the November updates. Expect some login failures, so test mitigations or rollbacks in rings and monitor closely while waiting on a permanent fix.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "november-microsoft-patches-trigger-authentication-issues-for-2026-11-25"
-      },
-      {
-        "heading": "Fake .NET job lures push malicious NuGet packages",
-        "body": "Attackers ran a bogus recruitment campaign and seeded 13 NuGet packages to drop malware and pivot from developer machines into wider environments. Alert dev teams, audit recent NuGet additions, and enforce package allowlists with CI checks.",
-        "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-        "source": "Dark Reading",
-        "category": "threats",
-        "storySlug": "fake-net-job-tests-push-malicious-nuget-packages-to-devs-2026-11-25"
-      },
-      {
-        "heading": "Leaked AWS keys abused in seconds",
-        "body": "Researchers planted decoy credentials in public Docker images and saw bots use them in under eight seconds. Lock down CI/CD secrets, enable automated key safeguards and revocation, and block pushes that contain credentials.",
-        "url": "https://www.helpnetsecurity.com/2026/11/25/docker-aws-key-exposure-bots/",
-        "source": "Help Net Security",
-        "category": "defense",
-        "storySlug": "leaked-aws-keys-are-abused-in-seconds-docker-decoy-study-sho-2026-11-25"
-      }
-    ],
-    "signOff": "Ship the patches, ping the devs, grab a coffee.",
-    "generatedAt": "2026-11-25T22:35:37.468Z"
   }
 ]
