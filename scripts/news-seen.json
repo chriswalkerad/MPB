@@ -1,6 +1,4 @@
 {
-  "https://simonwillison.net/2026/Nov/27/datasette-charts/": "2026-11-28T07:40:28.176Z",
-  "https://simonwillison.net/2026/Nov/27/datasette-mcp/": "2026-11-28T07:40:28.176Z",
   "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/": "2026-11-28T19:57:33.733Z",
   "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": "2026-11-28T19:57:33.733Z",
   "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": "2026-11-28T19:57:33.733Z",
@@ -1263,5 +1261,23 @@
   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": "2026-12-28T06:14:32.541Z",
   "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": "2026-12-28T06:14:32.541Z",
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": "2026-12-28T06:14:32.541Z",
-  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": "2026-12-28T06:14:32.541Z"
+  "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": "2026-12-28T06:14:32.541Z",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": "2026-12-28T16:35:06.554Z",
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": "2026-12-28T16:35:06.554Z",
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": "2026-12-28T16:35:06.554Z",
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": "2026-12-28T16:35:06.554Z",
+  "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": "2026-12-28T16:35:06.554Z",
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": "2026-12-28T16:35:06.554Z",
+  "https://therecord.media/france-cyberattack-ransomware-anubis": "2026-12-28T16:35:06.554Z",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": "2026-12-28T16:35:06.554Z",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": "2026-12-28T16:35:06.554Z",
+  "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": "2026-12-28T16:35:06.554Z",
+  "https://therecord.media/krakow-poland-cyberattack-outages": "2026-12-28T16:35:06.554Z",
+  "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": "2026-12-28T16:35:06.554Z",
+  "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": "2026-12-28T16:35:06.554Z",
+  "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/": "2026-12-28T16:35:06.554Z",
+  "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": "2026-12-28T16:35:06.554Z",
+  "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": "2026-12-28T16:35:06.554Z",
+  "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": "2026-12-28T16:35:06.554Z",
+  "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/": "2026-12-28T16:35:06.554Z"
 }

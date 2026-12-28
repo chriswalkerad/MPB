@@ -1,5 +1,108 @@
 [
   {
+    "slug": "malicious-pypi-adalflow-releases-steal-ai-and-cloud-credenti-2026-12-28",
+    "title": "Malicious PyPI adalflow releases steal AI and cloud credentials",
+    "originalTitle": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "summary": "Remove adalflow versions 1.1.5 to 1.1.13, then rotate AI API keys, cloud creds and SSH keys, the packages drop a stealer that persists after uninstall.",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-28T16:09:24.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "split-npm-packages-hide-windows-rat-in-svg-logo-trick-2026-12-28",
+    "title": "Split npm packages hide Windows RAT in SVG logo trick",
+    "originalTitle": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "summary": "If your org pulled the now-removed CryRaster npm packages, rebuild from clean sources and hunt for Windows RAT activity delivered via an SVG-embedded installer.",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-28T16:04:50.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "mistral-ai-breach-hits-vibe-sandboxes-rotate-credentials-now-2026-12-28",
+    "title": "Mistral AI breach hits Vibe sandboxes, rotate credentials now",
+    "originalTitle": "Mistral AI discloses breach, asks users to rotate credentials",
+    "summary": "If your team used Mistral Vibe, rotate any credentials and tokens stored in sandboxes, attackers accessed code, files and session histories in early November.",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-28T15:45:22.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "exchange-online-will-disable-smtp-basic-auth-by-default-in-j-2026-12-28",
+    "title": "Exchange Online will disable SMTP basic auth by default in January",
+    "originalTitle": "Microsoft to disable Exchange Online basic auth by default in January",
+    "summary": "Migrate any mail flows and devices off basic auth to OAuth or modern alternatives, Microsoft will turn off SMTP basic auth by default starting late January 2027.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "industry",
+    "publishedAt": "2026-12-28T14:39:18.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "teams-now-lets-admins-block-custom-file-types-2026-12-28",
+    "title": "Teams now lets admins block custom file types",
+    "originalTitle": "Microsoft Teams now lets admins block custom file extensions",
+    "summary": "Update your Teams policies to block risky attachments beyond Microsoft's default list, you can now define custom file extensions per tenant.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-28T13:28:56.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "patch-now-papercut-ng-mf-zero-days-exploited-in-the-wild-2026-12-28",
+    "title": "Patch now: PaperCut NG/MF zero-days exploited in the wild",
+    "originalTitle": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "summary": "Disconnect PaperCut servers from the internet and apply today's patches immediately, attackers are actively exploiting two zero-days to breach NG/MF instances.",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T07:27:09.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "free-tool-finds-aws-iam-roles-that-can-self-escalate-to-admi-2026-12-28",
+    "title": "Free tool finds AWS IAM roles that can self-escalate to admin",
+    "originalTitle": "Free open-source scanner finds AWS roles that can make themselves admin",
+    "summary": "Run pathbreak-audit against your AWS accounts to surface privilege escalation paths, then apply the suggested least-privilege policy changes to remove risky grants.",
+    "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-28T06:30:17.000Z",
+    "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
     "slug": "many-ai-agents-have-human-level-access-few-orgs-can-trace-th-2026-12-28",
     "title": "Many AI agents have human-level access, few orgs can trace them",
     "originalTitle": "Companies give AI agents human-level access, often without a key security control",
@@ -2362,80 +2465,5 @@
     "category": "threats",
     "publishedAt": "2026-12-14T20:59:49.000Z",
     "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "m365-flaw-let-phishers-bypass-email-authentication-at-scale-2026-12-14",
-    "title": "M365 flaw let phishers bypass email authentication at scale",
-    "originalTitle": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-    "summary": "Tighten mail filtering and brand impersonation rules, monitor for SoftSeal-style messages from trusted brands and review secure mail gateways while Microsoft addresses the issue.",
-    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-14T14:04:56.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "windows-server-2016-hits-end-of-support-next-month-2026-12-14",
-    "title": "Windows Server 2016 hits end of support next month",
-    "originalTitle": "Microsoft: Windows Server 2016 reaches end of support next month",
-    "summary": "Plan immediate upgrades or Extended Security Updates, inventory any 2016 instances in client environments and budget for migration before patches stop.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-12-14T12:53:26.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "mitel-issues-hardening-script-as-micollab-flaws-are-exploite-2026-12-14",
-    "title": "Mitel issues hardening script as MiCollab flaws are exploited",
-    "originalTitle": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-    "summary": "Apply Mitel's revised hardening script immediately, restrict exposure of MiCollab and MiVB SVI from untrusted networks, and prepare to patch as soon as updates land.",
-    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-14T07:48:35.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "aisoc-open-source-ai-soc-to-auto-triage-alerts-2026-12-14",
-    "title": "AiSOC: open-source AI SOC to auto-triage alerts",
-    "originalTitle": "AiSOC: Open-source AI security operations center",
-    "summary": "If you pilot this open-source AI SOC, keep humans in the loop, constrain data access, and audit every agent action as it groups alerts and drafts investigations.",
-    "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-14T07:00:23.000Z",
-    "fetchedAt": "2026-12-14T07:47:45.682Z"
-  },
-  {
-    "slug": "phish-kit-hides-credential-trap-in-html-attachments-2026-12-14",
-    "title": "Phish kit hides credential trap in HTML attachments",
-    "originalTitle": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-    "summary": "Block or detonate .html attachments and strip active content, attackers are hiding multi-stage credential traps in HTML that look harmless in email.",
-    "url": "https://isc.sans.edu/diary/rss/33622",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-14T06:30:32.000Z",
-    "fetchedAt": "2026-12-14T07:47:45.682Z"
   }
 ]
