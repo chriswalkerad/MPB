@@ -1,5 +1,107 @@
 [
   {
+    "slug": "wyoming-declares-emergency-after-cyberattacks-on-state-syste-2026-12-29",
+    "title": "Wyoming declares emergency after cyberattacks on state systems",
+    "originalTitle": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+    "summary": "Multiple similar intrusions hit Wyoming state websites and infrastructure, tighten monitoring for public-sector clients, apply patches, and validate incident response readiness.",
+    "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-29T21:19:00.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
+    "slug": "papercut-patches-seven-exploited-flaws-update-now-2026-12-29",
+    "title": "PaperCut patches seven exploited flaws, update now",
+    "originalTitle": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "summary": "Internet-exposed PaperCut NG/MF servers are being hit via seven newly fixed bugs, so update immediately and remove admin interfaces from the public internet.",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T20:36:45.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
+    "slug": "critical-rce-in-bytedance-ui-tars-exploited-patch-fast-2026-12-29",
+    "title": "Critical RCE in ByteDance UI-TARS exploited, patch fast",
+    "originalTitle": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "summary": "Attackers are abusing CVE-2026-81735 to run unauthenticated commands on UI-TARS deployments, so update to the fixed release and restrict access to the agent services.",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T19:17:32.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
+    "slug": "anthropic-pulls-hidden-device-fingerprinting-from-claude-app-2026-12-29",
+    "title": "Anthropic pulls hidden device fingerprinting from Claude apps",
+    "originalTitle": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+    "summary": "After a quiet fraud prevention test, Anthropic removed fingerprinting code from Claude desktop and mobile apps, advise customers to update clients and review AI app telemetry settings.",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-29T16:11:45.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
+    "slug": "qemu-vm-escape-requires-full-power-cycle-not-just-reboot-2026-12-29",
+    "title": "QEMU VM escape requires full power cycle, not just reboot",
+    "originalTitle": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+    "summary": "A high-severity QEMU flaw lets admins in a guest break into the host, so patch hypervisors and perform full power cycles, not in-VM reboots, to apply fixes.",
+    "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T16:07:53.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
+    "slug": "hacker-stole-gemini-4-model-code-from-google-test-cloud-2026-12-29",
+    "title": "Hacker stole Gemini 4 model code from Google test cloud",
+    "originalTitle": "Testing environment for two AI models penetrated by attacker, Google says",
+    "summary": "Google says an attacker used a compromised employee credential to copy Gemini 4 model code from a test environment, review access controls, isolate AI labs, and monitor for model leaks.",
+    "url": "https://therecord.media/google-gemini-cyberattack-ai",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-29T15:45:00.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
+  },
+  {
     "slug": "citrix-cloud-breach-exposed-device-management-credentials-2026-12-29",
     "title": "Citrix Cloud Breach Exposed Device Management Credentials",
     "originalTitle": "Citrix says breach exposed customers’ device management credentials",
@@ -48,6 +150,20 @@
     "category": "threats",
     "publishedAt": "2026-12-29T13:00:19.000Z",
     "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "cisa-adds-glpi-and-carel-flaws-to-kev-fix-or-mitigate-now-2026-12-29",
+    "title": "CISA adds GLPI and CAREL flaws to KEV, fix or mitigate now",
+    "originalTitle": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "summary": "With active exploitation confirmed, patch GLPI core and plugins and address weak credentials in CAREL boss Supervisors, then add detections and asset scans for these KEV entries.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T12:00:00.000Z",
+    "fetchedAt": "2026-12-29T23:30:35.545Z"
   },
   {
     "slug": "microsoft-defender-web-blocking-broken-on-ios-27-2026-12-29",
@@ -2447,62 +2563,6 @@
     "altSources": [],
     "category": "defense",
     "publishedAt": "2026-12-16T00:11:40.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "m365-features-abused-to-spoof-100-brands-2026-12-15",
-    "title": "M365 features abused to spoof 100+ brands",
-    "originalTitle": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-    "summary": "Harden M365 mail flows and trust settings, attackers chained legitimate Microsoft 365 features to send tens of millions of brand-spoofing emails that bypassed authentication checks.",
-    "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-15T21:06:58.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "deutz-serdia-updates-hijacked-to-push-infostealer-2026-12-15",
-    "title": "DEUTZ SerDia updates hijacked to push infostealer",
-    "originalTitle": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-    "summary": "Verify and isolate your update channels, attackers hijacked DEUTZ SerDia’s update infrastructure to push an infostealer to hundreds of organizations, review code signing and network segmentation controls.",
-    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-15T20:00:03.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "trend-micro-breached-via-nemesiis-exploitation-2026-12-15",
-    "title": "Trend Micro breached via NemesIIS exploitation",
-    "originalTitle": "Trend Micro discloses data breach after NemesIIS attacks",
-    "summary": "Patch the IIS and .NET stack immediately, Trend Micro says attackers exploited the NemesIIS-targeted vulnerability to steal customer data and partner portal credentials from its systems.",
-    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-15T16:00:30.000Z",
     "fetchedAt": "2026-12-16T05:55:18.221Z"
   }
 ]
