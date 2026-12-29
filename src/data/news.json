@@ -1,5 +1,140 @@
 [
   {
+    "slug": "citrix-cloud-breach-exposed-device-management-credentials-2026-12-29",
+    "title": "Citrix Cloud Breach Exposed Device Management Credentials",
+    "originalTitle": "Citrix says breach exposed customers’ device management credentials",
+    "summary": "Rotate every credential, API key and certificate stored in Citrix Endpoint Management, attackers stole customer secrets after breaching the cloud service on Christmas Eve.",
+    "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-29T13:30:00.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "ansible-galaxy-breach-exposed-api-and-github-tokens-2026-12-29",
+    "title": "Ansible Galaxy Breach Exposed API and GitHub Tokens",
+    "originalTitle": "Red Hat Investigating Ansible Galaxy Hack",
+    "summary": "Pause automated pulls, audit and rotate tokens, Red Hat took Galaxy offline after attackers exploited a zero-day to run code during imports and leak credentials.",
+    "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      },
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+      }
+    ],
+    "category": "threats",
+    "publishedAt": "2026-12-29T13:00:19.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "microsoft-defender-web-blocking-broken-on-ios-27-2026-12-29",
+    "title": "Microsoft Defender web blocking broken on iOS 27",
+    "originalTitle": "Microsoft Defender fails to block malicious sites on iPhones",
+    "summary": "Do not rely on Defender for Endpoint Web Protection on iOS 27, Microsoft says it is failing to block malicious sites so use DNS filtering and conditional access.",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-29T10:56:50.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "halopsa-zero-day-hits-self-hosted-servers-patch-now-2026-12-29",
+    "title": "HaloPSA zero-day hits self-hosted servers, patch now",
+    "originalTitle": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+    "summary": "If you self-host HaloPSA, patch Halo2Shell immediately or take servers offline, exploitation began within a day of disclosure and hosted instances are already fixed.",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T10:25:43.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "cisa-sonicwall-auth-bypass-now-exploited-patch-by-thursday-2026-12-29",
+    "title": "CISA: SonicWall auth bypass now exploited, patch by Thursday",
+    "originalTitle": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "summary": "Patch the SMA 1000 series now, CISA says the auth bypass is being exploited and mandates federal upgrades by Thursday, expect opportunistic scanning.",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T09:16:32.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "papercut-ships-urgent-fixes-for-exploited-zero-days-2026-12-29",
+    "title": "PaperCut ships urgent fixes for exploited zero-days",
+    "originalTitle": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+    "summary": "Update PaperCut NG/MF to 26.0.8 or 25.0.15 today, attackers have chained up to four bugs for RCE on internet-facing servers and the zero-days are being abused.",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T08:42:00.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
+    "slug": "attacks-target-sogo-bug-exposing-all-mailcow-mailboxes-2026-12-29",
+    "title": "Attacks target SOGo bug exposing all mailcow mailboxes",
+    "originalTitle": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+    "summary": "Update SOGo or disable it, active attacks can read files in the container and use them to access every mailbox on a mailcow server without authentication.",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-29T03:01:25.000Z",
+    "fetchedAt": "2026-12-29T14:56:21.353Z"
+  },
+  {
     "slug": "blackboard-lms-outage-tied-to-breach-check-tenant-impact-2026-12-28",
     "title": "Blackboard LMS outage tied to breach, check tenant impact",
     "originalTitle": "Blackboard confirms security breach behind global LMS outage",
@@ -2369,110 +2504,5 @@
     "category": "threats",
     "publishedAt": "2026-12-15T16:00:30.000Z",
     "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "vite-dev-servers-exploited-creds-and-backdoors-stolen-2026-12-15",
-    "title": "Vite dev servers exploited, creds and backdoors stolen",
-    "originalTitle": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-    "summary": "Take Vite dev servers offline or patch fast, CVE-2026-140097 is being exploited to run code, plant backdoors, and steal cloud and AI credentials.",
-    "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-15T13:14:58.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "critical-citrix-netscaler-svm-auth-bypass-exploited-2026-12-15",
-    "title": "Critical Citrix NetScaler SVM auth bypass exploited",
-    "originalTitle": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "summary": "Patch NetScaler SVM now, CVE-2026-141110 lets unauthenticated attackers bypass auth and steal configs, with one six-hour automated raid reported, restrict and monitor admin interfaces.",
-    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-15T12:35:00.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "patch-now-vcenter-and-onlyoffice-added-to-cisa-kev-2026-12-15",
-    "title": "Patch now: vCenter and ONLYOFFICE added to CISA KEV",
-    "originalTitle": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "summary": "Patch or mitigate immediately, CISA added VMware vCenter improper authentication and ONLYOFFICE Workspace integrity flaws to the KEV list after active exploitation reports.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-15T12:00:00.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "worm-auto-exploits-asp-net-rce-on-iis-servers-2026-12-15",
-    "title": "Worm auto-exploits ASP.NET RCE on IIS servers",
-    "originalTitle": "Hackers automate NemesIIS exploitation with self-spreading malware",
-    "summary": "Patch CVE-2026-142748 now, block internet access to vulnerable endpoints, hunt for webshells and anomalous worker processes as automated worming campaigns spread.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-      },
-      {
-        "name": "Dark Reading",
-        "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-      },
-      {
-        "name": "Ars Technica",
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-15T08:55:30.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "microsoft-ships-emergency-fix-for-windows-startup-failures-2026-12-15",
-    "title": "Microsoft ships emergency fix for Windows startup failures",
-    "originalTitle": "Microsoft pushes emergency hotpatch for Windows startup issues",
-    "summary": "Deploy the out-of-band hotpatch to systems with December hotpatch updates KB5135659, KB5143587 or KB5143900 to fix boot failures and stabilize fleets.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-15T08:47:51.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "cert-eu-releases-vigilo-ai-agents-that-pentest-your-apps-2026-12-15",
-    "title": "CERT-EU releases Vigilo, AI agents that pentest your apps",
-    "originalTitle": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
-    "summary": "Try Vigilo to augment app assessments, it uses AI agents to find and prove bugs in white box or black box modes and outputs actionable reports and fixes.",
-    "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-15T06:30:23.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
   }
 ]
