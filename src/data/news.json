@@ -1,5 +1,33 @@
 [
   {
+    "slug": "blackboard-lms-outage-tied-to-breach-check-tenant-impact-2026-12-28",
+    "title": "Blackboard LMS outage tied to breach, check tenant impact",
+    "originalTitle": "Blackboard confirms security breach behind global LMS outage",
+    "summary": "Blackboard took its LMS offline after a breach affecting some customer environments, if you manage campuses on Blackboard confirm impact, enforce MFA, and monitor for suspicious access.",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-28T21:37:41.000Z",
+    "fetchedAt": "2026-12-29T01:48:55.555Z"
+  },
+  {
+    "slug": "halopsa-zero-day-hits-self-hosted-installs-take-them-offline-2026-12-28",
+    "title": "HaloPSA zero-day hits self-hosted installs, take them offline now",
+    "originalTitle": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "summary": "Attackers are exploiting a critical HaloPSA flaw in self-hosted deployments, take instances offline, restrict access, rotate credentials, and hunt for unauthorized access, then follow vendor remediation guidance.",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T19:59:35.000Z",
+    "fetchedAt": "2026-12-29T01:48:55.555Z"
+  },
+  {
     "slug": "malicious-pypi-adalflow-releases-steal-ai-and-cloud-credenti-2026-12-28",
     "title": "Malicious PyPI adalflow releases steal AI and cloud credentials",
     "originalTitle": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
@@ -73,6 +101,20 @@
     "category": "defense",
     "publishedAt": "2026-12-28T13:28:56.000Z",
     "fetchedAt": "2026-12-28T16:35:06.554Z"
+  },
+  {
+    "slug": "cisa-adds-three-actively-exploited-flaws-to-kev-patch-now-2026-12-28",
+    "title": "CISA adds three actively exploited flaws to KEV, patch now",
+    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "summary": "CISA added actively exploited bugs in SonicWall SMA1000, Movable Type, and Rocket Terminal Emulator, identify affected assets and apply patches or mitigations without delay.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "fetchedAt": "2026-12-29T01:48:55.555Z"
   },
   {
     "slug": "patch-now-papercut-ng-mf-zero-days-exploited-in-the-wild-2026-12-28",
@@ -2431,39 +2473,6 @@
     "altSources": [],
     "category": "ai-security",
     "publishedAt": "2026-12-15T06:30:23.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "wordpress-popup-maker-feed-hijacked-to-inject-malware-2026-12-14",
-    "title": "WordPress Popup Maker feed hijacked to inject malware",
-    "originalTitle": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-    "summary": "If you run Popup Maker, disable the plugin or block its notification feed and audit site files and admin accounts for injected JavaScript and unexpected changes.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-14T21:56:54.000Z",
-    "fetchedAt": "2026-12-15T10:01:20.147Z"
-  },
-  {
-    "slug": "mailbird-windows-installer-hijacked-to-deliver-malware-2026-12-14",
-    "title": "Mailbird Windows installer hijacked to deliver malware",
-    "originalTitle": "Official Windows Mailbird installer compromised to push malware",
-    "summary": "Validate Mailbird installers against trusted hashes and EDR alerts, quarantine systems that installed 4.38.2 and reset any credentials used on those endpoints.",
-    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-14T20:59:49.000Z",
     "fetchedAt": "2026-12-15T10:01:20.147Z"
   }
 ]
