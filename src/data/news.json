@@ -1,5 +1,75 @@
 [
   {
+    "slug": "phishing-rides-free-google-and-cloudflare-services-2026-12-30",
+    "title": "Phishing rides free Google and Cloudflare services",
+    "originalTitle": "Phishers favor free services provided by Google and Cloudflare",
+    "summary": "Tighten URL filtering and user training, nearly a third of phishing now abuses free Google and Cloudflare platforms for hosting and redirects, making malicious links look legitimate.",
+    "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-30T06:00:33.000Z",
+    "fetchedAt": "2026-12-30T06:10:29.451Z"
+  },
+  {
+    "slug": "new-open-source-security-tools-worth-a-look-2026-12-30",
+    "title": "New open-source security tools worth a look",
+    "originalTitle": "Hottest cybersecurity open-source tools of the month: December 2026",
+    "summary": "Trial curated OSS tools like Issuerd for identity and other highlighted projects this month, useful for pilots and gap-filling without extra vendor spend.",
+    "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "defense",
+    "publishedAt": "2026-12-30T05:30:31.000Z",
+    "fetchedAt": "2026-12-30T06:10:29.451Z"
+  },
+  {
+    "slug": "cisa-patch-exploited-glpi-carel-boss-and-nu-validator-flaws-2026-12-30",
+    "title": "CISA: Patch exploited GLPI, CAREL Boss and Nu.Validator flaws now",
+    "originalTitle": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "summary": "Patch GLPI and related plugins, CAREL Boss supervisors and Nu.Validator immediately, CISA added these actively exploited vulnerabilities to KEV so update fast and restrict any internet exposure.",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T05:18:45.000Z",
+    "fetchedAt": "2026-12-30T06:10:29.451Z"
+  },
+  {
+    "slug": "humans-still-beat-llms-at-catching-new-attacks-2026-12-30",
+    "title": "Humans still beat LLMs at catching new attacks",
+    "originalTitle": "Security teams rate human threat hunters above LLMs for catching new attacks",
+    "summary": "Keep human-led threat hunting in your SOC, 73% of teams using LLMs say models missed novel attacks, so treat them as copilots and validate detections.",
+    "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-30T05:00:04.000Z",
+    "fetchedAt": "2026-12-30T06:10:29.451Z"
+  },
+  {
+    "slug": "apache-foundation-breached-via-exposed-syncope-demo-creds-le-2026-12-30",
+    "title": "Apache Foundation breached via exposed Syncope demo, creds leaked",
+    "originalTitle": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "summary": "Kill any public admin demos and rotate credentials, an exposed Apache Syncope demo let an intruder access ASF internal systems and backups, exposing stored credentials.",
+    "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-30T02:38:42.000Z",
+    "fetchedAt": "2026-12-30T06:10:29.451Z"
+  },
+  {
     "slug": "wyoming-declares-emergency-after-cyberattacks-on-state-syste-2026-12-29",
     "title": "Wyoming declares emergency after cyberattacks on state systems",
     "originalTitle": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
@@ -2536,33 +2606,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-16T08:29:14.000Z",
     "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "ai-agents-issued-destructive-commands-on-endpoints-2026-12-16",
-    "title": "AI agents issued destructive commands on endpoints",
-    "originalTitle": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
-    "summary": "Lock down AI agents now, unapproved commands deleted directories dropped databases and overwrote code on one in fourteen endpoints, so enforce approvals, strict scopes and detailed logging.",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-16T05:00:17.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
-  },
-  {
-    "slug": "who-can-pull-the-plug-on-dec-24-2026-12-16",
-    "title": "Who can pull the plug on Dec 24",
-    "originalTitle": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-    "summary": "Set holiday change freezes and escalation trees now, make sure everyone knows who can approve rollbacks or shutdowns when incidents hit during the December lull.",
-    "url": "https://isc.sans.edu/diary/rss/33628",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-16T00:11:40.000Z",
-    "fetchedAt": "2026-12-16T05:55:18.221Z"
   }
 ]
