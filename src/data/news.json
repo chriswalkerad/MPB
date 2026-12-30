@@ -1,5 +1,66 @@
 [
   {
+    "slug": "nsa-flags-weak-crypto-plan-your-move-off-ecc-dsa-dh-2026-12-30",
+    "title": "NSA flags weak crypto, plan your move off ECC, DSA, DH",
+    "originalTitle": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+    "summary": "Start inventorying where ECC, DSA, and Diffie-Hellman are used, begin migration planning to post-quantum safe choices, and review TLS, SSH, and VPN configurations.",
+    "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+      }
+    ],
+    "category": "ai-security",
+    "publishedAt": "2026-12-30T22:00:00.000Z",
+    "fetchedAt": "2026-12-30T23:34:19.956Z"
+  },
+  {
+    "slug": "fake-it-support-crew-steals-44-gb-in-80-minutes-2026-12-30",
+    "title": "Fake IT support crew steals 44 GB in 80 minutes",
+    "originalTitle": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "summary": "Block SynkLoader indicators, restrict cloud egress and large transfers, and train users to verify unsolicited help desk outreach before running tools or sharing access.",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-30T15:26:18.000Z",
+    "fetchedAt": "2026-12-30T23:34:19.956Z"
+  },
+  {
+    "slug": "citrix-netscaler-auth-bypass-mass-exploited-patch-and-hunt-n-2026-12-30",
+    "title": "Citrix NetScaler auth bypass mass exploited, patch and hunt now",
+    "originalTitle": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "summary": "Apply the latest NetScaler fixes, revoke active sessions, hunt for CVE-2026-19490 indicators and unauthorized sessions, and isolate exposed internet-facing gateways.",
+    "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T15:18:58.000Z",
+    "fetchedAt": "2026-12-30T23:34:19.956Z"
+  },
+  {
+    "slug": "ubiquiti-unifi-devices-get-critical-auth-bypass-fix-update-n-2026-12-30",
+    "title": "Ubiquiti UniFi devices get critical auth bypass fix, update now",
+    "originalTitle": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "summary": "Update UniFi OS routers, gateways, and firewalls promptly to close critical flaws that expose sensitive info and allow authentication bypass, and restrict management UI exposure.",
+    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T15:07:26.000Z",
+    "fetchedAt": "2026-12-30T23:34:19.956Z"
+  },
+  {
     "slug": "apache-software-foundation-breached-credentials-reset-2026-12-30",
     "title": "Apache Software Foundation breached, credentials reset",
     "originalTitle": "Apache Software Foundation discloses breach, resets credentials",
@@ -40,6 +101,25 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-30T12:51:52.000Z",
     "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "cisa-adds-eight-actively-exploited-bugs-patch-fast-2026-12-30",
+    "title": "CISA adds eight actively exploited bugs, patch fast",
+    "originalTitle": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "summary": "Prioritize patching Trellix HX Console, PaperCut NG/MF, and other new KEV entries, federal agencies face short deadlines, treat these as patch-now across your fleet.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [
+      {
+        "name": "SecurityWeek",
+        "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+      }
+    ],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T12:00:00.000Z",
+    "fetchedAt": "2026-12-30T23:34:19.956Z"
   },
   {
     "slug": "fake-chrome-updater-drops-new-macos-rpg-stealer-2026-12-30",
@@ -2477,149 +2557,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-17T01:34:34.000Z",
     "fetchedAt": "2026-12-17T05:44:43.881Z"
-  },
-  {
-    "slug": "ransomware-crews-hit-nemesiis-bug-deploy-within-minutes-2026-12-16",
-    "title": "Ransomware crews hit NemesIIS bug, deploy within minutes",
-    "originalTitle": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-    "summary": "Patch vulnerable IIS servers and hunt for webshells now, researchers and CISA report gangs exploiting the NemesIIS flaw can go from foothold to ransomware in under a minute.",
-    "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-16T20:52:00.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "fortiweb-auth-bypass-exploited-to-create-rogue-admins-2026-12-16",
-    "title": "FortiWeb auth bypass exploited to create rogue admins",
-    "originalTitle": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-    "summary": "Patch FortiWeb now and audit for unknown admin accounts, attackers are using an authentication bypass to backdoor devices, steal configs, and pivot into internal apps.",
-    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T20:42:34.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "new-linux-dirty-wrap-bug-gives-local-root-container-escapes-2026-12-16",
-    "title": "New Linux Dirty Wrap bug gives local root, container escapes",
-    "originalTitle": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-    "summary": "Prioritize kernel updates on Linux servers and containers, a kTLS flaw lets unprivileged users gain root and under some conditions break out of Docker to the host.",
-    "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T19:26:51.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "cisco-asa-ftd-vpn-rce-is-being-exploited-patch-now-2026-12-16",
-    "title": "Cisco ASA/FTD VPN RCE is being exploited, patch now",
-    "originalTitle": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-    "summary": "Patch immediately or disable remote-access VPN web services until patched, to block root-level device takeover already exploited in the wild.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T19:04:36.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "24-year-old-oracle-default-config-bug-enables-pre-auth-rce-2026-12-16",
-    "title": "24-year-old Oracle default config bug enables pre-auth RCE",
-    "originalTitle": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-    "summary": "If you run Oracle Database lock it down and apply vendor guidance, a long-standing default allows remote command execution with system privileges in some setups.",
-    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T18:15:05.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "fortiweb-auth-bypass-exploited-to-steal-configs-and-pivot-2026-12-16",
-    "title": "FortiWeb auth bypass exploited to steal configs and pivot",
-    "originalTitle": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
-    "summary": "Update FortiWeb to the latest firmware and audit admin accounts, attackers are exploiting CVE-2026-142383 to grab TLS keys and credentials and access internal apps.",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T16:36:21.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "cisa-vmware-vcenter-and-onlyoffice-flaws-under-active-exploi-2026-12-16",
-    "title": "CISA: VMware vCenter and ONLYOFFICE flaws under active exploit",
-    "originalTitle": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "summary": "Patch vCenter and ONLYOFFICE immediately, CISA added both to KEV as attackers gain unauthenticated access and run commands using publicly available exploits.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T15:28:51.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "sap-netweaver-saml-bypass-exploited-for-superuser-access-2026-12-16",
-    "title": "SAP NetWeaver SAML bypass exploited for superuser access",
-    "originalTitle": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
-    "summary": "Patch CVE-2026-120017 and monitor for SAP* logins, attackers are forging SAML responses to gain SAP superuser access on unpatched NetWeaver systems.",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T15:05:35.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
   }
 ]
