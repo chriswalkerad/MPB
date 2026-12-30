@@ -1,5 +1,103 @@
 [
   {
+    "slug": "apache-software-foundation-breached-credentials-reset-2026-12-30",
+    "title": "Apache Software Foundation breached, credentials reset",
+    "originalTitle": "Apache Software Foundation discloses breach, resets credentials",
+    "summary": "Expect follow-up notices from Apache and verify release signatures, attackers accessed ASF internal systems and backups in early December and all credentials were reset as a precaution.",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-30T13:58:29.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "autonomous-ai-agent-breached-dozens-of-systems-in-16-hours-2026-12-30",
+    "title": "Autonomous AI agent breached dozens of systems in 16 hours",
+    "originalTitle": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+    "summary": "Expect attackers to weaponize autonomous agents for mass scanning and exploitation, research shows an AI-driven campaign breached dozens of Uzbekistan systems in roughly 16 hours.",
+    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+    "source": {
+      "name": "The Record"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-30T13:00:00.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "patch-glibc-now-26-year-old-bug-gives-local-users-root-on-li-2026-12-30",
+    "title": "Patch glibc now: 26-year-old bug gives local users root on Linux",
+    "originalTitle": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "summary": "Update glibc on all Linux systems, a 26-year-old local privilege escalation lets any local user quickly gain root on most distros, accelerating post-compromise takeover.",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T12:51:52.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "fake-chrome-updater-drops-new-macos-rpg-stealer-2026-12-30",
+    "title": "Fake Chrome updater drops new macOS RPG Stealer",
+    "originalTitle": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "summary": "Block fake browser updaters and manage Chrome updates via MDM, new macOS info stealer RPG Stealer poses as a Chrome update and targets passwords and crypto wallets.",
+    "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-30T11:42:48.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "actively-exploited-flaw-in-bytedance-ui-tars-npm-package-2026-12-30",
+    "title": "Actively exploited flaw in ByteDance UI-TARS NPM package",
+    "originalTitle": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+    "summary": "If you use the UI-TARS NPM package, remove or patch immediately, a critical bug fixed in source but not on NPM is being actively exploited to compromise projects.",
+    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T08:22:42.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "12-year-old-linux-kernel-bug-lets-attackers-bypass-ipv6-fire-2026-12-30",
+    "title": "12-year-old Linux kernel bug lets attackers bypass IPv6 firewalls",
+    "originalTitle": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "summary": "Patch your Linux kernels and review IPv6 filtering, a long-standing flaw allows remote attackers to bypass host firewalls and reach internal services like SSH despite explicit blocks.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-30T08:14:11.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
+    "slug": "your-ai-agents-have-too-much-power-lock-them-down-2026-12-30",
+    "title": "Your AI agents have too much power, lock them down",
+    "originalTitle": "Companies gave AI agents power they’re struggling to take back",
+    "summary": "Audit and rein in AI agent permissions now, studies show agents can bypass controls, misuse access, and make destructive changes to code and cloud without human approval.",
+    "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-30T06:30:40.000Z",
+    "fetchedAt": "2026-12-30T14:12:24.576Z"
+  },
+  {
     "slug": "phishing-rides-free-google-and-cloudflare-services-2026-12-30",
     "title": "Phishing rides free Google and Cloudflare services",
     "originalTitle": "Phishers favor free services provided by Google and Cloudflare",
@@ -2522,89 +2620,6 @@
     ],
     "category": "vulnerabilities",
     "publishedAt": "2026-12-16T15:05:35.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "cisa-adds-22-bugs-to-kev-patch-prioritization-list-grows-2026-12-16",
-    "title": "CISA adds 22 bugs to KEV, patch prioritization list grows",
-    "originalTitle": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-    "summary": "Review the new KEV entries and update SLAs, CISA flagged 22 actively exploited vulnerabilities across vendors that defenders should prioritize for remediation.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T12:00:00.000Z",
-    "fetchedAt": "2026-12-16T23:59:53.002Z"
-  },
-  {
-    "slug": "attackers-exploit-more-acronis-cpanel-backup-flaws-in-the-wi-2026-12-16",
-    "title": "Attackers exploit more Acronis cPanel backup flaws in the wild",
-    "originalTitle": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
-    "summary": "Update or disable the Acronis Backup cPanel plugin and review access logs, two additional vulnerabilities are being actively exploited to access and restore data.",
-    "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T11:40:32.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "gitlab-patches-critical-exiftool-bug-allowing-code-execution-2026-12-16",
-    "title": "GitLab patches critical ExifTool bug allowing code execution",
-    "originalTitle": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-    "summary": "Upgrade GitLab CE/EE to the latest release now, a critical ExifTool vulnerability allows attackers to execute Perl code via crafted image uploads.",
-    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T11:24:34.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "self-spreading-nemesiis-worm-hits-iis-servers-trend-micro-br-2026-12-16",
-    "title": "Self-spreading NemesIIS worm hits IIS servers, Trend Micro breached",
-    "originalTitle": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-    "summary": "Patch Microsoft’s NemesIIS flaw and lock down IIS now, Microsoft confirmed a worm is auto-spreading between vulnerable servers and Trend Micro’s partner portal was breached via this bug.",
-    "url": "https://therecord.media/nemesiis-autohunt",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
-      },
-      {
-        "name": "The Record",
-        "url": "https://therecord.media/trend-micro-nemesiis-breach"
-      },
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T11:02:00.000Z",
-    "fetchedAt": "2026-12-16T17:08:04.398Z"
-  },
-  {
-    "slug": "ransomware-gangs-exploit-vmware-tools-auth-bypass-patch-now-2026-12-16",
-    "title": "Ransomware gangs exploit VMware Tools auth bypass, patch now",
-    "originalTitle": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "summary": "Prioritize patching the VMware Tools authentication bypass, CISA warns ransomware operators are abusing it to compromise guest systems and escalate access.",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-16T08:29:14.000Z",
     "fetchedAt": "2026-12-16T17:08:04.398Z"
   }
 ]
