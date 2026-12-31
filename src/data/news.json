@@ -1,5 +1,75 @@
 [
   {
+    "slug": "anthropic-targeted-after-google-ai-breach-review-ai-vendor-r-2026-12-31",
+    "title": "Anthropic targeted after Google AI breach, review AI vendor risk",
+    "originalTitle": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "summary": "Audit AI integrations and least privilege, Anthropic says recent cyberattacks failed but follow the Google Gemini code theft to review vendor access, secrets, and logging.",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-31T16:14:11.000Z",
+    "fetchedAt": "2026-12-31T23:30:33.261Z"
+  },
+  {
+    "slug": "zerotier-breach-tied-to-suspected-zero-day-rebuild-networks-2026-12-31",
+    "title": "ZeroTier breach tied to suspected zero-day, rebuild networks",
+    "originalTitle": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "summary": "Follow ZeroTier's guidance to recreate networks, rotate keys, and update, a breach via suspected zero-day hit Legacy Central and may have exposed internal systems and code.",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-31T15:17:26.000Z",
+    "fetchedAt": "2026-12-31T23:30:33.261Z"
+  },
+  {
+    "slug": "zoho-discloses-breach-via-employee-account-takeover-2026-12-31",
+    "title": "Zoho discloses breach via employee account takeover",
+    "originalTitle": "Zoho confirms data breach after hackers compromise employee accounts",
+    "summary": "Expect Zoho-themed phishing and reset keys, two employee accounts were compromised via social engineering and the company is investigating potential customer data exposure.",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-31T14:45:30.000Z",
+    "fetchedAt": "2026-12-31T23:30:33.261Z"
+  },
+  {
+    "slug": "do-not-test-agentic-ai-on-billing-secure-it-first-2026-12-31",
+    "title": "Do not test agentic AI on billing, secure it first",
+    "originalTitle": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+    "summary": "Keep experimental agentic AI away from quote to cash and other core systems, do threat modeling, strong guardrails, and least privilege before any pilot.",
+    "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+    "source": {
+      "name": "Dark Reading"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-31T14:30:54.000Z",
+    "fetchedAt": "2026-12-31T23:30:33.261Z"
+  },
+  {
+    "slug": "cisa-actively-exploited-halopsa-auth-bypass-patch-now-2026-12-31",
+    "title": "CISA: Actively exploited HaloPSA auth bypass, patch now",
+    "originalTitle": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "summary": "If you run HaloPSA, patch immediately and block public access, CISA reports an actively exploited auth bypass that lets attackers get in via alternate paths.",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": {
+      "name": "CISA Advisories"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-31T12:00:00.000Z",
+    "fetchedAt": "2026-12-31T23:30:33.261Z"
+  },
+  {
     "slug": "github-actions-flaw-risked-workflow-takeover-review-your-ci-2026-12-31",
     "title": "GitHub Actions flaw risked workflow takeover, review your CI",
     "originalTitle": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -2370,126 +2440,5 @@
     "category": "defense",
     "publishedAt": "2026-12-18T01:04:20.000Z",
     "fetchedAt": "2026-12-18T05:12:50.507Z"
-  },
-  {
-    "slug": "abbott-breach-hits-14m-separate-class-1-device-recall-2026-12-17",
-    "title": "Abbott breach hits 14M, separate Class 1 device recall",
-    "originalTitle": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
-    "summary": "Healthcare MSPs, prep client comms and possible device actions as Abbott discloses a 14M-plus data breach and a separate Class 1 recall affecting different divisions.",
-    "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-17T22:35:32.000Z",
-    "fetchedAt": "2026-12-18T05:12:50.507Z"
-  },
-  {
-    "slug": "patch-node-js-26-critical-json-parse-bug-allows-rce-2026-12-17",
-    "title": "Patch Node.js 26, critical JSON.parse bug allows RCE",
-    "originalTitle": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-    "summary": "Patch Node.js 26 to 26.15.1 immediately, a JSON.parse flaw lets unauthenticated attackers crash apps or execute code by sending crafted JSON to your service.",
-    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T19:48:21.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "php-fixes-critical-rce-bugs-in-apache-mod-php-update-now-2026-12-17",
-    "title": "PHP fixes critical RCE bugs in Apache mod_php, update now",
-    "originalTitle": "PHP fixes two critical RCE flaws in Apache mod_php",
-    "summary": "Update PHP on Apache servers now, two long-standing mod_php bugs allow unauthenticated remote code execution and are fixed in the latest releases across supported branches.",
-    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T16:38:25.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "nemesiis-attacks-jump-from-probing-to-ransomware-on-iis-serv-2026-12-17",
-    "title": "NemesIIS attacks jump from probing to ransomware on IIS servers",
-    "originalTitle": "NemesIIS exploitation: From reconnaissance to ransomware",
-    "summary": "Do full forensics and rebuild compromised IIS servers, NemesIIS activity has escalated from reconnaissance to ransomware when organizations rushed systems back into service.",
-    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-17T15:01:11.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "researchers-show-ai-agents-can-pull-rogue-packages-into-ente-2026-12-17",
-    "title": "Researchers show AI agents can pull rogue packages into enterprises",
-    "originalTitle": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-    "summary": "Lock down and pin AI agent dependencies, researchers showed enterprise AI agents auto-downloaded researcher-seeded packages, enabling code execution without repo compromise or human clicks.",
-    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-17T14:49:19.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "redis-hacked-customer-backups-and-repos-exposed-2026-12-17",
-    "title": "Redis hacked, customer backups and repos exposed",
-    "originalTitle": "Redis Development Systems Hacked, Customer Data Exposed",
-    "summary": "Rotate credentials and audit access, Redis says attackers breached its build systems, accessed customer database backups, and pushed malicious workflows to internal and public repos.",
-    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-17T14:41:17.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "google-pays-1b-over-gemini-kids-privacy-ai-search-not-requir-2026-12-17",
-    "title": "Google pays $1B over Gemini kids’ privacy, AI search not required in schools",
-    "originalTitle": "Google agrees to $1 billion fine for requiring AI search for children",
-    "summary": "Brief school clients on changes, under a $1B FTC deal Google will stop requiring AI search in education deployments and address Gemini children’s privacy violations.",
-    "url": "https://therecord.media/google-ai-overview-ftc",
-    "source": {
-      "name": "The Record"
-    },
-    "altSources": [
-      {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
-      }
-    ],
-    "category": "ai-security",
-    "publishedAt": "2026-12-17T14:30:00.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
   }
 ]
