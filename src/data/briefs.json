@@ -1,5 +1,79 @@
 [
   {
+    "slug": "2026-12-31",
+    "date": "2026-12-31",
+    "title": "Exploited vCenter, CI risks, and AI gaps to close",
+    "intro": "Busy day for defenders: one actively exploited vCenter flaw, a shakeup in GitHub Actions, and fresh reminders that AI ops and crypto hygiene need work. Patch fast, audit what runs in your pipelines, and tighten your playbooks.",
+    "items": [
+      {
+        "heading": "vCenter sendmail bug exploited, patch now",
+        "body": "Attackers are exploiting an authenticated command injection tied to vCenter sendmail workflow execution. If you run VMware vCenter, apply the fixes or mitigations, restrict access to the interface, and comb logs for odd sendmail workflow runs. Treat this as a priority change window item.",
+        "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+        "source": "SecurityWeek",
+        "category": "vulnerabilities",
+        "storySlug": "vcenter-sendmail-bug-exploited-patch-cve-2026-149566-now-2026-12-31"
+      },
+      {
+        "heading": "CISA adds Trellix HX, vCenter, PaperCut to KEV",
+        "body": "CISA added eight bugs to its Known Exploited Vulnerabilities list, including Trellix HX Console, VMware vCenter, and PaperCut. That means active exploitation and deadlines for federal shops, and a clear signal for everyone else to patch these immediately. Validate coverage across all tenants and document remediation.",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "cisa-adds-trellix-hx-vcenter-papercut-to-exploited-list-2026-12-31"
+      },
+      {
+        "heading": "GitHub Actions workflow takeover risk, audit CI",
+        "body": "GitHub shipped a fix for an Actions issue that could enable workflow takeover, and the rollout briefly disrupted some runs. Rotate tokens, pin action versions, and audit workflows and runners for insecure patterns or unexpected executions in recent pipelines. Lock down permissions and remove unused secrets while you are in there.",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "source": "The Hacker News",
+        "category": "vulnerabilities",
+        "storySlug": "github-actions-flaw-risked-workflow-takeover-review-your-ci-2026-12-31"
+      },
+      {
+        "heading": "Zoho employee breach exposes customer data",
+        "body": "Zoho says attackers compromised employee accounts and stole customer data. Expect targeted phishing and fraud using stolen details, so brief users, rotate credentials and API keys, enforce MFA, and monitor Zoho advisories to confirm what data from your org was affected. Filter inbound email for brand impersonation while this plays out.",
+        "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+        "source": "SecurityWeek",
+        "category": "threats",
+        "storySlug": "zoho-employee-accounts-hacked-customer-data-stolen-2026-12-31"
+      },
+      {
+        "heading": "Update Vim, opening a file can execute commands",
+        "body": "A flaw in Vim means simply opening a malicious text file can trigger arbitrary command execution. Update Vim on Linux and macOS now, or disable modelines if you cannot patch immediately, and treat untrusted files like executables. Push updates through your package management and scan dev boxes where Vim is common.",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "source": "BleepingComputer",
+        "category": "vulnerabilities",
+        "storySlug": "update-vim-opening-a-booby-trapped-file-can-run-commands-2026-12-31"
+      },
+      {
+        "heading": "US flags weak crypto against AI, plan migrations",
+        "body": "Agencies warn that some cryptography is vulnerable or increasingly at risk, calling out DSA, old Diffie Hellman groups, and pairing based schemes. Inventory where you use these and map replacements to modern alternatives, then start migration planning. Bake this into your 2026 crypto roadmap so you are not doing it during an incident.",
+        "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+        "source": "SecurityWeek",
+        "category": "ai-security",
+        "storySlug": "us-warns-some-crypto-weak-to-ai-start-migration-planning-2026-12-31"
+      },
+      {
+        "heading": "Most teams lack an AI incident playbook",
+        "body": "An HPE survey found only 38 percent have procedures to contain rogue AI agents, even though most feel confident they could recover. Build and test AI specific incident response runbooks now, including kill switches, data access revocation, and rollback steps. Make sure your SOC knows when and how to trigger them.",
+        "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "most-shops-lack-an-incident-plan-for-misbehaving-ai-systems-2026-12-31"
+      },
+      {
+        "heading": "Chicane decoy proxy to trip up AI attack bots",
+        "body": "Chicane is a new open source reverse proxy that feeds AI driven attack agents fake creds, decoy APIs, and bogus success responses while letting real users through. If you face automated recon or exploitation, consider fronting public apps with it to waste bot cycles. Test carefully so deception does not break legitimate flows.",
+        "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+        "source": "Help Net Security",
+        "category": "ai-security",
+        "storySlug": "chicane-open-source-decoy-proxy-to-mislead-ai-attack-bots-2026-12-31"
+      }
+    ],
+    "signOff": "Patch, audit, brief the users, then grab coffee.",
+    "generatedAt": "2026-12-31T20:34:31.157Z"
+  },
+  {
     "slug": "2026-12-30",
     "date": "2026-12-30",
     "title": "Patch Linux now, verify Apache, and rein in your AI agents",
@@ -2016,71 +2090,5 @@
     ],
     "signOff": "Patch the tools, reset the creds, then grab that coffee.",
     "generatedAt": "2026-11-29T21:20:16.800Z"
-  },
-  {
-    "slug": "2026-11-28",
-    "date": "2026-11-28",
-    "title": "Trojanized tools, zero day RCE, and supply chain jitters",
-    "intro": "Poisoned installers, a live zero day, and a major vendor incident. Prioritize containment and patching now, then schedule the long tail work.",
-    "items": [
-      {
-        "heading": "Trojanized Q-Dir and DesktopOK installers",
-        "body": "Official Q-Dir and DesktopOK downloads were serving tampered installers that drop a Python based RAT. If either was installed recently, isolate affected endpoints, pull them for cleaning or reimage, and rotate credentials used on those systems. Hunt for unusual Python processes and outbound beacons, then reinstall the tools from a known good source.",
-        "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "q-dir-and-desktopok-installers-hijacked-to-drop-python-rat-2026-11-28"
-      },
-      {
-        "heading": "Cacti zero day with public exploit",
-        "body": "An unauthenticated remote code execution flaw in Cacti now has a public proof of concept, and a patch is not out yet. Remove Cacti from the internet, put it behind VPN or IP allowlists, and monitor web logs and file integrity for suspicious activity. Line up an emergency change to apply the vendor fix as soon as it drops.",
-        "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-        "source": "BleepingComputer",
-        "category": "vulnerabilities",
-        "storySlug": "unpatched-cacti-zero-day-with-public-exploit-allows-rce-2026-11-27"
-      },
-      {
-        "heading": "SAP confirms incident, watch supply chain risk",
-        "body": "SAP disclosed a cyber incident involving development infrastructure amid reports of potential source code access. Tighten change controls, verify package signatures, and watch for unexpected updates or component changes in SAP environments. Keep stakeholders tracking SAP advisories for concrete remediation steps.",
-        "url": "https://therecord.media/sap-germany-cyberattack-github",
-        "source": "The Record",
-        "category": "threats",
-        "storySlug": "sap-confirms-cyber-incident-amid-reports-of-source-code-acce-2026-11-27"
-      },
-      {
-        "heading": "pCloud Pass targeted, rotate and lock down",
-        "body": "pCloud reports attackers accessed some emails and attempted logins against its password manager. Instruct users to change their master password, enable 2FA, and review recent login alerts. Stay alert for phishing attempts that may leverage exposed email data.",
-        "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "pcloud-pass-attacked-email-exposure-and-rogue-logins-reporte-2026-11-28"
-      },
-      {
-        "heading": "Malicious Store app pushed Vinci RAT",
-        "body": "A rogue Microsoft Store app delivered the Vinci RAT using a Microsoft signed Snipping Tool installer to gain control. Lock down unsolicited Store installs via policy, and hunt for Vinci RAT or suspicious remote access activity on endpoints. Review recent Store app installs and restrict unknown binaries from egressing.",
-        "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-        "source": "The Hacker News",
-        "category": "threats",
-        "storySlug": "malicious-microsoft-store-app-delivered-vinci-rat-via-signed-2026-11-27"
-      },
-      {
-        "heading": "College Board breach and account takeovers",
-        "body": "College Board says attackers accessed registration and financial aid systems and changed some account passwords over Thanksgiving. For education clients, force password resets, require MFA, and prepare the help desk for recovery requests. Remind users not to reuse school passwords on external sites.",
-        "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-        "source": "BleepingComputer",
-        "category": "threats",
-        "storySlug": "college-board-breach-triggers-account-takeovers-and-password-2026-11-28"
-      },
-      {
-        "heading": "WSUS removed in Windows Server 2028",
-        "body": "Microsoft plans to remove WSUS from Windows Server 2028. Inventory WSUS dependencies now and map migration to Windows Update for Business, Intune, or a third party patching platform. Pilot early so patching does not become a fire drill later.",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-        "source": "BleepingComputer",
-        "category": "industry",
-        "storySlug": "wsus-is-being-removed-from-windows-server-2028-plan-your-mov-2026-11-27"
-      }
-    ],
-    "signOff": "Good hunting, then go tame that ticket queue.",
-    "generatedAt": "2026-11-28T20:58:40.469Z"
   }
 ]
