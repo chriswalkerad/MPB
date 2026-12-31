@@ -1,5 +1,61 @@
 [
   {
+    "slug": "chicane-open-source-decoy-proxy-to-mislead-ai-attack-bots-2026-12-31",
+    "title": "Chicane: open-source decoy proxy to mislead AI attack bots",
+    "originalTitle": "Chicane: Open-source deception proxy for AI attackers",
+    "summary": "Consider fronting your web apps with Chicane, a new reverse proxy that feeds AI attack agents fake creds, decoy APIs and bogus success responses while real users pass through.",
+    "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-31T06:00:49.000Z",
+    "fetchedAt": "2026-12-31T06:09:41.018Z"
+  },
+  {
+    "slug": "most-shops-lack-an-incident-plan-for-misbehaving-ai-systems-2026-12-31",
+    "title": "Most shops lack an incident plan for misbehaving AI systems",
+    "originalTitle": "Your AI agent just went rogue, and there’s probably no incident plan",
+    "summary": "Build and test AI-specific incident response runbooks now, an HPE survey found only 38% have procedures to contain rogue agents despite most feeling confident they could recover.",
+    "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+    "source": {
+      "name": "Help Net Security"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-31T05:00:21.000Z",
+    "fetchedAt": "2026-12-31T06:09:41.018Z"
+  },
+  {
+    "slug": "zoho-says-hackers-stole-customer-records-via-two-employee-ac-2026-12-31",
+    "title": "Zoho says hackers stole customer records via two employee accounts",
+    "originalTitle": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+    "summary": "Expect targeted phishing and verify Zoho notices, attackers social engineered two employees and copied data from Zoho's customer records system, though passwords and stored business data were not taken.",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-31T01:18:44.000Z",
+    "fetchedAt": "2026-12-31T06:09:41.018Z"
+  },
+  {
+    "slug": "ai-assisted-hackers-hit-halopsa-ticket-api-before-halo2shell-2026-12-31",
+    "title": "AI-assisted hackers hit HaloPSA ticket API before Halo2Shell went public",
+    "originalTitle": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+    "summary": "If you run HaloPSA, audit and lock down anonymous ticket creation and API exposure, attackers used automated agents to abuse it weeks before the Halo2Shell disclosure.",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-31T01:14:13.000Z",
+    "fetchedAt": "2026-12-31T06:09:41.018Z"
+  },
+  {
     "slug": "nsa-flags-weak-crypto-plan-your-move-off-ecc-dsa-dh-2026-12-30",
     "title": "NSA flags weak crypto, plan your move off ECC, DSA, DH",
     "originalTitle": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
@@ -2487,75 +2543,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-17T07:07:58.000Z",
     "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "exploits-start-within-hours-of-advisories-patch-fast-and-mon-2026-12-17",
-    "title": "Exploits start within hours of advisories, patch fast and monitor",
-    "originalTitle": "Security advisories aren’t always the starting gun for exploitation",
-    "summary": "Assume attackers hit within hours of advisories, pre-stage and prioritize patches on Internet-facing apps, monitor for probing after disclosure, and tighten temporary mitigations while patching.",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-17T05:30:41.000Z",
-    "fetchedAt": "2026-12-17T05:44:43.881Z"
-  },
-  {
-    "slug": "fortiweb-auth-bypass-exploited-attackers-planting-backdoors-2026-12-17",
-    "title": "FortiWeb auth bypass exploited, attackers planting backdoors",
-    "originalTitle": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-    "summary": "Update FortiWeb to patched versions immediately, hunt for unauthorized admin actions or implants, reset credentials, and restrict management access to trusted networks only.",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T05:16:22.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "breached-smbs-are-passing-costs-to-customers-survey-finds-2026-12-17",
-    "title": "Breached SMBs are passing costs to customers, survey finds",
-    "originalTitle": "You may be paying for a small business’s last hack",
-    "summary": "Use this in budget talks, 44% of breached SMBs raised prices to cover incident costs, so prevention and rapid response save money and customers.",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "industry",
-    "publishedAt": "2026-12-17T05:00:26.000Z",
-    "fetchedAt": "2026-12-17T05:44:43.881Z"
-  },
-  {
-    "slug": "google-adds-sandboxing-and-audit-trails-for-gemini-ai-agents-2026-12-17",
-    "title": "Google adds sandboxing and audit trails for Gemini AI agents",
-    "originalTitle": "Google’s new test for AI agents: Don’t take their word for it",
-    "summary": "Pilot AI agents only with guardrails, Google's Gemini now supports sandboxed runs with traceable artifacts, making it easier to audit actions, contain mistakes, and meet compliance.",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-17T04:40:24.000Z",
-    "fetchedAt": "2026-12-17T05:44:43.881Z"
-  },
-  {
-    "slug": "doj-breach-shows-nemesiis-exploit-is-active-patch-iis-now-2026-12-17",
-    "title": "DOJ breach shows NemesIIS exploit is active, patch IIS now",
-    "originalTitle": "US Justice Department confirms cyberattack amid AI hacking wave",
-    "summary": "Patch vulnerable IIS servers now, NemesIIS is being exploited in the wild and a DOJ system was breached, so update, monitor logs for exploitation, and tighten WAF rules.",
-    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T01:34:34.000Z",
-    "fetchedAt": "2026-12-17T05:44:43.881Z"
   }
 ]
