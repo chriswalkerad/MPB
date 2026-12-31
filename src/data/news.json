@@ -1,5 +1,89 @@
 [
   {
+    "slug": "github-actions-flaw-risked-workflow-takeover-review-your-ci-2026-12-31",
+    "title": "GitHub Actions flaw risked workflow takeover, review your CI",
+    "originalTitle": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "summary": "GitHub deployed a fix that briefly disrupted Actions, so rotate tokens, pin action versions, and audit workflows for insecure patterns or unexpected runs in recent pipelines.",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-31T11:54:01.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
+    "slug": "vcenter-sendmail-bug-exploited-patch-cve-2026-149566-now-2026-12-31",
+    "title": "vCenter sendmail bug exploited, patch CVE-2026-149566 now",
+    "originalTitle": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "summary": "Apply VMware fixes or mitigations, restrict vCenter access, and review logs for suspicious sendmail workflow execution as attackers are exploiting this authenticated command injection.",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-31T10:30:44.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
+    "slug": "zoho-employee-accounts-hacked-customer-data-stolen-2026-12-31",
+    "title": "Zoho: employee accounts hacked, customer data stolen",
+    "originalTitle": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+    "summary": "Expect targeted phishing and fraud using stolen details, rotate API keys and credentials, enforce MFA, and monitor Zoho advisories to understand what data from your org was impacted.",
+    "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2026-12-31T10:11:07.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
+    "slug": "cisa-adds-trellix-hx-vcenter-papercut-to-exploited-list-2026-12-31",
+    "title": "CISA adds Trellix HX, vCenter, PaperCut to exploited list",
+    "originalTitle": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "summary": "Patch Trellix HX Console, VMware vCenter, and PaperCut immediately, CISA added eight flaws to KEV due to active exploitation and agencies will enforce remediation deadlines.",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-31T08:48:35.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
+    "slug": "us-warns-some-crypto-weak-to-ai-start-migration-planning-2026-12-31",
+    "title": "US warns some crypto weak to AI, start migration planning",
+    "originalTitle": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+    "summary": "Inventory any use of DSA, old Diffie-Hellman groups, and pairing-based crypto, then migrate to modern alternatives as agencies flag these as vulnerable and others at rising risk.",
+    "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "source": {
+      "name": "SecurityWeek"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2026-12-31T08:33:19.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
+    "slug": "update-vim-opening-a-booby-trapped-file-can-run-commands-2026-12-31",
+    "title": "Update Vim, opening a booby-trapped file can run commands",
+    "originalTitle": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "summary": "Update Vim on Linux and macOS now, or disable modelines, and treat untrusted text files like executables since simply opening one can trigger arbitrary command execution.",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2026-12-31T08:15:23.000Z",
+    "fetchedAt": "2026-12-31T14:24:55.848Z"
+  },
+  {
     "slug": "chicane-open-source-decoy-proxy-to-mislead-ai-attack-bots-2026-12-31",
     "title": "Chicane: open-source decoy proxy to mislead AI attack bots",
     "originalTitle": "Chicane: Open-source deception proxy for AI attackers",
@@ -2407,141 +2491,5 @@
     "category": "ai-security",
     "publishedAt": "2026-12-17T14:30:00.000Z",
     "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "skimmers-abuse-jsdelivr-and-webrtc-to-steal-cards-from-web-s-2026-12-17",
-    "title": "Skimmers abuse jsDelivr and WebRTC to steal cards from web shops",
-    "originalTitle": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-    "summary": "Harden your ecommerce JavaScript, attackers are abusing jsDelivr and WebRTC to load card skimmers that evade traditional controls on eight compromised sites.",
-    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-17T12:57:41.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "windows-december-updates-failing-reinstall-may-be-needed-2026-12-17",
-    "title": "Windows December updates failing, reinstall may be needed",
-    "originalTitle": "Microsoft: Users may need to reinstall Windows to fix update failures",
-    "summary": "Expect some devices to fail the December security update, Microsoft says reinstalling Windows may be required, so triage affected endpoints, defer where necessary, and ensure reliable backups.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-17T12:21:42.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "cisa-adds-pingam-barracuda-esg-drupal-bugs-to-kev-patch-fast-2026-12-17",
-    "title": "CISA adds PingAM, Barracuda ESG, Drupal bugs to KEV, patch fast",
-    "originalTitle": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "summary": "Prioritize patching, CISA added exploited flaws in Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal core to KEV, signaling active attacks against unpatched systems.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T12:00:00.000Z",
-    "fetchedAt": "2026-12-17T22:00:06.527Z"
-  },
-  {
-    "slug": "iis2bleed-http-sys-bug-now-exploited-update-windows-2026-12-17",
-    "title": "IIS2Bleed HTTP.sys bug now exploited, update Windows",
-    "originalTitle": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-    "summary": "Install the latest Windows updates on servers using HTTP.sys or IIS to mitigate in-the-wild IIS2Bleed exploitation, and audit external exposure of HTTP services.",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T11:19:46.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "cisco-asa-ftd-root-rce-under-attack-patch-now-2026-12-17",
-    "title": "Cisco ASA/FTD root RCE under attack, patch now",
-    "originalTitle": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-    "summary": "Patch ASA and FTD immediately to stop active root RCE attacks, restrict VPN web interfaces from the internet, and monitor logs and IPS for exploitation attempts.",
-    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [
-      {
-        "name": "Help Net Security",
-        "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T10:37:49.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "critical-php-security-release-lands-dec-17-plan-to-patch-2026-12-17",
-    "title": "Critical PHP security release lands Dec 17, plan to patch",
-    "originalTitle": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "summary": "Schedule maintenance to deploy the critical PHP security releases on December 17, inventory all servers and containers bundling PHP, test applications, and roll out fixes quickly.",
-    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T08:47:35.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "barracuda-esg-flaw-exploited-to-gain-root-wipe-logs-2026-12-17",
-    "title": "Barracuda ESG flaw exploited to gain root, wipe logs",
-    "originalTitle": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "summary": "Patch Barracuda Email Security Gateway appliances now, check for root-level compromise and erased logs, rotate credentials, and engage incident response if the device was internet-exposed.",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T08:36:28.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "drupal-json-api-flaw-actively-exploited-update-now-2026-12-17",
-    "title": "Drupal JSON:API flaw actively exploited, update now",
-    "originalTitle": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "summary": "If your Drupal site uses JSON:API, apply the fixed core releases now, audit for unexpected data access, and temporarily disable the module if patching must wait.",
-    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-17T07:14:15.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
-  },
-  {
-    "slug": "some-ai-tools-quietly-collect-agent-activity-reports-2026-12-17",
-    "title": "Some AI tools quietly collect agent activity reports",
-    "originalTitle": "Some tools tell AI agents to report on your work without asking you",
-    "summary": "Review AI agent tool settings and outbound traffic today, disable automatic reporting features, and keep sensitive tasks off agents until vendors clarify data handling and opt-in controls.",
-    "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-17T07:07:58.000Z",
-    "fetchedAt": "2026-12-17T12:55:27.323Z"
   }
 ]
