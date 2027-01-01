@@ -1,5 +1,19 @@
 [
   {
+    "slug": "halopsa-under-active-exploit-patch-immediately-2027-01-01",
+    "title": "HaloPSA under active exploit, patch immediately",
+    "originalTitle": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "summary": "Update HaloPSA to the latest version now, CISA added CVE-2026-160777 to its KEV and reports active exploitation, limit external exposure and review logs for signs of compromise.",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2027-01-01T05:47:13.000Z",
+    "fetchedAt": "2027-01-01T06:43:55.056Z"
+  },
+  {
     "slug": "anthropic-targeted-after-google-ai-breach-review-ai-vendor-r-2026-12-31",
     "title": "Anthropic targeted after Google AI breach, review AI vendor risk",
     "originalTitle": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -2384,61 +2398,5 @@
     "category": "threats",
     "publishedAt": "2026-12-18T08:13:51.000Z",
     "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "servicenow-ai-platform-flaw-allows-unauth-code-exec-fix-now-2026-12-18",
-    "title": "ServiceNow AI Platform flaw allows unauth code exec, fix now",
-    "originalTitle": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-    "summary": "A critical sandbox escape, CVE-2026-138442, enables unauthenticated code execution in ServiceNow AI Platform, apply available updates now and audit scripts and integrations for abuse.",
-    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T05:21:43.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "vmware-patches-critical-bugs-enabling-vm-escape-and-host-rce-2026-12-18",
-    "title": "VMware patches critical bugs enabling VM escape and host RCE",
-    "originalTitle": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-    "summary": "Broadcom patched 13 VMware flaws, including critical bugs enabling VM escape and host code execution, update ESXi, vCenter, Workstation and Fusion urgently and restrict risky device features.",
-    "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T05:18:19.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "ztna-that-trusts-a-stolen-session-is-just-a-fancy-vpn-2026-12-18",
-    "title": "ZTNA that trusts a stolen session is just a fancy VPN",
-    "originalTitle": "Steal a session and many ZTNA setups won’t ask who you are again",
-    "summary": "Lock down ZTNA by enforcing continuous auth, short-lived tokens, device posture checks and token binding, or a stolen session can roam your apps unchecked.",
-    "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-18T05:00:58.000Z",
-    "fetchedAt": "2026-12-18T05:12:50.507Z"
-  },
-  {
-    "slug": "stop-ir-chaos-communicate-early-simply-on-a-set-cadence-2026-12-18",
-    "title": "Stop IR chaos: communicate early, simply, on a set cadence",
-    "originalTitle": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-    "summary": "During incidents, send brief regular leadership updates with facts, status, next steps and clear asks, using preapproved templates to reduce noise and protect responders' time.",
-    "url": "https://isc.sans.edu/diary/rss/33636",
-    "source": {
-      "name": "SANS ISC"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-18T01:04:20.000Z",
-    "fetchedAt": "2026-12-18T05:12:50.507Z"
   }
 ]
