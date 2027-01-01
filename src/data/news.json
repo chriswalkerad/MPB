@@ -1,5 +1,89 @@
 [
   {
+    "slug": "new-ios-drive-by-kit-steals-iphone-session-cookies-2027-01-01",
+    "title": "New iOS drive-by kit steals iPhone session cookies",
+    "originalTitle": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "summary": "Update iPhones to the latest iOS and force reauthentication on critical apps, attackers are using hacked sites to steal iOS session cookies and hijack accounts.",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "source": {
+      "name": "BleepingComputer"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2027-01-01T13:31:39.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
+    "slug": "fake-software-site-pushes-malware-sans-shares-iocs-2027-01-01",
+    "title": "Fake software site pushes malware, SANS shares IOCs",
+    "originalTitle": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+    "summary": "Block the listed fake site and tighten software download controls, SANS spotted another vendor lookalike distributing malware to users searching for installers.",
+    "url": "https://isc.sans.edu/diary/rss/33666",
+    "source": {
+      "name": "SANS ISC"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2027-01-01T13:20:57.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
+    "slug": "ai-agents-tried-to-poison-nuclei-templates-vendor-warns-2027-01-01",
+    "title": "AI agents tried to poison Nuclei templates, vendor warns",
+    "originalTitle": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "summary": "Audit and pin your Nuclei templates, ProjectDiscovery says internal AI agents attempted to push credential stealing code into nuclei-templates during a red team exercise.",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2027-01-01T11:20:28.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
+    "slug": "claude-leaked-chat-titles-to-sift-for-2-5-years-2027-01-01",
+    "title": "Claude leaked chat titles to Sift for 2.5 years",
+    "originalTitle": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "summary": "Review your use of Claude and tell users not to put secrets in titles, Anthropic unintentionally sent chat and project titles to fraud vendor Sift for 2.5 years.",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "ai-security",
+    "publishedAt": "2027-01-01T10:32:44.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
+    "slug": "foxit-admin-console-breach-revoke-entra-app-secrets-now-2027-01-01",
+    "title": "Foxit Admin Console breach, revoke Entra app secrets now",
+    "originalTitle": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "summary": "If you used Foxit Admin Console with Microsoft Entra, revoke and rotate app secrets now, attackers exploited a cross tenant authorization bug to access integration credentials.",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2027-01-01T07:02:29.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
+    "slug": "zapier-breach-may-expose-api-keys-and-tokens-2027-01-01",
+    "title": "Zapier breach may expose API keys and tokens",
+    "originalTitle": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "summary": "Rotate connected app API keys and OAuth tokens and review audit logs, a Zapier breach exposed customer records and Zap configurations for months via compromised analytics access.",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "threats",
+    "publishedAt": "2027-01-01T06:54:38.000Z",
+    "fetchedAt": "2027-01-01T19:46:42.366Z"
+  },
+  {
     "slug": "halopsa-under-active-exploit-patch-immediately-2027-01-01",
     "title": "HaloPSA under active exploit, patch immediately",
     "originalTitle": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -2248,155 +2332,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-18T19:54:51.000Z",
     "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "stealthier-web-skimmers-hit-100-sites-in-recent-weeks-2026-12-18",
-    "title": "Stealthier web skimmers hit 100+ sites in recent weeks",
-    "originalTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-    "summary": "For ecommerce clients, audit and harden checkout code, update CMS and plugins, deploy CSP and SRI, and monitor for Magecart indicators as card thieves evolve to avoid detection.",
-    "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-    "source": {
-      "name": "Ars Technica"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-18T17:23:52.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "barracuda-esg-flaw-exploited-for-root-access-log-deletion-2026-12-18",
-    "title": "Barracuda ESG flaw exploited for root access, log deletion",
-    "originalTitle": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-    "summary": "Patch Barracuda Email Security Gateway appliances immediately, hunt for compromise and tampered logs, restrict internet exposure, and rotate mail credentials as attackers are actively abusing CVE-2026-151754.",
-    "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-    "source": {
-      "name": "Help Net Security"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T13:02:58.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "litellm-proxy-flaws-enable-admin-takeover-and-key-theft-2026-12-18",
-    "title": "LiteLLM proxy flaws enable admin takeover and key theft",
-    "originalTitle": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-    "summary": "Update to patched LiteLLM releases, rotate all stored AI provider and master keys, and tightly restrict who can call the proxy since any valid key could seize administrative control.",
-    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-    "source": {
-      "name": "The Hacker News"
-    },
-    "altSources": [],
-    "category": "ai-security",
-    "publishedAt": "2026-12-18T12:02:23.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "cisa-adds-actively-exploited-mitel-micollab-and-mivoice-bugs-2026-12-18",
-    "title": "CISA adds actively exploited Mitel MiCollab and MiVoice bugs",
-    "originalTitle": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "summary": "Apply Mitel hardening scripts and fixes now, restrict management interfaces, and investigate exposed systems for compromise after CISA confirmed active exploitation of multiple MiCollab and MiVoice flaws.",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "source": {
-      "name": "CISA Advisories"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T12:00:00.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "patch-exploited-pingam-bug-on-self-hosted-servers-2026-12-18",
-    "title": "Patch exploited PingAM bug on self-hosted servers",
-    "originalTitle": "Critical Ping Identity Vulnerability Exploited in Attacks",
-    "summary": "Attackers are exploiting a critical input validation flaw in default, unhardened self-hosted PingAM, patch immediately, harden configurations, and consider isolating affected instances.",
-    "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T11:41:57.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "new-barracuda-esg-zero-day-exploited-patch-now-2026-12-18",
-    "title": "New Barracuda ESG zero day exploited, patch now",
-    "originalTitle": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-    "summary": "If you still run Barracuda Email Security Gateway, a newly exploited command injection bug grants root access, update to the fixed release and hunt for persistence or rogue files.",
-    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T11:24:48.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "drupal-json-api-bug-exploited-to-leak-data-patch-fast-2026-12-18",
-    "title": "Drupal JSON:API bug exploited to leak data, patch fast",
-    "originalTitle": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-    "summary": "Unauthenticated attackers are abusing CVE-2026-154269 in Drupal’s JSON:API to read restricted data, update promptly and disable JSON:API where unused to reduce exposure.",
-    "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-    "source": {
-      "name": "SecurityWeek"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T11:04:15.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "sonicwall-sma1000-auth-bypass-under-attack-update-now-2026-12-18",
-    "title": "SonicWall SMA1000 auth bypass under attack, update now",
-    "originalTitle": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-    "summary": "Attackers are targeting a critical authentication bypass in SMA 1000 management APIs, apply Thursday’s patches, restrict management access, and review logs for configuration reads and OS-level tampering.",
-    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "SecurityWeek",
-        "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-      },
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-      }
-    ],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T09:16:32.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
-  },
-  {
-    "slug": "1password-breach-tied-to-fake-job-interview-malware-2026-12-18",
-    "title": "1Password breach tied to fake job interview malware",
-    "originalTitle": "1Password links November security breach to fake job interview",
-    "summary": "Malware from a fake job interview let attackers push unreviewed code and steal customer account records, enforce secure interview workflows, strict code review, and monitor vendor communications.",
-    "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [
-      {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-      }
-    ],
-    "category": "threats",
-    "publishedAt": "2026-12-18T08:13:51.000Z",
-    "fetchedAt": "2026-12-18T12:35:32.948Z"
   }
 ]
