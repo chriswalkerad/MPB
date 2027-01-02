@@ -1,5 +1,19 @@
 [
   {
+    "slug": "no-click-safari-exploit-hits-ios-27-via-hacked-sites-2027-01-02",
+    "title": "No-click Safari exploit hits iOS 27 via hacked sites",
+    "originalTitle": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "summary": "Patch iOS and iPadOS to the latest release and brief users, attackers are using a no-click Safari exploit chain called d0wnp0ur to compromise iOS 27 devices via drive-by sites.",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "source": {
+      "name": "The Hacker News"
+    },
+    "altSources": [],
+    "category": "vulnerabilities",
+    "publishedAt": "2027-01-02T01:52:58.000Z",
+    "fetchedAt": "2027-01-02T05:59:42.361Z"
+  },
+  {
     "slug": "new-ios-drive-by-kit-steals-iphone-session-cookies-2027-01-01",
     "title": "New iOS drive-by kit steals iPhone session cookies",
     "originalTitle": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -2262,75 +2276,5 @@
     "category": "vulnerabilities",
     "publishedAt": "2026-12-19T06:49:06.000Z",
     "fetchedAt": "2026-12-19T11:56:47.503Z"
-  },
-  {
-    "slug": "cloud-provider-ghosted-pbs-50tb-out-of-reach-2026-12-18",
-    "title": "Cloud provider ghosted PBS, 50TB out of reach",
-    "originalTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
-    "summary": "Audit backup SLAs, test restores, and keep independent copies, after a PBS station lost access to 50TB when its cloud provider stopped responding.",
-    "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "source": {
-      "name": "Ars Technica"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-18T22:55:08.000Z",
-    "fetchedAt": "2026-12-19T05:01:44.568Z"
-  },
-  {
-    "slug": "quest-diagnostics-breach-hits-2-45m-patients-2026-12-18",
-    "title": "Quest Diagnostics breach hits 2.45M patients",
-    "originalTitle": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-    "summary": "Healthcare MSPs should prep client comms and monitor for fraud, as Quest confirmed personal and medical data for 2.45 million patients was exposed in an October breach.",
-    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-18T22:41:27.000Z",
-    "fetchedAt": "2026-12-19T05:01:44.568Z"
-  },
-  {
-    "slug": "freshbooks-takes-accounting-platform-offline-after-security-2026-12-18",
-    "title": "FreshBooks takes accounting platform offline after security threat",
-    "originalTitle": "FreshBooks takes accounting platform offline after security threat",
-    "summary": "If your clients use FreshBooks, expect extended downtime, set up backup invoicing workflows, monitor FreshBooks notices, and be ready for password resets or MFA prompts when service returns.",
-    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "threats",
-    "publishedAt": "2026-12-18T21:11:31.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
-  },
-  {
-    "slug": "plan-your-post-quantum-crypto-migration-now-2026-12-18",
-    "title": "Plan your post-quantum crypto migration now",
-    "originalTitle": "How CISOs Are Compressing Post-Quantum Migration Plans",
-    "summary": "Inventory where cryptography is used, engage vendors on PQC timelines, pilot NIST algorithms, and set phased migrations to avoid breakage as clients ask about quantum risk.",
-    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-    "source": {
-      "name": "Dark Reading"
-    },
-    "altSources": [],
-    "category": "defense",
-    "publishedAt": "2026-12-18T20:11:56.000Z",
-    "fetchedAt": "2026-12-20T17:16:09.979Z"
-  },
-  {
-    "slug": "1password-browser-bug-can-leak-emails-and-card-data-when-unl-2026-12-18",
-    "title": "1Password browser bug can leak emails and card data when unlocked",
-    "originalTitle": "Side-channel attack could leak 1Password vault data to any site",
-    "summary": "Disable autofill on page load, keep vaults locked while browsing, and update extensions, the default setup could expose personal and payment data to any site when the vault is unlocked.",
-    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-    "source": {
-      "name": "BleepingComputer"
-    },
-    "altSources": [],
-    "category": "vulnerabilities",
-    "publishedAt": "2026-12-18T19:54:51.000Z",
-    "fetchedAt": "2026-12-18T21:54:57.039Z"
   }
 ]
